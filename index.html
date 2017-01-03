@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>IIT(ISM) DHANBAD | INDIAN INSTITUTE OF TECHNOLOGY (INDIAN SCHOOL OF MINES), DHANBAD</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" type="text/css" href="http://113.30.248.65/assets/css/bootstrap.min.css" />
+		<link rel="stylesheet" type="text/css" href="/assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="http://113.30.248.65/assets/core/adminLTE/css/datepicker/bootstrap-datepicker.css" />
+   <link rel="stylesheet" type="text/css" href="http://113.30.248.65/assets/core/adminLTE/css/datatables/dataTables.bootstrap.css" />
+        <link rel="stylesheet" type="text/css" href="http://113.30.248.65/assets/font-awesome/css/font-awesome.min.css" />
+		 <link rel="stylesheet" type="text/css" href="http://iitism.ac.in/assets/font-awesome/css/font-awesome.min.css" />
+        <link rel="stylesheet" type="text/css" href="http://113.30.248.65/assets/css/style.css" />
+       <!-- <link type="text/javascript" href="" /> -->
+        <script type="text/javascript" src="http://113.30.248.65/assets/js/jquery-1.9.1.min.js"></script>
+        <script type="text/javascript" src="http://113.30.248.65/assets/js/bootstrap.js"></script>
+<!--        <script type="text/javascript" src="http://113.30.248.65/assets/js/bootstrap.min.js"></script>-->
+        <script type="text/javascript" src="http://113.30.248.65/assets/js/change_color.js"></script>
+        <script type="text/javascript" src="http://113.30.248.65/assets/core/adminLTE/js/plugins/datepicker/bootstrap-datepicker.js"></script>
+        <script type="text/javascript" src="http://113.30.248.65/assets/core/adminLTE/js/plugins/datatables/jquery.dataTables.js"></script>
+
+        <style type="text/css">
+            @font-face {
+                font-family: hindi;
+                src: url('http://113.30.248.65/assets/fonts/hindi.ttf');
+            }
+            body{
+                font-size: 14px;
+            }
+            .btn-primary {
+                background: #0e8ae8;
+                color: #ffffff;
+            }
+
+        </style>
+
+    </head>
+    <body id="forFont">
+        <div class="container ">
+            <div class="row " id="upperNavbar" style='border-radius:4px;background-color:#0E8AE8;'> 
+                <div class="col-lg-12  ">
+                    <div style="float:right;color:white;">
+                        <a  id="sizeUp" ><b style="color:white">A+</b></a>
+                        <a  id="normal" ><b style="color:white">A</b></a>
+                        <a  id="sizeDown"><b style="color:white">A-</b></a>
+                        <span> | </span>
+                        <a href="http://172.16.8.45" target="_blank" class="upperNavLink"><b>Intranet (MIS)</b></a>
+                        <span> | </span>
+                        <a href="https://mail.ismdhanbad.ac.in/bizmail/login" target="_blank" class="upperNavLink"><b>WebMail</b></a>
+                        <span> | </span>
+                        <a href="#" class="upperNavLink" data-toggle="modal" data-target="#myModal"><b>Contact Us</b></a>
+                        <span> | </span>
+                        <a href="http://113.30.248.65/index.php/login" class="upperNavLink"><b>Login</b></a>
+                        <span> | </span>
+              <a href="#" id="green" style="display:inline-block;padding:7px; background:#61bd6d;margin-right:5px;border:white solid 1px"></a>
+              <a href="#" id="blue" style="display:inline-block;padding:7px; background:#0000fb;margin-right:5px;border:white solid 1px"></a>
+              <a href="#" id="gray" style="display:inline-block;padding:7px; background:#a38f84;border:white solid 1px"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="row" style="position:relative;">
+                <div class="col-lg-2 col-md-2 col-sm-2 col-xs-12" style="padding:0px">
+                    <div id="logoContainer">
+                        <a style="width:auto; height:10px;"href="http://ism.ac.in/iitism/index.php/home/"><img src="http://113.30.248.65/assets/img/ismlogo.png" id="ismlogo"/></a>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-8 col-xs-12">
+                    <div id="nameContainer">
+                        <h1 id="nameEng">INDIAN INSTITUTE OF TECHNOLOGY (&nbsp;INDIAN&nbsp;SCHOOL&nbsp;OF&nbsp;MINES) DHANBAD</h1>
+                        <h1 id="nameHin">भारतीय प्रौद्योगिकी संस्थान <span style="font-family:arial">(</span>&nbsp;भारतीय&nbsp;खनि&nbsp;विद्यापीठ <span style="font-family:arial">) </span>धनबाद</h1>
+                        <h1 id="mottoHin">उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत</h1>
+
+                    </div>
+                </div>
+
+
+
+                <!--  <form method="get" id="searchform" action="site:http://www.ismdhanbad.ac.in/"> -->
+                <div class="col-lg-2 col-md-2 col-sm-2 col-xs-12 center" >
+<!--                    <form action="http://www.google.com/search" method="get" onSubmit="Gsitesearch(this)" >
+                        </br> <input type="text" name="tsearch" id="tsearch" value="" class= "center" style="border-style: solid;border-width: 1px; width:130px;border-color: #0893FA;height:30px;bottom:15px;right:50px;">&nbsp;
+
+                        <a href=""><img src="http://113.30.248.65/assets/img/search.png" style="height:20px;width:20px;bottom:20px;right:20px;"></a>
+                    </form>-->
+
+<!--
+<form method="get" target="_blank" action="http://113.30.248.65/iitism"> 
+  <div style="padding:6px;width:13em;"> 
+      <table border="0" cellpadding="0"> 
+          <tr>
+              <td> 
+                  <input type="text" name="q" size="10" maxlength="255" value="" class="form-control" />
+                
+              </td>
+              <td> 
+                  &nbsp;
+                
+              </td>
+              <td> 
+                  
+                  <input type="submit" value="Search" id="search_button" class="btn btn-primary"/>
+                 
+              </td>
+          </tr> 
+     <!--     <tr>
+              <td align="center" style="font-size:75%"> 
+                  <input type="checkbox" name="sitesearch" value="http://113.30.248.65/iitism" checked /> Only IIT-ISM<br /> 
+              </td>
+          </tr>
+      </table> 
+  </div>
+</form>
+-->
+
+                </div></div>
+
+            <div class="row" id="horizontal_bar" style="height:2px;background:#0e8ae8"></div>
+           
+           
+                    <!-- Modal -->
+  <div class="modal fade" id="myModal" role="dialog">
+		<div class="modal-dialog">
+		
+		  <!-- Modal content-->
+		  <div class="modal-content">
+			<div class="modal-header">
+			  <button type="button" class="close" data-dismiss="modal">&times;</button>
+			  <h4 class="modal-title">Contact Us</h4>
+			</div>
+			<div class="modal-body">
+			  <p>Main Campus</p>
+                          <p>Indian Institute of Technology, Dhanbad</p>
+                          <p>Jharkhand, India, 826004</p>
+                          <p>Phone- 0326-123456</p>
+                          <p>Fax- 0326-123456</p>
+                          <p>  <a href="http://113.30.248.65/pdfs/TD.pdf" class="bottomLink">Telephone Directory</a></p>
+			</div>
+			<div class="modal-footer">
+			  <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+			</div>
+		  </div>
+		  
+		</div>
+  </div>
+
+        <script type="text/javascript">
+
+    // Google Internal Site Search script- By JavaScriptKit.com (http://www.javascriptkit.com)
+    // For this and over 400+ free scripts, visit JavaScript Kit- http://www.javascriptkit.com/
+    // This notice must stay intact for use
+
+    //Enter domain of site to search.
+            var domainroot = "www.ismdhanbad.ac.in";
+
+            function Gsitesearch(curobj) {
+                curobj.q.value = "site:" + domainroot + " " + curobj.qfront.value;
+            }
+
+        </script>	<style>
+	#navcol a {color:#398AE8;}
+    .navbar-default {border: solid 1px #ddd; margin-top:10px;}
+	</style>
+	<link rel="stylesheet" type="text/css" href="http://113.30.248.65/mystyle.css" /> <!--useful for drop down menu -->
+
+    <nav  class="navbar navbar-default  navbar-custom row" >
+        <div class="container" id="navcol">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header page-scroll">
+                <button type="button" id="colbutton" class="navbar-toggle" data-toggle="collapse" data-target="#navbarcol">
+                    <span class="sr-only">Toggle navigation</span> Menu <i class="fa fa-bars"></i>
+                </button>
+               
+            </div>
+
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse " id="navbarcol">
+               
+                
+                <ul class="nav navbar-nav">
+                    <li><a href="http://113.30.248.65/index.php/home">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Institute</a> 
+                        <ul class="dropdown-menu">
+                            <li><a href="http://113.30.248.65/index.php/the_institute/about_ISM">About IIT(ISM)</a></li>
+                            <div class="divider"></div>
+                            <li><a href="http://113.30.248.65/index.php/the_institute/institute_crest">Institute Crest</a></li>
+                            <div class="divider"></div>
+                            <li><a href="http://113.30.248.65/index.php/the_institute/vision_mission">Vission & Mission</a></li>
+                            <div class="divider"></div>
+                            <li class="dropdown dropdown-submenu"><a href="#">Annual Report</a>
+                                <ul class="dropdown-menu">
+                                    <li class="dropdown dropdown-submenu"><a href="#">English Version</a>
+                                        <ul class="dropdown-menu">
+                                            <li><a href="http://113.30.248.65/pdfs/institute/ARE-2014-15.pdf" target="_blank">2014-15</a></li><div class="divider"></div>
+                                            <li><a href="http://113.30.248.65/pdfs/institute/ARE-2013-14.pdf" target="_blank">2013-14</a></li><div class="divider"></div>
+                                            <li><a href="http://113.30.248.65/pdfs/institute/ARE-2012-13.pdf" target="_blank">2012-13</a></li>        
+                                        </ul>
+                                    </li> <div class="divider"></div>
+                                    <li class="dropdown dropdown-submenu"><a href="#">Hindi Version</a>
+                                        <ul class="dropdown-menu">
+                                            <li><a href="http://113.30.248.65/pdfs/institute/ARH-2014-15.pdf" target="_blank">2014-15</a></li><div class="divider"></div>
+                                            <li><a href="http://113.30.248.65/pdfs/institute/ARH-2013-14.pdf" target="_blank">2013-14</a></li><div class="divider"></div>
+                                            <li><a href="http://113.30.248.65/pdfs/institute/ARH-2012-13.pdf" target="_blank">2012-13</a></li>    <div class="divider"></div>    
+                                        </ul>
+                                    </li> 
+                                </ul>
+                            </li> <div class="divider"></div>
+                            <li><a href="http://113.30.248.65/pdfs/institute/Asset-2009.pdf" target="_blank">Assests</a></li>
+                            <div class="divider"></div>
+                            <li class="dropdown dropdown-submenu"><a href="#">Archive</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="http://113.30.248.65/pdfs/institute/inaugural-lecture.pdf" target="_blank">Inaugural Lecture </a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/the_institute/heritage_photograph">Heritage Photograph</a></li>
+                                </ul>
+                            </li><div class="divider"></div>
+                            <li><a href="http://113.30.248.65/pdfs/institute/ism_moa.pdf" target="_blank">Memorandum of Association</a></li>                  <div class="divider"></div>                 
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Admission</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="http://113.30.248.65/index.php/admission/jee_students">Information for JEE 2016 Students </a></li>
+                            <div class="divider"></div>
+                            <li class="dropdown dropdown-submenu"><a href="#">JEE</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="http://113.30.248.65/index.php/admission/btech">B.Tech.</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/admission/integrated">Integrated M.Tech.</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/admission/dual_degree">Dual Degree</a></li>
+                                </ul>
+                            </li><div class="divider"></div>
+                            <li><a href="http://113.30.248.65/pdfs/admission/foriegn_students.pdf" target="_blank">Foriegn Students</a></li><div class="divider"></div>
+                            <li><a href="http://113.30.248.65/index.php/admission/mtech">M.Tech.</a></li><div class="divider"></div>
+                            <li><a href="http://113.30.248.65/index.php/admission/msc">M.Sc.</a></li><div class="divider"></div>
+                            <li><a href="http://113.30.248.65/index.php/admission/msc_tech">M.Sc. Tech</a></li><div class="divider"></div>
+                            <li><a href="http://113.30.248.65/index.php/admission/mba">MBA</a></li><div class="divider"></div>
+                            <li><a href="http://113.30.248.65/index.php/admission/phd">Ph.D.</a></li><div class="divider"></div>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Administration</a>
+                        <ul class="dropdown-menu">
+                            <li class="dropdown dropdown-submenu"><a href="#">Governing Body</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="http://113.30.248.65/index.php/governing_body/general_council">General Council</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/governing_body/executive">Executive Board</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/governing_body/finance">Finance Committee</a></li>
+                                </ul>
+                            </li><div class="divider"></div>
+                            <li class="dropdown dropdown-submenu"><a href="#">Academic Administration</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="http://113.30.248.65/index.php/academic_adminstration/academic_council">Academic council</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/academic_adminstration/research_council">Research Council</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/academic_adminstration/deans">Deans</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/academic_adminstration/pce">PCE</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/academic_adminstration/asso_deans">Associate Deans</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/academic_adminstration/hods">HODs</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/academic_adminstration/librarian">Librarian</a></li>
+                                </ul>
+                            </li><div class="divider"></div>
+                            <li class="dropdown dropdown-submenu"><a href="#">General Administration</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="http://113.30.248.65/index.php/general_administration/registrar">Registrar</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/general_administration/academic_section">Academic & Exam Section</a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/general_administration/finance">Finance & Accounts Section</a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/general_administration/establishment">Establishment & Section</a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/general_administration/student_welfare">Student Welfare Section</a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/general_administration/purchase_store">Purchase & Store Section</a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/general_administration/campus_administration">Campus Administration</a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/general_administration/campus_maintenance">Campus Maintenance</a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/general_administration/hindi_section">Hindi Section</a></li>
+                                </ul
+                            </li><div class="divider"></div>
+                            <li><a href="http://113.30.248.65/index.php/hostel_administration">Hostel Administration</a></li>
+                        </ul>    
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Academics</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="http://113.30.248.65/index.php/Home/dep">Departments & Centres</a></li>
+                            <div class="divider"></div>
+                            <li><a href="http://113.30.248.65/pdfs/academics/AC.pdf" target="_blank">Academic Calender</a></li>
+                            <div class="divider"></div>
+                            <li><a href="http://www.ismlib.ac.in/" target="_blank">Central Library</a></li>
+                            <div class="divider"></div>
+                            <li><a href="http://113.30.248.65/index.php/academics/continuing_education">Continuing Education</a></li>
+                            <div class="divider"></div>
+                            <li><a href="http://113.30.248.65/index.php/academics/convocation">Convocation</a></li>
+                            <div class="divider"></div>
+                            <li><a href="http://113.30.248.65/pdfs/academics/DSC.pdf" target="_blank">D.Sc. Awarded</a></li>
+                            <div class="divider"></div>
+                            <li><a href="http://113.30.248.65/pdfs/academics/PHD.pdf" target="_blank">Ph.D. Awarded</a></li>
+                        </ul>          
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">People</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="http://113.30.248.65/index.php/Faculty_members/index">Faculty Members</a></li>
+                            <div class="divider"></div>
+                            <!-- <li><a href="#">Staff Members</a></li> -->
+                            <!--<div class="divider"></div>-->
+                            <li><a href="http://www.ismaa.in/" target="_blank">Alumni</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Research & Consultancy</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="http://113.30.248.65/pdfs/research/ISM_3.pdf" target="_blank">Research Facilities</a></li>
+                            <div class="divider"></div>
+                            <li><a href="http://113.30.248.65/pdfs/research/Equipment-ISM_3.pdf" target="_blank">Thrust Area</a></li>
+                            <div class="divider"></div>
+                            <li><a href="http://113.30.248.65/index.php/research_consultancy/central_research_facility">Central Research Facility</a></li><div class="divider"></div>
+                            <li class="dropdown dropdown-submenu"><a href="#">Collaboration</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="#">National </a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/index.php/research_consultancy/international">International</a></li>
+                                </ul>
+                            </li><div class="divider"></div>
+                            <li class="dropdown dropdown-submenu"><a href="#">R & D Projects</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="http://113.30.248.65/pdfs/research/2016-17_R&D.pdf" target="_blank">2016-17</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/pdfs/research/2015-16_R&D.pdf" target="_blank">2015-16</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/pdfs/research/2014-15_R&D.pdf" target="_blank">2014-15</a></li>
+                                    <div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/pdfs/research/2013-14_R&D.pdf" target="_blank">2013-14</a></li>
+                                </ul>
+                            </li><div class="divider"></div>
+							<li class="dropdown-submenu">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Consultancy Projects</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="http://113.30.248.65/pdfs/research/2015-16_consultancy.pdf" target="_blank">2015-16</a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/pdfs/research/2014-15_consultancy.pdf" target="_blank">2014-15</a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/pdfs/research/2013-14_consultancy.pdf" target="_blank">2013-14</a></li><div class="divider"></div>
+                                    <li><a href="http://113.30.248.65/pdfs/research/2012-13_consultancy.pdf" target="_blank">2012-13</a></li><div class="divider"></div>
+                                </ul>
+                            
+							</li><div class="divider"></div>
+                        </ul>
+                    </li>
+                    <li><a href="http://113.30.248.65/index.php/placement" target="_blank">Placements</a></li>
+                    
+                    <li><a href="http://113.30.248.65/index.php/iraa" target="_blank">IRAA</a></li>      
+
+                </ul>
+            
+            </div>
+            <!-- /.navbar-collapse -->
+        </div>
+        <!-- /.container-fluid -->
+    </nav>
+
+	
+    
+<div class="row center" style='width:100%;margin-left:auto;margin-right:auto;border-radius:4px;'>
+
+<style>
+.carousel{
+    background: #cacaca;
+    margin-top: 20px;
+	
+}
+.carousel .item img{
+    margin: 0 auto; /* Align slide image horizontally center */
+    height: 400px;
+    max-height: 400px;
+    width: 100%;
+	
+}
+</style>
+<div class="row  well">
+
+    <div id="myCarousel" class="carousel slide" data-ride="carousel">
+      <!-- Carousel indicators -->
+        <ol class="carousel-indicators">
+            <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+            <li data-target="#myCarousel" data-slide-to="1"></li>
+            <li data-target="#myCarousel" data-slide-to="2"></li>
+            <li data-target="#myCarousel" data-slide-to="3"></li>
+			<li data-target="#myCarousel" data-slide-to="4"></li>
+			<li data-target="#myCarousel" data-slide-to="5"></li>
+			<li data-target="#myCarousel" data-slide-to="6"></li>
+			<li data-target="#myCarousel" data-slide-to="7"></li>
+			<li data-target="#myCarousel" data-slide-to="8"></li>
+			<li data-target="#myCarousel" data-slide-to="9"></li>
+			<li data-target="#myCarousel" data-slide-to="10"></li>
+			<li data-target="#myCarousel" data-slide-to="11"></li>
+			<li data-target="#myCarousel" data-slide-to="12"></li>
+			<li data-target="#myCarousel" data-slide-to="13"></li>
+			<li data-target="#myCarousel" data-slide-to="14"></li>
+			<li data-target="#myCarousel" data-slide-to="15"></li>
+			<li data-target="#myCarousel" data-slide-to="16"></li>
+        </ol>   
+        <!-- Wrapper for carousel items -->
+        <div class="carousel-inner">
+            <div class="active item">
+                <img src="http://113.30.248.65/images/1.jpg" >
+            <div class="carousel-caption">
+                  <h4>Since 1926 ......</h4>
+                  <p></p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="http://113.30.248.65/images/2.jpg">
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="http://113.30.248.65/images/3.jpg">
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="http://113.30.248.65/images/4.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/5.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/6.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/7.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/8.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/9.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/10.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/11.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/12.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/13.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/14.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/15.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/16.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+			 <div class="item">
+                <img src="http://113.30.248.65/images/17.jpg" >
+                <div class="carousel-caption">
+                  <h4></h4>
+                  <p></p>
+                </div>
+            </div>
+        </div>
+        <!-- Carousel controls -->
+        <a class="carousel-control left" href="#myCarousel" data-slide="prev">
+            <span class="glyphicon glyphicon-chevron-left"></span>
+        </a>
+        <a class="carousel-control right" href="#myCarousel" data-slide="next">
+            <span class="glyphicon glyphicon-chevron-right"></span>
+        </a>
+    </div>
+
+
+
+    <script type="text/javascript">
+      $(document).ready(function(){
+        $("#myCarousel").carousel({
+         interval : 5000,
+         pause: false
+        });
+      });
+    </script>
+</div>
+ 
+<div class="row well " style="margin-top: 20px; margin-bottom: 20px;">
+            <div class="col-lg-12 btn btn-info" style="background: #0e8ae8;padding:2px 0px 2px 0px;text-align:center;font-weight:bold;width:100%;" id="imp_link">
+			<marquee behavior="scrool" direction="alternative" scrollamount="3" onMouseOver="this.stop()" onMouseOut="this.start()" ><a style="font-size:12px;" href="http://113.30.248.65/pdfs/institute/ACHIEVEMENTS.pdf" target="_blank"><span style="color:white">Transformational initiatives, achievements during 2011-2016 and vision for future growth of Indian Institute of Technology (Indian School of Mines)</span></a></marquee>
+              
+        <!--        <marquee id='scroll_news' style="font-size:12px; height:-12px;" class="style46" scrollamount="3" color: #CCFF00" bgcolor="#CCFF33"  behavior=alternate onMouseOver="this.stop()" onMouseOut="this.start()" ><a style="font-size:12px;" href="http://www.ismdhanbad.ac.in/AnnualReport/ACHIEVEMENTS.pdf" target="_blank"><strong>Transformational initiatives, achievements during 2011-2016  and vision for future growth of  Indian School of Mines  </strong></a></marquee>--> 
+            </div>
+</div>
+    
+   <div class="row"><div class="col-lg-3 col-md-3 col-sm-12 col-xs-12" style="padding-left:0px;padding-right:0px;height:350px;overflow:auto;">			<!--<div class="navHead" style="color:#0e8ae8;background:#fbfaf9;font-size:12pt;padding:10px 0px 10px 20px;">                            <span>04 January 2017</span><br>                                <span>Events</span>			</div>-->    <div class="navHead" style="color:#0e8ae8;background:#fbfaf9;text-align:center;font-size:12pt;padding:10px 0px 10px 0px;">				<span class='btn btn-info' style='cursor:auto;'>Events</span>			</div>			   <!-- <div><span ><a href="" ><p style="text-align: center">More Events</p></a></span></div>--></div>  
+    
+   
+    
+    
+    <style>
+ul {
+  list-style: none;
+}
+
+.marquee-parent {
+  position: relative;
+  width: 100%;
+  height:350px;
+  overflow: hidden;
+  
+}
+.marquee-child {
+  display: block;
+  height: 30px;
+  position: absolute;
+  animation: marquee 9s linear infinite; 
+}
+.marquee-child:hover {
+  animation-play-state: paused;
+  cursor: pointer;
+}
+@keyframes marquee {
+  0% {
+    top: 100%;
+  }
+  100% {
+    top: -120px 
+  }
+}
+
+</style>
+<div class="col-lg-6 col-md-6 col-sm-12 col-xs-12" style="padding-left:0px;padding-right:0px;">
+  <div style="color:#199FFF;height:445px; width:580px;">
+    <div class="tabs">
+      <div style="border-radius:10px;">
+        <ul class="nav nav-tabs">
+          <li class="active tab1"><a data-toggle="tab" href="#home">  <b>Notices</b></a></li>
+            
+            <li><a data-toggle="tab" href="#menu1"><b>Short Courses</b></a></li>
+              
+              <li><a data-toggle="tab" href="#menu2">                <span><img src="" ></span>
+                <b>Exam</b></a></li>
+                
+                <li><a data-toggle="tab" href="#menu3"><b>Seminar</b></a></li>
+                  
+                  <li><a data-toggle="tab" href="#menu5"><b>Other Info</b></a></li>
+                    
+                  </ul>
+                  
+                  <div class="tab-content" style="height:430px">
+                    <div id="home" class="tab-pane fade in active">
+                      
+                      <div class="marquee-parent">
+                        <div class="marquee-child">
+                                                      <tr>
+                              <td colspan="3">No Records Found. </td>
+                            </tr>
+                                                  </div>
+                      </div>           
+                    </div>
+                    <div id="menu1" class="tab-pane fade">
+                      <div class="marquee-parent">
+                        <div class="marquee-child">
+                                                      <tr>
+                              <td colspan="3">
+                                No Records Found.
+                              </td>
+                            </tr>
+                           
+                        </div>
+                      </div>
+                    </div>
+                    <div id="menu3" class="tab-pane fade">
+                      <div class="marquee-parent">
+                        <div class="marquee-child">
+                                                      <tr>
+                              <td colspan="3">
+                                No Records Found.
+                              </td>
+                            </tr>
+                                                  </div>
+                      </div>
+                    </div>
+                    <div id="menu2" class="tab-pane fade">
+                      <div class="marquee-parent">
+                        <div class="marquee-child">
+                                                      <tr>
+                              <td colspan="3">
+                                No Records Found.
+                              </td>
+                            </tr>
+                                                  </div>
+                      </div>
+                    </div>
+                    
+                    <div id="menu5" class="tab-pane fade">
+                      <div class="marquee-parent">
+                        <div class="marquee-child">
+                                                      <tr>
+                              <td colspan="3">
+                                No Records Found.
+                              </td>
+                            </tr>
+                                                  </div>
+                      </div>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+              
+              
+              
+              
+              
+              
+              
+            </div>
+          </div>
+          
+<style type="text/css">
+  
+#menu-content li  {
+  background-color: #0e8ae8;
+  padding: 8px 15px;
+}
+
+#menu-content li a {
+  color: #fff;
+}
+
+#menu-content li:hover {
+  background: #0a6ab2;
+}
+
+#menu-content li a:hover {
+  text-decoration: none;
+}
+
+</style>
+
+<div class="col-lg-3 col-md-3 col-sm-12 col-xs-12" style="padding-left:0px;padding-right:0px">
+
+	<div class="navHead" style="color:#0e8ae8;background:#fbfaf9;text-align:center;font-size:12pt;padding:10px 0px 10px 0px;">
+				<span class='btn btn-info' style='cursor:auto;'>Quick Access</span>
+	</div>
+			<!--test-->
+  <div class="quickAccessContainer" id="quick_links" style="color:white;width:100%;" >
+    <div class="nav-side-menu">
+           
+   <!-- <div class="brand">Brand Logo</div>
+    <i class="fa fa-bars fa-2x toggle-btn" data-toggle="collapse" data-target="#menu-content"></i>-->
+      <div class="menu-list" id="mlist">
+        <ul id="menu-content" class="menu-content list-group out">
+            <li class="list-group-item">
+                <a href="http://113.30.248.65/pdfs/sip/sip.pdf" target="_blank">
+                    <i class="fa fa-dashboard fa-lg"></i> Skill India Programme
+                </a>
+            </li>
+            <li class="list-group-item">
+                <a href="http://www.jeeadv.ac.in/" target="_blank">
+                    <i class="fa fa-dashboard fa-lg"></i> JEE
+                </a>
+            </li>
+            <li class="list-group-item">
+                <a href="#">
+                    <i class="fa fa-dashboard fa-lg"></i> Result
+                </a>
+            </li>
+            <li class="list-group-item">
+                <a href="http://113.30.248.65/index.php/links/ism_opening_main" target="_blank">
+                    <i class="fa fa-dashboard fa-lg"></i> Openings at IIT(ISM)
+                </a>
+            </li>
+            
+
+           
+            <li class="list-group-item">
+                <a href="http://113.30.248.65/index.php/links/seminar_workshop" target="_blank">
+                    <i class="fa fa-dashboard fa-lg"></i> Seminar & Workshops
+                </a>
+            </li>
+            <li class="list-group-item">
+                <a href="#">
+                    <i class="fa fa-dashboard fa-lg"></i> TEQIP
+                </a>
+            </li>
+            <li class="list-group-item">
+              <a href="http://113.30.248.65/pdfs/FDC/FDC-Details.pdf" target="_blank">
+                    <i class="fa fa-dashboard fa-lg"></i> Faculty Development Centre
+                </a>
+            </li>
+            <li class="list-group-item">
+                <a href="http://113.30.248.65/pdfs/rnd-projects/List-of-Deputaion-Abroad.xlsx" target="_blank">
+                    <i class="fa fa-dashboard fa-lg"></i> Faculty Deputed Abroad
+                </a>
+            </li>
+            <li class="list-group-item">
+                <a href="http://113.30.248.65/index.php/tender/tender_login" target="_blank">
+                    <i class="fa fa-dashboard fa-lg"></i> Tender
+                </a>
+            </li>
+        </ul>
+    </div>
+   </div> 
+  </div>
+                        <!--
+<div class="container" id="main">
+    <div class="row">
+        <div class="col-md-12">
+            <h4>This is suppose to be in the main content</h4>
+        </div>
+    </div>
+</div>-->
+                        
+                        <!-- test-->
+		</div>
+</div>
+
+ 
+<div class="row">
+    <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12" >
+        
+    </div>
+    <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12" >
+        <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12" >
+            <a href="#portfolioModal4" data-toggle="modal">View All</a>
+        </div>
+       <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12" >
+           <div class="pull-right">
+            <a href="#portfolioModal5" data-toggle="modal">View Archive</a>
+            </div>
+        </div>
+        
+    </div>
+    <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12" >
+        
+    </div>
+</div><br>
+<div class="row" id="horizontal_bar1" style="height:2px;background:#0e8ae8"></div><br>
+<div class="row">
+<!-- <div class="col-md-12" style="background: #0e8ae8;padding:2px 0px 2px 0px;text-align:center;font-weight:bold;width:100%;height:30px" id="notice_link">
+     <div class="col-md-6">
+            <span style="color:white"><a href="#portfolioModal4" data-toggle="modal"><p style="color:white">Click Here to See all Notices</p></a></span>
+        </div>
+        <div class="col-md-6">
+            <span style="color:white"><a href="#portfolioModal5" data-toggle="modal"><p style="color:white">Click Here to See all Archive Notices</p></a></span>
+        </div>
+                
+                
+                
+ </div>-->
+  <div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-content">
+            <div class="close-modal" data-dismiss="modal">
+               <a href="#"> <div class="fa fa-times fa-3x pull-right">
+                   
+                </div></a>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 col-lg-offset-2">
+                        <div class="modal-body">
+                            <h2>Notices</h2>
+                            <hr class="divider">
+                               <div class="alert alert-danger">
+    
+  <p>Notice Not Available</p>
+</div>
+
+    <div class="alert alert-danger">
+    
+  <p>Short Courses Not Available</p>
+</div>
+
+
+    <div class="alert alert-danger">
+    
+  <p>Exam List Not Available</p>
+</div>
+
+
+    <div class="alert alert-danger">
+    
+  <p>Seminar List Not Available</p>
+</div>
+                                <div class="alert alert-danger">
+    
+  <p>Other Information List Not Available</p>
+</div>
+
+                            <button type="button" class="btn btn-default" data-dismiss="modal"><i class="fa fa-times"></i> Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- ==============================================================================================================================  -->
+    <!-- archive notices starts-->
+    <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" role="dialog" aria-hidden="true">
+ <div class="modal-content">
+            <div class="close-modal" data-dismiss="modal">
+               <a href="#"> <div class="fa fa-times fa-3x pull-right">
+                   
+                </div></a>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 col-lg-offset-2">
+                        <div class="modal-body">
+                            <h2>Notices</h2>
+                            <hr class="divider">
+                               <div class="alert alert-danger">
+    
+  <p>Notice Not Available</p>
+</div>
+
+    <div class="alert alert-danger">
+    
+  <p>Short Courses Not Available</p>
+</div>
+
+
+    <div class="alert alert-danger">
+    
+  <p>Exam List Not Available</p>
+</div>
+
+
+    <div class="alert alert-danger">
+    
+  <p>Seminar List Not Available</p>
+</div>
+                                <div class="alert alert-danger">
+    
+  <p>Other Information List Not Available</p>
+</div>
+
+                            <button type="button" class="btn btn-default" data-dismiss="modal"><i class="fa fa-times"></i> Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+    <!-- archiv notices ends -->
+</div><br>
+
+<script>
+       var myIndexx = 0;
+        carousell();
+
+        function carousell() {
+          var ii;
+          var xx = document.getElementsByClassName("resSlides");
+          for (ii = 0; ii < xx.length; ii++) {
+          xx[ii].style.display = "none";  
+         }
+        myIndexx++;
+        if (myIndexx > xx.length) {myIndexx = 1}    
+        xx[myIndexx-1].style.display = "block";  
+        setTimeout(carousel, 3000); // Change image every 3 seconds
+        }
+</script>
+<style>
+hr {
+    border: none;
+    height: 2px;
+    background-color: #0E8AE8; /* Modern Browsers */
+}    
+</style>
+
+<div class="row well" style="background:#fbfaf9;" >
+    <div class="col-lg-12 col-md-12" style="background:#fbfaf9;">
+        <div class="row" id="fmenu">
+            <div class="col-lg-2 col-md-2 frmbtn">
+                <a href="http://113.30.248.65/index.php/links/achievements" target="_blank" class="bottomLink"><button type="button" class="btn btn-info frmbtn">Achievements</button></a><br>
+                <a href="" target="_blank" class="bottomLink"><button type="button" class="btn btn-info frmbtn">IIT (ISM) Journal (NRE)</button></a><br>
+                <a href="http://113.30.248.65/pdfs/academics/JOURNAL/ismj-1.pdf" target="_blank" class="bottomLink"><button type="button" class="btn btn-info frmbtn">Sports</button></a><br>
+                <a href="http://113.30.248.65/index.php/links/rules" target="_blank" class="bottomLink"><button type="button" class="btn btn-info frmbtn"></button></a><br>
+            </div>
+            <div class="col-lg-2 col-md-2 frmbtn">
+                <a href="http://113.30.248.65/pdfs/UGC-ANTI-RAGGING-REGULATION.pdf" target="_blank" class="bottomLink"><button type="button" class="btn btn-info frmbtn">Anti-Ragging Affidavit</button></a><br>
+                <a href="http://113.30.248.65/index.php/links/students" target="_blank" class="bottomLink"><button type="button" class="btn btn-info frmbtn">IIT (ISM) Student Society(ISS)</button></a><br>
+                <a href="http://113.30.248.65/index.php/links/international_students" target="_blank" class="bottomLink"><button type="button" class="btn btn-info frmbtn">Students</button></a><br>
+                <a href="http://113.30.248.65/index.php/links/sports" target="_blank" class="bottomLink"><button type="button" class="btn btn-info frmbtn"></button></a><br>
+            </div>
+            <div class="col-lg-2 col-md-2 frmbtn">
+                <a href="#" target="_blank" class="bottomLink"><button type="button" class="btn btn-info frmbtn">Facilities</button></a><br>
+                <a href="" target="_blank" class="bottomLink"><button type="button" class="btn btn-info  frmbtn">International Students</button></a><br> 
+                <a href="http://ismdhanbad.ac.in/student/ISS/" target="_blank" class="bottomLink"><button type="button" class="btn btn-info  frmbtn">Telephone Directory</button></a><br>
+                <a href="http://113.30.248.65/pdfs/TD.pdf" target="_blank"class="bottomLink"><button type="button" class="btn btn-info frmbtn"></button></a><br>
+            </div>
+            <div class="col-lg-2 col-md-2 frmbtn">
+                <a href="" target="_blank" class="bottomLink"><button type="button" class="btn btn-info  frmbtn">Forms</button></a><br>
+                <a href="http://113.30.248.65/index.php/links/forms" target="_blank" class="bottomLink"><button type="button" class="btn btn-info  frmbtn">RTI</button></a><br>
+                <a href="#" target="_blank" class="bottomLink"><button type="button" class="btn btn-info  frmbtn">Verification of student</button></a><br>
+                <a href="#" target="_blank" class="bottomLink"><button type="button" class="btn btn-info frmbtn"></button></a><br>
+            </div>
+            <div class="col-lg-2 col-md-2 frmbtn">
+                <a href="http://113.30.248.65/index.php/links/facilities" target="_blank" class="bottomLink"><button type="button" class="btn btn-info  frmbtn">Gender Sensitization</button></a><br>
+                <a href="http://113.30.248.65/index.php/links/gender_sensitization" target="_blank" class="bottomLink"><button type="button" class="btn btn-info  frmbtn">Rules</button></a><br>
+                <a href="#" target="_blank" class="bottomLink"><button type="button" class="btn btn-info  frmbtn"></button></a><br> 
+                <a href="http://113.30.248.65/pdfs/Procedure-for-Verification-of-student.pdf" target="_blank" class="bottomLink"><button type="button" class="btn btn-info  frmbtn"></button></a><br> 
+            </div>
+            
+        </div>
+    </div>
+</div>
+<!-- copyright footer-->
+<div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12" style="background:#0e8ae8; height:25px;color:white;text-align:center;padding-top:2px" id="copy_footer">
+        <span><b>Copyright &copy; Indian Institute of Technology ( Indian School of Mines ) Dhanbad</b></span>
+    </div>
+</div>
+<!-- /copyright footer-->
+<style>
+.frmbtn{
+width: 200px !important;
+margin: 3px 3px 3px 3px;
+/*padding-right: 10px;
+padding-left: 10px;*/
+}
+
+
+ </style>
+ 
+ <script>
+     $( document ).ready(function() {
+         
+           $('#fmenu').css(
+           {
+             'position': 'relative',
+             'right': '-50px'
+           });
+         
+        
+      });
+     </script>
