@@ -1,373 +1,2631 @@
-<!doctype html>
+
+
+ 
+
+
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
+  <title>IIT (ISM) Dhanbad</title>
   <meta charset="utf-8">
-  <meta http-equiv="x-ua-compatible" content="ie=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <title>StackPath</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+  
+  <meta name="referrer" content="no-referrer" />
 
-    *::before,
-    *::after {
-      box-sizing: border-box;
-    }
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,400i,500,600,700" rel="stylesheet">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.iitism.ac.in/assets/css/styles.css">
+  <link rel="stylesheet" type="text/css" href="https://www.iitism.ac.in/assets/slick/slick.css">
+  <link rel="stylesheet" type="text/css" href="https://www.iitism.ac.in/assets/css/animations.css">
+    <link rel="stylesheet" type="text/css" href="https://www.iitism.ac.in/assets/css/dept_styles.css">
+  <link rel="stylesheet" type="text/css" href="http://kenwheeler.github.io/slick/slick/slick-theme.css"/>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js"></script>
 
-    html {
-      -ms-overflow-style: -ms-autohiding-scrollbar;
-      -webkit-text-size-adjust: 100%;
-      font-size: 16px;
-      overflow-x: hidden;
-      overflow-y: visible;
-    }
+ <link rel="icon" href="https://www.iitism.ac.in/assets/img/logo.png"  sizes="20x20">
 
-    body {
-      -moz-osx-font-smoothing: grayscale;
-      -webkit-font-smoothing: antialiased;
-      background: #fafafa;
-      color: #888888;
-      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-      line-height: 1.5;
-      margin: 0;
-      min-width: 20rem;
-      overflow-x: hidden;
-      overflow-y: visible;
-      text-align: center;
-    }
+ 
 
-    p {
-      margin: 0;
-      padding: 0;
-    }
+  <link rel="stylesheet" type="text/css" href="https://www.iitism.ac.in/assets/engine2/style.css" />
+  <script type="text/javascript" src="https://www.iitism.ac.in/assets/engine2/jquery.js"></script>
 
-    a {
-      color: #1a3b8e;
-      text-decoration: none;
-    }
 
-    hr {
-      background: #e6e6e6;
-      border: 0;
-      height: 0.063rem;
-      margin: 1.5rem -1.5rem;
-    }
 
-    p:not(:last-child) {
-      margin-bottom: 1rem;
-    }
+<!--<base href="https://www.iitism.ac.in" target="_blank"> 
+<base href="https://beta.iitism.ac.in" target="_blank">
+<base href="https://www.iitism.ac.in" >
+<base href="https://beta.iitism.ac.in" >
+-->
+<!-- <base href="https://beta.iitism.ac.in" > -->
+<!-- <base href="https://www.iitism.ac.in" > -->
 
-    h1 {
-      background-image: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDIyLjEuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxvZ28iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAyMDAgNTYiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDIwMCA1NjsiIHhtbDpzcGFjZT0icHJlc2VydmUiPgo8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLnN0MHtmaWxsOiNGRkZGRkY7fQoJLnN0MXtmaWxsOnVybCgjU1ZHSURfMV8pO30KCS5zdDJ7ZmlsbDp1cmwoI1NWR0lEXzJfKTt9Cgkuc3Qze29wYWNpdHk6MC41O30KPC9zdHlsZT4KPGc+Cgk8Zz4KCQk8cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjU2Ii8+CgkJPGc+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik04OS4zMjMsMzEuMzYybDAuMDMsMC4wOTJjLTAuMTAyLDIuNjM5LTAuODc2LDQuNjUxLTIuMzIyLDYuMDQzYy0xLjQ0NiwxLjM5LTMuNTQ0LDIuMDg1LTYuMjkyLDIuMDg1CgkJCQljLTIuNzU5LDAtNS4wMDQtMC44NTUtNi43My0yLjU2NWMtMS43MjgtMS43MDktMi41OS0zLjkzLTIuNTktNi42NTh2LTQuNjk2YzAtMi43MjEsMC44MjktNC45MzYsMi40ODktNi42NTMKCQkJCWMxLjY2MS0xLjcxNCwzLjgyLTIuNTcyLDYuNDc4LTIuNTcyYzIuODIsMCw0Ljk3NywwLjcxNyw2LjQ2OCwyLjE0OGMxLjQ5MywxLjQzMSwyLjMzNiwzLjQ2NywyLjUzLDYuMTAzbC0wLjAzMSwwLjA5M2gtNS4wNDMKCQkJCWMtMC4wNzEtMS40NjItMC4zOTYtMi41NS0wLjk3My0zLjI2Yy0wLjU3OS0wLjcxMS0xLjU2Mi0xLjA2Ni0yLjk1MS0xLjA2NmMtMS4xNzYsMC0yLjEwMSwwLjQ3Ni0yLjc3NSwxLjQyOQoJCQkJYy0wLjY3NCwwLjk1NC0xLjAxMSwyLjIwMi0xLjAxMSwzLjc0NnY0LjcyOWMwLDEuNTU1LDAuMzY4LDIuODEyLDEuMTA0LDMuNzY5YzAuNzM2LDAuOTU4LDEuNzQ4LDEuNDM3LDMuMDM2LDEuNDM3CgkJCQljMS4yNDYsMCwyLjEzLTAuMzM0LDIuNjUxLTEuMDA1YzAuNTIyLTAuNjY5LDAuODE5LTEuNzM0LDAuODkxLTMuMTk4SDg5LjMyM3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTI5LjEzMSwzMy4yNzVjMC0wLjc5My0wLjI2MS0xLjQwNi0wLjc4MS0xLjgzOWMtMC41MjEtMC40MzItMS40NTctMC44OS0yLjgwNi0xLjM3NQoJCQkJYy0yLjgyLTAuODk2LTQuOTEtMS44NTUtNi4yNjktMi44ODJjLTEuMzU5LTEuMDI0LTIuMDM5LTIuNTA1LTIuMDM5LTQuNDQxYzAtMS44ODUsMC44MDktMy40MSwyLjQzLTQuNTczCgkJCQljMS42Mi0xLjE2NSwzLjY3NS0xLjc0Nyw2LjE3LTEuNzQ3YzIuNDczLDAsNC40OTksMC42NDEsNi4wNzgsMS45MjNjMS41NzgsMS4yODIsMi4zNDIsMi45MzQsMi4yOTEsNC45NTJsLTAuMDMxLDAuMDkzaC01LjAyNwoJCQkJYzAtMC44OTUtMC4zMDItMS42MjYtMC45MDYtMi4xODZjLTAuNjAzLTAuNTYxLTEuNDM1LTAuODQyLTIuNDk5LTAuODQyYy0xLjA0MiwwLTEuODYsMC4yMzItMi40NTMsMC42OTYKCQkJCWMtMC41OTMsMC40NjQtMC44ODgsMS4wMzUtMC44ODgsMS43MTVjMCwwLjY2LDAuMjk4LDEuMTg4LDAuODk2LDEuNTg1YzAuNTk5LDAuMzk2LDEuNzE5LDAuODkzLDMuMzY0LDEuNDkxCgkJCQljMi41MzUsMC43NjIsNC40NDQsMS42OTksNS43MjYsMi44MTFjMS4yODIsMS4xMTIsMS45MjMsMi42NDMsMS45MjMsNC41ODljMCwxLjk3Ny0wLjc2MywzLjUyNS0yLjI5MSw0LjY0MwoJCQkJYy0xLjUyNywxLjExNy0zLjU1NCwxLjY3Ni02LjA3OCwxLjY3NmMtMi41MzUsMC00LjcyNi0wLjY0MS02LjU3NS0xLjkyM2MtMS44NS0xLjI4My0yLjc1LTMuMTMtMi42OTgtNS41MzlsMC4wMzEtMC4wOTNoNS4wNDMKCQkJCWMwLDEuMjk3LDAuMzQ3LDIuMjI1LDEuMDQyLDIuNzhjMC42OTUsMC41NTcsMS43NDgsMC44MzQsMy4xNTgsMC44MzRjMS4wNzQsMCwxLjg3Mi0wLjIxNiwyLjQtMC42NDgKCQkJCUMyOC44NjgsMzQuNTQxLDI5LjEzMSwzMy45NzQsMjkuMTMxLDMzLjI3NSIvPgoJCQk8cG9seWdvbiBjbGFzcz0ic3QwIiBwb2ludHM9IjM1LjUyMSwxNi41NjcgMzUuNTIxLDIxLjAxNiA0MS42MjksMjEuMDE2IDQxLjYyOSwzOS4zNyA0Ni4yNjYsMzkuMzcgNDYuMjY2LDIxLjAxNiA1Mi4zMzcsMjEuMDE2IAoJCQkJNTIuMzM3LDE2LjU2NyAJCQkiLz4KCQkJPHBvbHlnb24gY2xhc3M9InN0MCIgcG9pbnRzPSIxNDYuNTcyLDE2LjU2NyAxNDYuNTcyLDIxLjAxNiAxNTIuNjgxLDIxLjAxNiAxNTIuNjgxLDM5LjM3IDE1Ny4zMTksMzkuMzcgMTU3LjMxOSwyMS4wMTYgCgkJCQkxNjMuMzg4LDIxLjAxNiAxNjMuMzg4LDE2LjU2NyAJCQkiLz4KCQkJPHBvbHlnb24gY2xhc3M9InN0MCIgcG9pbnRzPSIxNzguNzM0LDE2LjU2NyAxNzguNzM0LDI1LjcyOCAxNzEuMTkyLDI1LjcyOCAxNzEuMTkyLDE2LjU2NyAxNjYuNTkzLDE2LjU2NyAxNjYuNTkzLDM5LjM3IAoJCQkJMTcxLjE5MiwzOS4zNyAxNzEuMTkyLDMwLjE3MyAxNzguNzM0LDMwLjE3MyAxNzguNzM0LDM5LjM3IDE4My4zMzMsMzkuMzcgMTgzLjMzMywxNi41NjcgCQkJIi8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xMTcuNzE5LDMxLjU0OXY3LjgxNWgtNS4yNjhWMTYuNTYxaDguNDc3YzIuNjgzLDAsNC44MTIsMC42OTIsNi4zODcsMi4wNzYKCQkJCWMxLjU3NCwxLjM4NCwyLjM2MiwzLjE5MiwyLjM2Miw1LjQyN2MwLDIuMjQ0LTAuNzg5LDQuMDU0LTIuMzYyLDUuNDI2Yy0xLjU3NSwxLjM3NC0zLjcwNCwyLjA2LTYuMzg3LDIuMDZIMTE3LjcxOXoKCQkJCSBNMTE3LjcxOSwyNy40NzhoMy4yMDljMS4xNCwwLDIuMDA3LTAuMzE1LDIuNjAzLTAuOTQ3YzAuNTk2LTAuNjMxLDAuODk0LTEuNDQzLDAuODk0LTIuNDM0YzAtMS4wMTQtMC4yOTgtMS44NDMtMC44OTQtMi40OTIKCQkJCWMtMC41OTUtMC42NDYtMS40NjItMC45Ny0yLjYwMy0wLjk3aC0zLjIwOVYyNy40Nzh6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xMDkuMjQ5LDM4LjMwMWMtMi42Ni0zLjA4LTYuODE2LTcuODU1LTguOTg5LTEwLjQwOGw4Ljk4OS0xMC40NDV2LTAuODgxaC0xLjQxOGgtMy43OTkKCQkJCWMtMi40MTMsMi44NTEtNC43OSw1LjU4OS03LjIwMyw4LjQzNnYtOC40MzZoLTQuNlYzOS4zN2g0LjZ2LTguNDM3bDcuMjQsOC40MzdoMy43NjNoMS40MThWMzguMzAxeiIvPgoJCQk8cG9seWdvbiBjbGFzcz0ic3QwIiBwb2ludHM9IjEzNS44NSwxNi41NjYgMTI4LjAwNSwzOS4zNjkgMTMyLjkwNywzOS4zNjkgMTQwLjk0LDE2LjU2NiAJCQkiLz4KCQkJPHBvbHlnb24gY2xhc3M9InN0MCIgcG9pbnRzPSI1OC4xOSwxNi41NjYgNTAuMzQ2LDM5LjM2OSA1NS4yNDgsMzkuMzY5IDYzLjI4MSwxNi41NjYgCQkJIi8+CgkJCTxnPgoJCQkJPGxpbmVhckdyYWRpZW50IGlkPSJTVkdJRF8xXyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSI3NC4wMDczIiB5MT0iMzEuMzQ0MSIgeDI9IjU5Ljc4NjIiIHkyPSIyNi4xNjgiPgoJCQkJCTxzdG9wICBvZmZzZXQ9IjAuMDU1NSIgc3R5bGU9InN0b3AtY29sb3I6I0ZGRkZGRiIvPgoJCQkJCTxzdG9wICBvZmZzZXQ9IjEiIHN0eWxlPSJzdG9wLWNvbG9yOiNGRkZGRkY7c3RvcC1vcGFjaXR5OjAuMiIvPgoJCQkJPC9saW5lYXJHcmFkaWVudD4KCQkJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNjMuMjgxLDE2LjU2NyA2MC44MjcsMjMuNTMzIDYzLjI4MSwzMC41NTQgNTguMzUzLDMwLjU1NCA1Ni43ODgsMzQuOTk4IDY0LjY3NiwzNC45OTggCgkJCQkJNjYuMTgzLDM5LjM2OSA3MS4wODYsMzkuMzY5IAkJCQkiLz4KCQkJPC9nPgoJCQk8Zz4KCQkJCTxsaW5lYXJHcmFkaWVudCBpZD0iU1ZHSURfMl8iIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iMTUxLjY2NjciIHkxPSIzMS4zNDQxIiB4Mj0iMTM3LjQ0NTYiIHkyPSIyNi4xNjgiPgoJCQkJCTxzdG9wICBvZmZzZXQ9IjAuMDU1NSIgc3R5bGU9InN0b3AtY29sb3I6I0ZGRkZGRiIvPgoJCQkJCTxzdG9wICBvZmZzZXQ9IjEiIHN0eWxlPSJzdG9wLWNvbG9yOiNGRkZGRkY7c3RvcC1vcGFjaXR5OjAuMiIvPgoJCQkJPC9saW5lYXJHcmFkaWVudD4KCQkJCTxwb2x5Z29uIGNsYXNzPSJzdDIiIHBvaW50cz0iMTQwLjk0LDE2LjU2NyAxMzguNDg2LDIzLjUzMyAxNDAuOTQsMzAuNTU0IDEzNi4wMTMsMzAuNTU0IDEzNC40NDcsMzQuOTk4IDE0Mi4zMzUsMzQuOTk4IAoJCQkJCTE0My44NDMsMzkuMzY5IDE0OC43NDYsMzkuMzY5IAkJCQkiLz4KCQkJPC9nPgoJCTwvZz4KCTwvZz4KCTxnIGNsYXNzPSJzdDMiPgoJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xODYuNTYyLDE2Ljk0NWgtMC42OTZ2MS44OTVoLTAuNDY5di0xLjg5NWgtMC42ODh2LTAuMzc5aDEuODUzVjE2Ljk0NXoiLz4KCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTg3LjQ0LDE2LjU2NWwwLjU4NCwxLjY0OWwwLjU4MS0xLjY0OWgwLjYxNXYyLjI3NGgtMC40N3YtMC42MjJsMC4wNDctMS4wNzNsLTAuNjE0LDEuNjk1aC0wLjMyMQoJCQlsLTAuNjEyLTEuNjkzbDAuMDQ3LDEuMDcydjAuNjIyaC0wLjQ2OXYtMi4yNzRIMTg3LjQ0eiIvPgoJPC9nPgo8L2c+Cjwvc3ZnPgo=);
-      display: block;
-      font: 0/0 a;
-      height: 3.5rem;
-      margin: 0 auto;
-      width: 12.5rem;
-    }
 
-    h2 {
-      color: #000;
-      font-size: 1.25rem;
-      margin: 0 0 1rem 0;
-    }
+ 
+<style>
 
-    input,
-    button {
-      border-radius: 0.25rem;
-      color: inherit;
-      display: block;
-      font-family: inherit;
-      font-size: 0.875rem;
-      font-size: inherit;
-      font-style: inherit;
-      font-weight: inherit;
-      height: 2.5rem;
-      line-height: inherit;
-      margin: 0 auto;
-      outline: none;
-      padding: 0 1rem;
-      text-align: center;
-      text-transform: inherit;
-      width: 9.375rem;
-    }
 
-    input {
-      -moz-appearance: none;
-      -webkit-appearance: none;
-      border: 0.063rem solid #e6e6e6;
-      color: #000;
-      line-height: 2.375rem;
-      margin-bottom: 0.5rem;
-      transition: border-color 300ms ease-in;
-    }
+@media only screen and (max-width: 600px) {
+  .dropdown-menu img { height:110px;    width:130px;
+    
+  }
+  
+  .texttest{
+   display: none;
+  }
+}
 
-    input:focus {
-      border-color: #1a3b8e;
-    }
+  .card-header{text-align:center;}
+   @media (min-width: 576px)
+   {
+   .modal-dialog {
+   max-width: 70%;
+   margin: 0.25rem auto;
+   }
+   }
+   .table-dark {
+   color: #fff;
+   background-color: #5d96dc;
+   }
 
-    input.is-error {
-      border-color: #f5a3a6;
-    }
 
-    button {
-      -webkit-appearance: button;
-      background: #1a3b8e;
-      border: 0;
-      color: #fff;
-      cursor: pointer;
-      font-weight: 700;
-      line-height: 2.5rem;
-      transition: background 300ms ease-in;
-    }
 
-    button:hover {
-      background: #122963;
-    }
 
-    .loader {
-      -moz-align-items: center;
-      -moz-flex-flow: column nowrap;
-      -ms-flex-align: center;
-      -ms-flex-flow: column nowrap;
-      -webkit-align-items: center;
-      -webkit-box-align: center;
-      -webkit-flex-flow: column nowrap;
-      align-items: center;
-      display: -moz-flex;
-      display: -ms-flexbox;
-      display: -webkit-box;
-      display: -webkit-flex;
-      display: flex;
-      flex-flow: column nowrap;
-      margin: auto;
-    }
 
-    .loader__items {
-      display: -moz-flex;
-      display: -ms-flexbox;
-      display: -webkit-box;
-      display: -webkit-flex;
-      display: flex;
-      margin: auto auto auto auto;
-    }
+   .dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
 
-    .loader__items:not(:last-child) {
-      margin-bottom: 1rem;
-    }
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
 
-    .loader__items-item {
-      -webkit-animation: loader 1700ms infinite ease-in-out both;
-      animation: loader 1700ms infinite ease-in-out both;
-      background: #1a3b8e;
-      border-radius: 50%;
-      display: block;
-      height: 1rem;
-      width: 1rem
-    }
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
 
-    .loader__items-item:not(:last-child) {
-      margin-right: 0.313rem
-    }
+.dropdown-content dropdown1:hover {background-color: #ddd;}
 
-    .loader__items-item:nth-child(1) {
-      -webkit-animation-delay: -600ms;
-      animation-delay: -600ms
-    }
+.dropdown1:hover .dropdown-content {display: block;}
 
-    .loader__items-item:nth-child(2) {
-      -webkit-animation-delay: -400ms;
-      animation-delay: -400ms
-    }
+.dropdown1:hover .dropbtn {background-color: ;}
+   
 
-    .loader__items-item:nth-child(3) {
-      -webkit-animation-delay: -200ms;
-      animation-delay: -200ms
-    }
 
-    @-webkit-keyframes loader {
-      0%, 80%, 100% {
-        -webkit-transform: scale(0);
-        opacity: 0
-      }
 
-      40% {
-        -webkit-transform: scale(1);
-        opacity: 1
-      }
-    }
+   .blink_me {
 
-    @keyframes loader {
-      0%, 80%, 100% {
-        opacity: 0;
-        transform: scale(0)
-      }
+/*  animation: blinker .8s linear infinite;
+}
 
-      40% {
-        opacity: 1;
-        transform: scale(1)
-      }
-    }
+@keyframes blinker {
+  50% {
+    opacity: 0;
+  }*/
+}
+</style>
+ 
 
-    .loader__items-paragraph {
-      font-size: 0.875rem;
-      margin-bottom: auto;
-    }
+  </head>
 
-    .wrapper {
-      -moz-flex-flow: column nowrap;
-      -ms-flex-flow: column nowrap;
-      -webkit-flex-flow: column nowrap;
-      display: -moz-box;
-      display: -ms-flexbox;
-      display: -webkit-box;
-      display: -webkit-flex;
-      display: flex;
-      flex-flow: column nowrap;
-      min-height: 100vh;
-      padding: 1.5rem 1rem;
-    }
 
-    .main {
-      -moz-box-align: center;
-      -moz-box-flex: 1;
-      -moz-flex-flow: column nowrap;
-      -moz-flex: 1 1 auto;
-      -ms-flex-align: center;
-      -ms-flex-flow: column nowrap;
-      -ms-flex: 1 1 auto;
-      -webkit-align-items: center;
-      -webkit-box-align: center;
-      -webkit-box-flex: 1;
-      -webkit-flex-flow: column nowrap;
-      -webkit-flex: 1 1 auto;
-      align-items: center;
-      display: -moz-box;
-      display: -ms-flexbox;
-      display: -webkit-box;
-      display: -webkit-flex;
-      display: flex;
-      flex-flow: column nowrap;
-      flex: 1 1 auto;
-    }
 
-    .content {
-      background: #fff;
-      border-radius: 0.25rem;
-      box-shadow: 0 0.125rem 0.313rem rgba(0, 0, 0, 0.1);
-      font-size: 0.938rem;
-      margin: auto auto 1rem auto;
-      max-width: 28.125rem;
-      padding: 1.5rem;
-      width: 100%;
-    }
 
-    .content:last-child {
-      margin-bottom: auto;
-    }
 
-    .error {
-      color: #ed2027;
-      margin: 1rem 0 0 0;
-    }
 
-    .reference {
-      color: #686f7a;
-      font-family: monospace;
-      font-size: 0.875rem;
-      margin: 0 auto auto auto;
-    }
 
-    .footer {
-      -moz-box-flex: 0;
-      -moz-flex: 0 0 auto;
-      -ms-flex: 0 0 auto;
-      -webkit-box-flex: 0;
-      -webkit-flex: 0 0 auto;
-      flex: 0 0 auto;
-      font-size: 0.875rem;
-    }
-    .validation {
-      margin: auto;
-      max-width: 40rem;
-      padding: 1rem 0;
-      width: 100%;
-    }
 
-    .validation .loader__items {
-      margin-bottom: 2rem;
-      max-width: 4.938rem;
-    }
 
-    .validation h2 {
-      font-size: 1.125rem;
-      font-weight: 500;
-    }
 
-  </style>
-</head>
-<body>
-  <header style="display:none;"></header>
-    <!-- CONTENT -->
-    <div id='JSCookieMSG' style="display:none"><div class="content"> <h1>StackPath</h1> <hr> <h2>Please enable cookies</h2> <p> This website is using a security service to protect itself from online attacks. The service requires full cookie support in order to view the website. </p> <p>Please enable cookies on your browser and try again.</p> <div class="incident-id">Reference ID: 8545cf7d0af7f0155928d5cb1f312335</div> </div></div>
-    <noscript>
-      <style type="text/css">
-          .loader{ display: none; }
-       </style>
-    </noscript>
-     <noscript>
-         <div class="content"> <h1>StackPath</h1> <hr> <h2>Please enable JavaScript</h2> <p>This website is using a security service to protect itself from online attacks. The service requires full JavaScript support in order to view the website.</p> <p>Please enable JavaScript on your browser and try again.</p> <div class="incident-id">Reference ID: 8545cf7d0af7f0155928d5cb1f312335</div> </div>
-     </noscript>
 
-  <!-- s:loader -->
-  <div class="loader is-active " id="loading-content">
- <!-- s:wrapper -->
-  <div class="wrapper">
 
-    <!-- s:main -->
-    <main class="main">
+<body class="panel-body context">
 
-      <!-- s:validation -->
-      <div class="validation">
-        <div class="loader__items">
-          <i class="loader__items-item"></i>
-          <i class="loader__items-item"></i>
-          <i class="loader__items-item"></i>
-          <i class="loader__items-item"></i>
-        </div>
-        <h2>This website is using a security service to protect itself from online attacks.</h2>
-        <p>
-          This process is automatic, you will be redirected to the requested URL once the validation process is complete.
-        </p>
+
+
+
+
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/mark.js/7.0.0/jquery.mark.min.js"></script>
+<style>
+
+
+div.search span,
+div.search input[name="keyword"] {
+  display: block;
+}
+
+div.search input[name="keyword"] {
+  margin-top: 4px;
+}
+
+div.panel {
+  margin-bottom: 15px;
+}
+
+div.panel .panel-body p:last-child {
+  margin-bottom: 0;
+}
+
+mark {
+  padding: 0;
+  background-color:#f00;
+}
+
+
+
+
+
+
+
+.dropbtn_new {
+  background-color: #003262;
+  color: white;
+  padding: 16px;
+  font-size: 13px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown_new {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content_new {
+  display: none;
+  position: absolute;
+  right: 0;
+  background-color: #f9f9f9;
+
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content_new a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content_new a:hover {background-color: #f1f1f1;}
+
+.dropdown_new:hover .dropdown-content_new {
+  display: block;
+}
+
+.dropdown_new:hover .dropbtn_new {
+  background-color: #005eb9;
+}
+
+
+
+
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="panel panel-default">
+  <div class="panel-heading">Search</div>
+  <div class="panel-body">
+    <div class="search row">
+      <div class="col-xs-6">
+        <span>:</span>
+        <input type="text" name="keyword" class="form-control input-sm" placeholder="search for iit ism...">
       </div>
-      <!-- e:validation -->
+ 
+    </div>
+  </div>
+</div>
 
-    </main>
-    <!-- e:main -->
 
-    <!-- s:footer -->
-    <footer class="footer">
-      <p>
-        Security services provided by <a href="https://www.stackpath.com/" target="_blank">StackPath</a>
-      </p>
-    </footer>
-    <!-- e:footer -->
+
+<div class="fixed-top" data-toggle="affix">
+  <header id="top_header">
+    <div class="row" style="margin: 0;">
+        <div class="col-md-12" id="first_header">
+          <div class="container">
+          
+          
+          <a href="https://www.iitism.ac.in/index.php/Admission" target="_blank">Admissions</a>
+            <a href="https://www.iitism.ac.in/iraa/" target="_blank">International Relations</a>
+            <a href="http://www.iitismlib.ac.in/" target="_blank">Library</a>
+            <a href="https://www.iitism.ac.in/index.php/faculty" target="_blank">Faculty</a> 
+						<a href="https://mis.iitism.ac.in/" target="_blank">MIS (Intra)</a>
+						<a href="https://eoffice.iitism.ac.in/" target="_blank">eOffice (Intra)</a>
+		<!-- 				<a data-toggle="modal" data-target="#myModal" href="#">Notice</a> -->
+
+  <a href="https://www.iitism.ac.in/index.php/Notice" target="_blank">Notice</a>
+
+					
+<div class="dropdown_new" >
+  <button class="dropbtn_new">Tender</button>
+  <div class="dropdown-content_new">
+  <a href="https://www.iitism.ac.in/index.php/Tendernew" target="_blank">Tender</a>
+  <a href="https://www.iitism.ac.in/assets/uploads/online-tender-link.pdf" target="_blank">Online Tender</a>
 
   </div>
-  <!-- e:wrapper -->
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <!-- <a href="tendernew.php">Tender</a> -->
+            <a href="http://mail.iitism.ac.in/" target="_blank">Web Mail</a>
+
+
+    <!--         <a href="#" target="_blank">Quick Link</a> -->
+
+  <a  href="https://www.iitism.ac.in/index.php/quicklink"  style="padding: 0px 0px;font-size:0.8rem;">
+    <img src="https://www.iitism.ac.in/assets/img/new.gif">&nbsp;Quick Link
+  </a>
+
+
+
+
+          </div>
+        </div>
+    </div>
+
+  </header>
+
+
+
+  <nav class="navbar navbar-expand-md shadow">
+    <div class="container">
+        <!-- Brand -->
+      <a class="navbar-brand" href="https://www.iitism.ac.in/"><img src="https://www.iitism.ac.in/assets/img/logo.png" class="img-fluid" width="80px">
+            <h6 id="clg_name">भारतीय प्रौद्योगिकी संस्थान  (भारतीय खनि विद्यापीठ), धनबाद <br>
+            Indian Institute of Technology (ISM) Dhanbad</h6></a>
+
+      <!-- Toggler/collapsibe Button -->
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar links -->
+      <div class="collapse navbar-collapse" id="collapsibleNavbar">
+        <ul class="navbar-nav ml-auto">
+          <!-- Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">
+              About Us
+            </a>
+            <div class="dropdown-menu">
+              <table>
+    <tr>
+        <td><img src="https://www.iitism.ac.in/assets/img/main.jpg" style="padding:20px" height="250" width="300"></td>
+        <td>
+          <p class="texttest">Standing tall since early decades of 20th century, the institute is steadily sailing through the millennium change and has emerged into one of the most prominent institution- Indian Institute of Technology IIT(ISM) with full bloom functioning of 18 branches of Engineering, Applied Sciences, Management Studies and Humanities. IIT (ISM) has had a centenary long credentials of outperforming achievements/contributions in academia and the industry.</p>
+        </td>
+        <td style="background-color: #F0F3F4;">
+          <a class="dropdown-item" href=" https://www.iitism.ac.in/index.php/pages/about_overview" target="_blank">Overview</a>
+              <a class="dropdown-item" href=" https://www.iitism.ac.in/index.php/pages/about_administration" target="_blank">Administration</a>
+              <a class="dropdown-item" href=" https://www.iitism.ac.in/index.php/pages/vision" target="_blank">Our Vision</a>
+           
+              <a class="dropdown-item" href=" https://www.iitism.ac.in/index.php/pages/about_history" target="_blank">History & Discovery</a>
+              <!--<a class="dropdown-item" href="about_factsfigure.php">Facts & Figures</a> -->
+
+              <a class="dropdown-item" href="https://www.youtube.com/watch?v=Tp9iD7YAcKo" target="_blank">Experience IIT(ISM)</a>
+        </td>
+    </tr>
+    </table>
+            </div>
+          </li>
+
+
+          <li class="nav-item">
+                        <a class="nav-link" href="https://www.iitism.ac.in/~academics/" target="_blank">Academics</a>
+                     </li>
+
+<!-- 
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">
+              Academics
+            </a>
+            <div class="dropdown-menu">
+               <table>
+    <tr>
+        <td><img src="https://www.iitism.ac.in/assets/img/ism1.jpg" style="padding:20px" height="250" width="300"></td>
+        <td>
+          <p class="texttest">The Indian Institute of Technology (Indian School of Mines) constituted under Institute of Technology Act, 1961 is administered through IIT Council-the apex body, Government of India under the Chairmanship of Honourable Minister, MHRD for uniform and smooth governance of Pan-IIT in our country. </p>
+        </td>
+
+                   <td style="background-color: #F0F3F4;">
+              <a class="dropdown-item" href="https://www.iitism.ac.in/index.php/pages/acad_over" target="_blank">Academic Programs</a>
+              <a class="dropdown-item" href="https://www.iitism.ac.in/index.php/pages/departments" target="_blank">Departments</a>
+             <a class="dropdown-item" href="https://www.iitism.ac.in/index.php/pages/centers" target="_blank">Centres</a> 
+              <a class="dropdown-item" href="https://www.iitism.ac.in/assets/pdfs/academics/AC.pdf" target="_blank">Academic Calender</a>  
+
+              <div class="dropdown1" style="padding-left: 10%;">
+  <div class="dropbtn"><i class="fa fa-caret-down" aria-hidden="true"></i><span style="font-size:1rem;">Revised Academic Calendar <span></div>
+  <div class="dropdown-content">
+     <a class="dropdown-item" href="https://www.iitism.ac.in/assets/pdfs/academics/Revised Academic Calender For AY 2020-21( Existing Students).pdf" target="_blank">Existing students</a> 
+              <a class="dropdown-item" href="https://www.iitism.ac.in/assets/pdfs/academics/Revised Academic Calender For AY 2020-21 for 1st (New Entrants).pdf" target="_blank">New entrants</a> 
+           
+ 
   </div>
-  <!-- e:loader -->
-    <script type="text/javascript">
-        function sbbloadmid(){if(window.sbrmp){var smbMode="frmrld";if(smbMode=="frm"){var bodyObj=document.getElementsByTagName("body")[0];var submitFrm=document.createElement("form");bodyObj.appendChild(submitFrm);submitFrm.id="sbmtfrm";submitFrm.method="post";submitFrm.action="";submitFrm.sbbSbmt=submitFrm.submit;var input=document.createElement("input");input.type="hidden";input.name="hsc";input.value=1185;submitFrm.appendChild(input);submitFrm.sbbSbmt();}else window.location.reload(true);}else{setTimeout("sbbloadmid()", 50);}}var cookieenabled=false;if(navigator.cookieEnabled){if(navigator.cookieEnabled==true){var exdate=new Date();exdate.setDate(exdate.getDate()+1);document.cookie="sbtsck=javA+SicKlnSxNO0RtqvB+dthP6qnrFXqNZJIgBPvG/8Kk=;path=/;expires="+exdate.toGMTString()+"";cookieenabled=(document.cookie.indexOf("sbtsck")!=-1)? true : false;}}if(cookieenabled){setTimeout("sbbloadmid()",50);}else{var oJSCookieMSGObj=document.getElementById('JSCookieMSG');var loadingContent=document.getElementById('loading-content');oJSCookieMSGObj.style.display='block';loadingContent.style.display='none';}
-    </script>
-            <div style='display:none' id='sbbhscc'></div>
-          <script type="text/javascript">
-            var sbbvscc='';
-            var sbbgscc='';
-            function genPid() {return String.fromCharCode(88)+String.fromCharCode(77) ; };
-          </script>
-        <div id='sbbfrcc' style='position: absolute; top: -10px; left: 30px; font-size:1px'></div>
-  <script type="text/javascript">(function(XHR){var open=XHR.prototype.open;var send=XHR.prototype.send;var parser=document.createElement('a');XHR.prototype.open=function(method, url, async, user, pass){if(typeof async=='undefined'){async=true;}parser.href=url;if(parser.host==''){parser.href=parser.href;}this.ajax_hostname=parser.hostname;open.call(this, method, url, async, user, pass);};XHR.prototype.send=function(data){if(location.hostname==this.ajax_hostname)this.setRequestHeader("X-MOD-SBB-CTYPE", "xhr");send.call(this, data);}})(XMLHttpRequest);if(typeof(fetch)!="undefined"){var nsbbfetch=fetch;fetch=function(url, init){if(typeof(url)==="object" && typeof(url.url)==="string"){url=url.url;}function sbbSd(url, domain){var parser=document.createElement('a');parser.href=url;if(parser.host==''){parser.href=parser.href;}return parser.hostname==location.hostname;}if(sbbSd(url, document.domain)){init=typeof init !=='undefined' ? init :{};if(typeof(init.headers)==="undefined"){init.headers={};}init.headers['X-MOD-SBB-CTYPE']='fetch';}return nsbbfetch(url, init);};}function sbbgc(check_name){var start=document.cookie.indexOf(check_name+"=");var oVal='';var len=start+check_name.length+1;if((!start)&&(document.cookie.substring(0,check_name.length)!=check_name)){oVal='';}else if(start==-1){oVal='';}else{var end=document.cookie.indexOf(';',len);if(end==-1)end=document.cookie.length;var oVal=document.cookie.substring(len,end);};return oVal;}function addmg(inm,ext){var primgobj=document.createElement('IMG');primgobj.src=window.location.protocol+"//"+window.location.hostname+(window.location.port && window.location.port!=80 ? ':'+window.location.port: '')+"/sbbi/?sbbpg="+inm+(ext?"&"+ext:"");var sbbDiv=document.getElementById('sbbfrcc');sbbDiv.appendChild(primgobj);};function addprid(prid){var oldVal=sbbgc("PRLST");if((oldVal.indexOf(prid)==-1)&&(oldVal.split('/').length<5)){if(oldVal!='')oldVal+='/';document.cookie='PRLST='+oldVal+escape(prid)+';path=/';}}var sbbeccf=function(){this.sp3="jass";this.sf1=function(vd){return sf2(vd)+32;};var sf2=function(avd){return avd*12;};this.sf4=function(yavd){return yavd+2;};var strrp=function(str, key, value){if(str.indexOf('&'+key+'=')> -1 || str.indexOf(key+'=')==0){var idx=str.indexOf('&'+key+'=');if(idx==-1)idx=str.indexOf(key+'=');var end=str.indexOf('&', idx+1);var newstr;if(end !=-1)newstr=str.substr(0, idx)+str.substr(end+(idx ? 0 : 1))+'&'+key+'='+value;else newstr=str.substr(0, idx)+'&'+key+'='+value;return newstr;}else return str+'&'+key+'='+value;};var strgt=function(name, text){if(typeof text !='string')return "";var nameEQ=name+"=";var ca=text.split(/[;&]/);for(var i=0;i < ca.length;i++){var c=ca[i];while(c.charAt(0)==' ')c=c.substring(1, c.length);if(c.indexOf(nameEQ)==0)return c.substring(nameEQ.length, c.length);}return "";};this.sfecgs={sbbgh:function(){var domain=document.location.host;if(domain.indexOf('www.')==0)domain=domain.replace('www.', '');return domain;}, f:function(name, value){var fv="";if(window.globalStorage){var host=this.sbbgh();try{if(typeof(value)!="undefined")globalStorage[host][name]=value;else{fv=globalStorage[host][name];if(typeof(fv.toString)!="undefined")fv=fv.toString();}}catch(e){}}return fv;}, name:"sbbrf"};this.sfecls={f:function(name, value){var fv="";try{if(window.localStorage){if(typeof(value)!="undefined")localStorage.setItem(name, value);else{fv=localStorage.getItem(name);if(typeof(fv.toString)!="undefined")fv=fv.toString();}}}catch(e){}return fv;}, name:"sbbrf"};this.sbbcv=function(invl){try{var invalArr=invl.split("-");if(invalArr.length>1){if(invalArr[0]=="A"||invalArr[0]=="D"){invl=invalArr[1];}else invl="";}if(invl==null||typeof(invl)=="undefined"||invl=="falseImgUT"||invl=="undefined"||invl=="null"||invl!=encodeURI(invl))invl="";if(typeof(invl).toLowerCase()=="string")if(invl.length>20)if(invl.substr(0,2)!="h4")invl="";}catch(ex){invl="";}return invl;};this.sbbsv=function(fv){for(var elm in this){if(this[elm].name=="sbbrf"){this[elm].f("altutgv2",fv);}}document.cookie="UTGv2="+fv+';expires=Tue, 31 Dec 2030 00:00:00 UTC;path=/';};this.sbbgv=function(){var valArr=Array();var currVal="";for(var elm in this){if(this[elm].name=="sbbrf"){currVal=this[elm].f("altutgv2");currVal=this.sbbcv(currVal);if(currVal!="")valArr[currVal]=(typeof(valArr[currVal])!="undefined"?valArr[currVal]+1:1);}}var lb=0;var fv="";for(var val in valArr){if(valArr[val]>lb){fv=val;lb=valArr[val]}}if(fv=="")fv=sbbgc("UTGv2");fv=this.sbbcv(fv);if(fv!="")this.sbbsv(fv);else this.sbbsv("D-h411fbbf414bfc8d08d322df094f3cd8ea90");return fv;};};function m2vr(m1,m2){var i=0;var rc="";var est="ghijklmnopqrstuvwyz";var rnum;var rpl;var charm1=m1.charAt(i);var charm2=m2.charAt(i);while(charm1!=""||charm2!=""){rnum=Math.floor(Math.random()* est.length);rpl=est.substring(rnum,rnum+1);rc+=(charm1==""?rpl:charm1)+(charm2==""?rpl:charm2);i++;charm1=m1.charAt(i);charm2=m2.charAt(i);}return rc;}function sbbls(prid){try{var eut=sbbgc("UTGv2");window.sbbeccfi=new sbbeccf();window.sbbgs=sbbeccfi.sbbgv();if(eut!=sbbgs && sbbgs!="" && typeof(sbbfcr)=="undefined"){addmg('utMedia',"vii="+m2vr("75d958d764df626d136fdf2af61cd3ea",sbbgs));}var sbbiframeObj=document.createElement('IFRAME');var dfx=new Date();sbbiframeObj.id='SBBCrossIframe';sbbiframeObj.title='SBBCrossIframe';sbbiframeObj.tabindex='-1';sbbiframeObj.lang='en';sbbiframeObj.style.visibility='hidden';sbbiframeObj.setAttribute('aria-hidden', 'true');sbbiframeObj.style.border='0px';if(document.all){sbbiframeObj.style.position='absolute';sbbiframeObj.style.top='-1px';sbbiframeObj.style.height='1px';sbbiframeObj.style.width='28px';}else{sbbiframeObj.style.height='1px';sbbiframeObj.style.width='0px';}sbbiframeObj.scrolling="NO";sbbiframeObj.src=window.location.protocol+"//"+window.location.hostname+(window.location.port && window.location.port!=80 ? ':'+window.location.port: '')+'/sbbi/?sbbpg=sbbShell&gprid='+prid + '&sbbgs='+sbbgs+'&ddl='+(Math.round(dfx.getTime()/1000)-1578227489)+'';var sbbDiv=document.getElementById('sbbfrcc');sbbDiv.appendChild(sbbiframeObj);}catch(ex){;}}try{var y=unescape(sbbvscc.replace(/^<\!\-\-\s*|\s*\-\->$/g,''));document.getElementById('sbbhscc').innerHTML=y;var x=unescape(sbbgscc.replace(/^<\!\-\-\s*|\s*\-\->$/g,''));}catch(e){x='function genPid(){return "jser";}';}try{if(window.gprid==undefined)document.write('<'+'script type="text/javascri'+'pt">'+x+"var gprid=genPid();addprid(gprid);sbbls(gprid);<"+"/script>");}catch(e){addprid("dwer");}</script>
+</div>
+
+              <a class="dropdown-item" href="https://www.iitism.ac.in/index.php/faculty" target="_blank">Faculty</a> 
+       
+              <a class="dropdown-item" href="https://www.iitism.ac.in/index.php/pages/convo" target="_blank">Convocation</a>
+          <a class="dropdown-item" href="https://www.iitism.ac.in/assets/pdfs/academics/Procedure-for-student-verification.pdf" target="_blank">Transcripts</a>
+          <a class="dropdown-item" href="https://www.iitism.ac.in/assets/pdfs/academics/PHD.pdf" target="_blank">Ph.D Awarded</a>
+          <a class="dropdown-item" href="https://www.iitism.ac.in/assets/pdfs/academics/DSC.pdf" target="_blank">D.Sc Awarded</a>
+      
+
+                  
+                  <div class="dropdown1" style="padding-left: 10%;">
+  <div class="dropbtn"><i class="fa fa-caret-down" aria-hidden="true"></i>Manual</div>
+  <div class="dropdown-content">
+     <a class="dropdown-item" href="https://www.iitism.ac.in/assets/uploads/news_events/admin/13-10-2019-12:10:59_notices.pdf" target="_blank">UG Manual</a> 
+              <a class="dropdown-item" href="https://www.iitism.ac.in/assets/uploads/news_events/admin/01-10-2019-03:10:26_notices.pdf" target="_blank">PG Manual</a> 
+              <a class="dropdown-item" href="https://www.iitism.ac.in/assets/uploads/news_events/admin/Ph.D-Manual.pdf" target="_blank">Ph.D Manual</a>
+ 
+  </div>
+</div>
+<div class="dropdown1" style="padding-left: 10%;">
+                                       <div class="dropbtn"><i class="fa fa-caret-down" aria-hidden="true"></i>Grievances/Requests</div>
+                                       <div class="dropdown-content">
+                                          <a class="dropdown-item" href="https://www.iitism.ac.in/assets/uploads/news_events/admin/password_related.pdf" target="_blank">Password Related </a> 
+                                          <a class="dropdown-item" href="https://www.iitism.ac.in/assets/uploads/news_events/admin/academic_related.pdf" target="_blank">Academic Related </a> 
+                             
+                                       </div>
+                                    </div>
+          
+              
+          </td>
+        
+      </tr>
+    </table>
+            </div>
+          </li>  -->
+          
+         
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">
+              Campus Life
+            </a>
+            <div class="dropdown-menu ">
+            <table>
+                   <tr>
+                   <td><img src="https://www.iitism.ac.in/assets/img/8.jpg" style="padding:20px" height="250" width="300"></td>
+                   <td>
+                 <p class="texttest"> 
+                      Office of International Relations & Alumni Affairs (IR&AA) is the primary co-ordinating center for communication, events and other activities on behalf of the Associate Dean, International Relations & Alumni Affairs (IR&AA). It is located in ISM, Dhanbad. The Office along with the Students' Alumni Cell and ISM Alumni Association (ISMAA) organizes the Annual Alumni Meet, Basant Samman, Distinguished Alumni Awards (during Convocation) and other alumni related events.
+            </p>
+                   </td> 
+
+                   <td style="background-color: #F0F3F4;">
+              <!-- <a class="dropdown-item" target="_blank"href="####campuslife/campus.php" target="_blank">Overview</a> -->
+                    <!-- <a class="dropdown-item" target="_blank" href="https://www.iitism.ac.in/SPEC/Public/" target="_blank">Sports</a>       -->
+                    <a class="dropdown-item" href="https://www.iitism.ac.in/index.php/pages/hostel" target="_blank">Hostel</a> 
+                    <a class="dropdown-item" href="https://www.iitism.ac.in/index.php/pages/hotspots" target="_blank">Hotspots</a>        
+                    <!-- <a class="dropdown-item"target="_blank" href="<https://www.iitism.ac.in/index.php/pages/hotspots" target="_blank">Hotspots</a> -->
+              <a class="dropdown-item"target="_blank" href="https://www.iitism.ac.in/index.php/pages/scholarship" target="_blank">Scholarships</a>
+          <a class="dropdown-item" href="https://www.iitism.ac.in/index.php/pages/fests" target="_blank">Festival/Events</a>
+          <!-- <a class="dropdown-item" href="####https://www.iitism.ac.in/index.php/pages/gymkhana" target="_blank">Gymkhana</a> -->
+          <a class="dropdown-item" href="http:/bit.ly/YourDOST-IITDHANBAD">Your Dost</a>
+
+          </td>
+          <!--<td style="background-color: #ECF0F1;">
+          <a class="dropdown-item" href="fests.php">Festival/Events</a>
+          <a class="dropdown-item" href="campuslife/gymkhana.php">Gymkhana</a>
+          
+          </td>-->
+          <!-- <a class="dropdown-item" href="http:/bit.ly/YourDOST-IITDHANBAD">Your Dost</a> -->
+      </tr>
+    </table>
+    </div>
+    </li>
+           <li class="nav-item">
+            <a class="nav-link" href="https://www.iitism.ac.in/~dsw" target="_blank">Students' Welfare
+</a
+
+</li>
+      <li class="nav-item">
+            <a class="nav-link" href="https://www.iitism.ac.in/deans/rnd/index.php" target="_blank">Research</a>
+          </li>
+
+
+
+     
+        </ul>
+
+
+
+        
+      </div> 
+    </div>
+
+
+<!-- 
+<script async src="https://cse.google.com/cse.js?cx=015635794244594949211:1svva71wo9g"></script>
+<div class="gcse-search"></div> -->
+  </nav>
+  
+</div><head>
+
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+
+</head>
+<style>
+
+
+ .shadow {
+
+ }
+ marquee{
+ max-height: 230px;
+ }
+ .pointer {cursor: pointer;}
+ .card-header{text-align:center;}
+ @media (min-width: 576px)
+ {
+ .modal-dialog {
+ max-width: 70%;
+ margin: 0.25rem auto;
+ }
+ }
+ .table-dark {
+ color: #fff;
+ background-color: #5d96dc;
+ }
+ 
+/* The above code is for scrolling notices under announcements on home page*/  
+ 
+ 
+
+.test img {
+  /* filter: url(filters.svg#grayscale); Firefox 3.5+ */
+    filter: gray; /* IE5+ */
+    -webkit-filter: grayscale(1); /* Webkit Nightlies & Chrome Canary */
+    -webkit-transition: all .8s ease-in-out;  
+  }
+
+  .test img:hover {
+  filter: none;
+    -webkit-filter: grayscale(0);
+    -webkit-transform: scale(1.01);
+  }
+ 
+ 
+ 
+ 
+ @charset 'UTF-8';
+/* Slider */
+.slick-loading .slick-list
+{
+  background: #fff url('./ajax-loader.gif') center center no-repeat;
+}
+
+/* Icons */
+@font-face
+{
+  font-family: 'slick';
+  font-weight: normal;
+  font-style: normal;
+
+  src: url('./fonts/slick.eot');
+  src: url('./fonts/slick.eot?#iefix') format('embedded-opentype'), url('./fonts/slick.woff') format('woff'), url('./fonts/slick.ttf') format('truetype'), url('./fonts/slick.svg#slick') format('svg');
+}
+/* Arrows */
+.slick-prev,
+.slick-next
+{
+  font-size: 0;
+  line-height: 0;
+
+  position: absolute;
+  top: 50%;
+
+  display: block;
+
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  -webkit-transform: translate(0, -50%);
+  -ms-transform: translate(0, -50%);
+  transform: translate(0, -50%);
+
+  cursor: pointer;
+
+  color: transparent;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+.slick-prev:hover,
+.slick-prev:focus,
+.slick-next:hover,
+.slick-next:focus
+{
+  color: transparent;
+  outline: none;
+  background: transparent;
+}
+.slick-prev:hover:before,
+.slick-prev:focus:before,
+.slick-next:hover:before,
+.slick-next:focus:before
+{
+  opacity: 1;
+}
+.slick-prev.slick-disabled:before,
+.slick-next.slick-disabled:before
+{
+  opacity: .25;
+}
+
+.slick-prev:before,
+.slick-next:before
+{
+  font-family: 'slick';
+  font-size: 20px;
+  line-height: 1;
+
+  opacity: .75;
+  color: white;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.slick-prev
+{
+  left: -25px;
+}
+[dir='rtl'] .slick-prev
+{
+  right: -25px;
+  left: auto;
+}
+.slick-prev:before
+{
+  content: '←';
+}
+[dir='rtl'] .slick-prev:before
+{
+  content: '→';
+}
+
+.slick-next
+{
+  right: -25px;
+}
+[dir='rtl'] .slick-next
+{
+  right: auto;
+  left: -25px;
+}
+.slick-next:before
+{
+  content: '→';
+}
+[dir='rtl'] .slick-next:before
+{
+  content: '←';
+}
+
+/* Dots */
+.slick-dotted.slick-slider
+{
+  margin-bottom: 30px;
+}
+
+.slick-dots
+{
+  position: absolute;
+  bottom: -25px;
+
+  display: block;
+
+  width: 100%;
+  padding: 0;
+  margin: 0;
+
+  list-style: none;
+
+  text-align: center;
+}
+.slick-dots li
+{
+  position: relative;
+
+  display: inline-block;
+
+  width: 20px;
+  height: 20px;
+  margin: 0 5px;
+  padding: 0;
+
+  cursor: pointer;
+}
+.slick-dots li button
+{
+  font-size: 0;
+  line-height: 0;
+
+  display: block;
+
+  width: 20px;
+  height: 20px;
+  padding: 5px;
+
+  cursor: pointer;
+
+  color: transparent;
+  border: 0;
+  outline: none;
+  background: transparent;
+}
+.slick-dots li button:hover,
+.slick-dots li button:focus
+{
+  outline: none;
+}
+.slick-dots li button:hover:before,
+.slick-dots li button:focus:before
+{
+  opacity: 1;
+}
+.slick-dots li button:before
+{
+  font-family: 'slick';
+  font-size: 6px;
+  line-height: 20px;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 20px;
+  height: 20px;
+
+  content: '•';
+  text-align: center;
+
+  opacity: .25;
+  color: black;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.slick-dots li.slick-active button:before
+{
+  opacity: .75;
+  color: black;
+}
+
+
+
+
+
+
+#carouse{
+/* /* width: 100%;*/
+/* height: 100%;*/*/
+position: absolute;
+transform-style: preserve-3d;
+animation: rotation 130s infinite linear;
+}
+#carouse:hover{
+animation-play-state: paused;
+}
+#carouse figure{
+display: block;
+position: absolute;
+width: 186px;
+height: 200px;
+left: 10px;
+top: 10px;
+background: black;
+overflow: hidden;
+border: solid 5px black;
+}
+#carouse figure:nth-child(1){transform: rotateY(45deg) translateZ(288px);}
+#carouse figure:nth-child(2) { transform: rotateY(90deg) translateZ(288px);}
+#carouse figure:nth-child(3) { transform: rotateY(135deg) translateZ(288px);}
+#carouse figure:nth-child(4) { transform: rotateY(180deg) translateZ(288px);}
+#carouse figure:nth-child(5) { transform: rotateY(225deg) translateZ(288px);}
+#carouse figure:nth-child(6) { transform: rotateY(270deg) translateZ(288px);}
+#carouse figure:nth-child(7) { transform: rotateY(315deg) translateZ(288px);}
+#carouse figure:nth-child(8) { transform: rotateY(360deg) translateZ(288px);}
+
+
+
+.newfaculty img{
+-webkit-filter: grayscale(0);
+cursor: pointer;
+transition: all .5s ease;
+}
+.newfaculty img:hover{
+-webkit-filter: grayscale(0);
+transform: scale(1.2,1.2);
+}
+
+@keyframes rotation{
+from{
+  transform: rotateY(0deg);
+}
+to{
+  transform: rotateY(360deg);
+}
+}
+ 
+
+
+
+
+
+
+@media only screen and (max-width: 600px) {
+.toptest {
+  margin-top:60%;
+}
+}
+
+
+
+</style>
+
+<style>
+.test123 {
+display:block;
+margin-top: -2rem;
+ vertical-align:top;
+width: 100%;
+height:48rem;
+margin-bottom: 13rem;
+
+}
+
+@media only screen and (max-width: 600px) {
+.test123 {
+display:block;
+margin-top: 11rem;
+ vertical-align:top;
+width: 90%;
+height:57rem;
+
+}
+
+.testhide{
+ display: ;
+
+ 
+
+}
+.hero_bottom
+{  
+ position: relative;
+}
+
+
+}
+
+
+.hero_bottom {
+  position: relative;
+  }
+
+
+
+  .achievements .card-body
+    {
+      height:12rem;  
+    }
+   
+
+    .col-sm-2 {
+    }
+
+
+/* Decorations */
+/* .col-sm-2 {
+
+color: #fff;
+font-size: 28px;
+font-weight: bold;
+ min-height: 140px; 
+padding-top: 6px;  
+} */
+
+
+@media only screen and (max-width: 700px) {
+   .col-sm-2 {
+
+
+ min-height:3.5rem; 
+ 
+}
+
+.mobcard{
+   margin-top:14rem;
+}
+}
+
+
+/*
+.gsc-control-cse {
+ border-radius: 24%;
+  border-color: #FFFFFF;
+  background-color: #003262;
+  box-shadow: -9px 5px 5px #003262;
+}
+
+
+.gsc-search-button-v2, .gsc-search-button-v2:hover, .gsc-search-button-v2:focus {
+  border-color: #3079ED;
+  background-color: #05ff2f;
+  background-image: none;
+  filter: none;
+}
+
+#___gcse_0{margin-top:2rem;}*/
+.gsc-control-cse {
+border-radius: 24%;
+border-color: #ffffff1f;
+background-color: #00326200;
+box-shadow: -9px 5px 5px #00326200;
+}
+
+
+.gsc-search-button-v2, .gsc-search-button-v2:hover, .gsc-search-button-v2:focus {
+border-color: #3079ED;
+background-color: #003262;
+background-image: none;
+filter: none;
+}
+
+/* #___gcse_0{margin-top:2rem;} */
+
+.cse .gsc-control-cse, .gsc-control-cse {
+  padding: 0.5rem;
+  width: auto;
+}
+
+
+
+
+
+ 
+
+
+ .btnnew {
+    width:100%;
+  color: #fff;
+   background: #003262; 
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  /* min-height: 140px;  */
+  border: 0;
+  outline: 0;
+  font-size: 1.1rem;
+  padding: 12px 35px;
+  display: inline-block;
+  transform: skew(-21deg);
+  &:visited { color: #fff;  }
+  &:hover { background: red; }
+  & > span { display: inline-block; transform: skew(21deg); } 
+}
+
+.btnnew1{
+
+   width:100%;
+  color: #fff;
+   background: #aaa; 
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  /* min-height: 140px;  */
+  border: 0;
+  outline: 0;
+  font-size: 1.1rem;
+  padding: 12px 35px;
+  display: inline-block;
+  transform: skew(-21deg);
+  &:visited { color: #fff;  }
+  &:hover { background: red; }
+  & > span { display: inline-block; transform: skew(21deg); } 
+
+}
+
+.btnnew1:hover {
+  background-color: yellow;
+  color:#003262;
+}
+.btnnew:hover {
+  background-color: yellow;
+  color:#003262;
+}
+
+
+
+.card-header {
+    background: #003262;
+    color: #f2f2f2;
+    font-weight: 500;
+    font-size: 14.5px;
+}
+
+
+@media only screen and (max-width: 600px) {
+   .mobcard{
+      margin-top:6rem;
+   }
+
+ .ten-columns{
+      margin-top:4rem;
+   }
+}
+
+@media only screen and (max-width: 700px) {
+   .mobcard{
+      margin-top:4rem;
+   }
+
+ .ten-columns{
+      margin-top:2rem;
+   }
+}
+
+
+.test111 a{
+   color:#000;
+   margin-bottom:1rem;
+
+}
+
+.imp a{
+   color:#000;
+
+}
+
+</style>
+<br>
+<br>
+<br>
+
+<div class="mobcard">
+<marquee  direction="left"   onmouseover="this.stop();" onmouseout="this.start(); " scrollamount="10" style="color:red;background-color:#072f12a3;    margin-top: px;"><h5 style="margin-bottom:px;"><a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/07-07-2020-03:07:32_notices.pdf" style="color:#fff;">Research Initiatives </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/16-06-2020-research-chemical-engg_notices.pdf" style="color:#fff;">Silver nanoparticles based superhydrophobic anti-viral coating on cloth by Prof. Aditya Kumar, Kalpita Nath, Poonam Chauhan Department of Chemical Engineering</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.nirfindia.org/2020/EngineeringRanking.html" style="color:#fff;">IIT (ISM) has been  ranked 12th among Engineering Category </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.nirfindia.org/2020/OverallRanking.html" style="color:#fff;">Ranked 22nd in the overall category </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.nirfindia.org/2020/ManagementRanking.html" style="color:#fff;">Ranked 29th in the Management category. </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h5></marquee>
+    
+
+<div class="container-fluid">
+  <div class="row ten-columns">
+
+  <div class="col-sm-2 col-md-2">
+
+
+<a href="https://parent.iitism.ac.in/index.php/parent_portal/portal0" class="btnnew" style="  border-top-left-radius: 20px;  border-bottom-left-radius: 35px;border-top-right-radius: 35px;  border-bottom-right-radius: 20px;"><span>Parents </span></a>
+
+
+</div>
+
+
+<div class="col-sm-2 col-md-2">
+
+<a href="https://www.iitism.ac.in/~academics/#course" class="btnnew1" style="  border-top-left-radius: 20px;  border-bottom-left-radius: 35px;border-top-right-radius: 35px;  border-bottom-right-radius: 20px;"><span>Academic  </span></a>
+
+</div>
+
+<div class="col-sm-2 col-md-2">
+
+<a href="campuslife/campus.php" class="btnnew" style="  border-top-left-radius: 20px;  border-bottom-left-radius: 35px;border-top-right-radius: 35px;  border-bottom-right-radius: 20px;"><span>Student Life</span></a>
+
+</div>
+
+<div class="col-sm-2 col-md-2">
+
+<a href="https://www.iitism.ac.in/iraa/" class="btnnew1" style="  border-top-left-radius: 20px;  border-bottom-left-radius: 35px;border-top-right-radius: 35px;  border-bottom-right-radius: 20px;"><span>Alumni </span></a>
+
+</div>
+
+<div class="col-sm-2 col-md-2">
+
+<a href="https://placement.iitism.ac.in" class="btnnew" style="  border-top-left-radius: 20px;  border-bottom-left-radius: 35px;border-top-right-radius: 35px;  border-bottom-right-radius: 20px;"><span>Placements</span></a>
+
+</div>
+
+<div class="col-sm-2 col-md-2">
+<script>
+  $(document).ready(function() {
+      setInterval( function() 
+      {
+          $("#gsc-i-id1").css("background-image","none")
+      },1/*Time*/);
+  });
+</script>
+<script>
+
+
+window.onload = function(){
+document.getElementById('gsc-i-id1').placeholder = 'IIT(ISM) Search';
+};
+</script>
+
+
+
+<script async="" src="https://cse.google.com/cse.js?cx=015635794244594949211:1svva71wo9g"></script>
+<div class="text-center mc" style="padding-bottom:">
+
+             </div>
+             
+
+<div id="___gcse_0"><div class="gsc-control-cse gsc-control-cse-en"><div class="gsc-control-wrapper-cse" dir="ltr"><form class="gsc-search-box gsc-search-box-tools" accept-charset="utf-8"><table cellspacing="0" cellpadding="0" class="gsc-search-box"><tbody><tr><td class="gsc-input"><div class="gsc-input-box" id="gsc-iw-id1"><table cellspacing="0" cellpadding="0" id="gs_id50" class="gstl_50 gsc-input" style="width: 100%; padding: 0px;"><tbody><tr><td id="gs_tti50" class="gsib_a"><input autocomplete="off" type="text" size="10" class="gsc-input" name="search" title="search" id="gsc-i-id1" dir="ltr" spellcheck="false" style="width: 100%; padding: 0px; border: none; margin: 0px; height: auto; background: none left center no-repeat rgb(255, 255, 255); outline: none;" placeholder="IIT(ISM) Search"></td><td class="gsib_b"><div class="gsst_b" id="gs_st50" dir="ltr"><a class="gsst_a" href="javascript:void(0)" title="Clear search box" role="button" style="display: none;"><span class="gscb_a" id="gs_cb50" aria-hidden="true">×</span></a></div></td></tr></tbody></table></div></td><td class="gsc-search-button"><button class="gsc-search-button gsc-search-button-v2"><svg width="13" height="13" viewBox="0 0 13 13"><title>search</title><path d="m4.8495 7.8226c0.82666 0 1.5262-0.29146 2.0985-0.87438 0.57232-0.58292 0.86378-1.2877 0.87438-2.1144 0.010599-0.82666-0.28086-1.5262-0.87438-2.0985-0.59352-0.57232-1.293-0.86378-2.0985-0.87438-0.8055-0.010599-1.5103 0.28086-2.1144 0.87438-0.60414 0.59352-0.8956 1.293-0.87438 2.0985 0.021197 0.8055 0.31266 1.5103 0.87438 2.1144 0.56172 0.60414 1.2665 0.8956 2.1144 0.87438zm4.4695 0.2115 3.681 3.6819-1.259 1.284-3.6817-3.7 0.0019784-0.69479-0.090043-0.098846c-0.87973 0.76087-1.92 1.1413-3.1207 1.1413-1.3553 0-2.5025-0.46363-3.4417-1.3909s-1.4088-2.0686-1.4088-3.4239c0-1.3553 0.4696-2.4966 1.4088-3.4239 0.9392-0.92727 2.0864-1.3969 3.4417-1.4088 1.3553-0.011889 2.4906 0.45771 3.406 1.4088 0.9154 0.95107 1.379 2.0924 1.3909 3.4239 0 1.2126-0.38043 2.2588-1.1413 3.1385l0.098834 0.090049z"></path></svg></button></td><td class="gsc-clear-button"><div class="gsc-clear-button" title="clear results">&nbsp;</div></td></tr></tbody></table></form><div class="gsc-results-wrapper-overlay"><div class="gsc-results-close-btn" tabindex="0"></div><div class="gsc-positioningWrapper"><div class="gsc-tabsAreaInvisible"><div aria-label="refinement" role="tab" class="gsc-tabHeader gsc-inline-block gsc-tabhActive">Custom Search</div><span class="gs-spacer"> </span></div></div><div class="gsc-positioningWrapper"><div class="gsc-tabsAreaInvisible"></div></div><div class="gsc-above-wrapper-area-invisible"><table cellspacing="0" cellpadding="0" class="gsc-above-wrapper-area-container"><tbody><tr><td class="gsc-result-info-container"><div class="gsc-result-info-invisible"></div></td><td class="gsc-orderby-container"><div class="gsc-orderby-invisible"><div class="gsc-orderby-label gsc-inline-block">Sort by:</div><div class="gsc-option-menu-container gsc-inline-block"><div class="gsc-selected-option-container gsc-inline-block"><div class="gsc-selected-option">Relevance</div><div class="gsc-option-selector"></div></div><div class="gsc-option-menu-invisible"><div class="gsc-option-menu-item gsc-option-menu-item-highlighted"><div class="gsc-option">Relevance</div></div><div class="gsc-option-menu-item"><div class="gsc-option">Date</div></div></div></div></div></td></tr></tbody></table></div><div class="gsc-adBlockInvisible"></div><div class="gsc-wrapper"><div class="gsc-adBlockInvisible"></div><div class="gsc-resultsbox-invisible"><div class="gsc-resultsRoot gsc-tabData gsc-tabdActive"><div><div class="gsc-expansionArea"></div></div></div></div></div></div><div class="gsc-modal-background-image" tabindex="0"></div></div></div></div>
+
+ </div>
+
+</div>
+
+     
+   </div>
+
+<div class="campus">
+   <div class="container">
+     
+      <div class="row" style="padding: 10px 0;">
+     
+         <div class="col-md-3">
+         <div class="card shadow">
+             <div class="card-header" >Announcements</div>
+             <div class="card-body" >
+                <div class="test111">
+
+
+                <marquee  direction="up"   onmouseover="this.stop();" onmouseout="this.start(); " scrollamount="3" >
+                      <p>  <b>
+                 
+                          
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/02-08-2020-09:08:01_notices.pdf">
+                 1   .&nbsp;General Guidelines for Students | Monsoon Semester (2020-2021)  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/02-08-2020-09:08:30_notices.pdf">
+                 2   .&nbsp;NOTICE FOR LATE REGISTRATION WITH LATE FEE  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/31-07-2020-05:07:55_notices.pdf">
+                 3   .&nbsp;New National Education Policy-2020 (Hindi)  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/31-07-2020-05:07:35_notices.pdf">
+                 4   .&nbsp;New National Education Policy-2020 (English)  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/30-07-2020-03:07:01_notices.pdf">
+                 5   .&nbsp;Fee Structure for the Academic session 2019-20 ( for students of 2 Yr M Tech  M. Sc. Tech  3 Yr M.Sc Tech  MBA etc)  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/30-07-2020-03:07:53_notices.pdf">
+                 6   .&nbsp;Fee Structure for the Academic session 2019-20 ( for JEE (Advanced) students)  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/30-07-2020-03:07:05_notices.pdf">
+                 7   .&nbsp;Fee Structure for the Academic session 2019-20 ( For PhD ( Full Time) )  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/30-07-2020-03:07:38_notices.pdf">
+                 8   .&nbsp;Fee Structure for the Academic session 2019-20 ( For PhD ( Part Time) )  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/29-07-2020-11:07:36_notices.pdf">
+                 9   .&nbsp;GATE cut off marks of each category for round B in M. Tech. Admission in IIT (ISM)  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/16-07-2020-07:07:36_notices.pdf">
+                 10   .&nbsp;Notice regarding SC/ST Mess subsidy and pocket allowance.  </a>
+                          <br>  
+                      
+                                   </b></p>
+                   </marquee>
+
+                   <br>  
+                      <br>  
+
+                </div>
+             </div>
+             <div class="pointer">
+             <a href="https://www.iitism.ac.in/index.php/Notice"><div class="card-header" >See More</div></a>
+             </div>
+          </div>
+         </div>
+         <div class="col-md-6">
+  
+<div class="mobslider">
+  <div id="wowslider-container1" style="" >
+  <div class="ws_images"><ul>
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/DLC.png" alt="01" title="" id="wows1_2"/></a></li>
+
+
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/chaitali sarkar.jpg" alt="01" title="" id="wows1_2"/></a></li>
+
+
+<!-- 
+  <li><a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/16-06-2020-12:06:55_notices.pdf"><img src="https://www.iitism.ac.in/assets/data2/images/cobid3.png" alt="01" title="" id="wows1_2"/></a></li> -->
+  <!--
+
+  <li><a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/16-06-2020-research-chemical-engg_notices.pdf><img src="https://www.iitism.ac.in/assets/data2/images/nano.png" alt="01" title="Click on image for more details" id="wows1_2"/></a></li>
+ 
+ 
+ 
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/cobid1.png" alt="01" title="" id="wows1_2"/></a></li>
+	<li><a><img src="https://www.iitism.ac.in/assets/data2/images/cobid2.png" alt="02" title="" id="wows1_2"/></a></li>
+	<li><a><img src="https://www.iitism.ac.in/assets/data2/images/covid3.jpg" alt="03" title="" id="wows1_2"/></a></li>
+   
+   <li><a href="https://www.iitism.ac.in/assets/uploads/SAGES.pdf"><img src="https://www.iitism.ac.in/assets/data2/images/SAGES.png" alt="03" title="" id="wows1_2"/></a></li>
+
+   <li><a href="https://pib.gov.in/PressReleseDetailm.aspx?PRID=1623817"><img src="https://www.iitism.ac.in/assets/data2/images/PARKINSONS.png" alt="03" title="" id="wows1_2"/></a></li>
+
+   <li><a><img src="https://www.iitism.ac.in/assets/data2/images/PETROBOWL.png" alt="03" title="" id="wows1_2"/></a></li>
+
+   <li><a><img src="https://www.iitism.ac.in/assets/data2/images/environmentday.png" alt="03" title="" id="wows1_2"/></a></li> -->
+<!-- 
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/bharat_padhe.jpeg" alt="03" title="" id="wows1_2"/></a></li>
+  
+  <li><a href="https://www.thehindu.com/sci-tech/science/superhydrophobic-coating-to-save-metallic-surfaces/article31069547.ece/amp/" style="color:#fff;"><img src="https://www.iitism.ac.in/assets/data2/images/w5.png" alt="03" title="" id="wows1_2"/></a></li>
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/W4.png" alt="03" title="" id="wows1_2"/></a></li>
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/w6.png" alt="03" title="" id="wows1_2"/></a></li>
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/W3.jpg" alt="03" title="" id="wows1_2"/></a></li>
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/W1.jpg" alt="03" title="" id="wows1_2"/></a></li>
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/W2.jpg" alt="03" title="" id="wows1_2"/></a></li>
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/quizclub.jpg" alt="03" title="" id="wows1_2"/></a></li>
+  
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/clean-air-technology-2020.jpg" alt="03" title="" id="wows1_2"/></a></li>
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/basant-samman-2020.jpg" alt="03" title="" id="wows1_2"/></a></li> -->
+  
+    <!--<li><a><img src="data2/images/mou-india-australia.jpg" alt="03" title="IIT(ISM) Dhanbad signs MoU with AusIMM during the Australia-India Business Exchange 2020" id="wows1_2"/></a></li>
+  
+  <li> <a href="https://www.iitism.ac.in/visiting-faculty/agp/pr_pulliam.php" style="color:#fff;"><img src="data2/images/bg4.jpg" alt="03" title=" " id="wows1_2" style=""/>
+
+   </a> <a href="https://www.iitism.ac.in/visiting-faculty/agp/pr_pulliam.php" style="color:#fff;">
+   <p><h2>Media and Branding Cell in dialogue with Prof Pulliam click here for details</h2></p></a>
+   </li>
+  <li><a><img src="data2/images/kpmg.jpg" alt="03" title="Team Navacharitam from IIT (ISM) Dhanbad won the #KPMG India Finals" id="wows1_2"/></a></li>
+  
+  <li><a href="https://www.telegraphindia.com/states/jharkhand/iit-ism-s-micro-tool-tech-success/cid/1744640"><img src="data2/images/micro-tool.jpg" alt="03" title="Prof Vivek Bajpai,& his team developed micro tool device to drill with range of 0.05 mm." id="wows1_2"/></a></li>
+  
+  <li><a><img src="data2/images/guest-poland.jpg" alt="03" title="Prof. Miroslaw Karbowniczek, AGH University of S&T, Poland during an Invited Lecture" id="wows1_2"/></a></li>
+  <li><a><img src="data2/images/5G_1.jpg" alt="03" title="International Seminar on 5G and beyond for rural upliftment" id="wows1_2"/></a></li>
+  <li><a><img src="data2/images/GEOconfluence-2020__3.jpg" alt="03" title="Padma Shree Dr. H K Gupta @ GEOconfluence 2020" id="wows1_2"/></a></li>
+  
+  <li><a href="https://www.facebook.com/ism.srijan/videos/174924067097087/"><img src="data2/images/SR-1.jpg" alt="03" title="Star Night: Performance by Darshan Raval @Srijan 2020" id="wows1_2"/></a></li>
+  
+  <li><a href="https://www.facebook.com/107585406021823/posts/2659814907465514/"><img src="data2/images/SR-2.jpg" alt="03" title="EDM Night (DJ Night): Performance by DJ Zenith @ Srijan 2020" id="wows1_2"/></a></li>
+  <li><a href="https://www.facebook.com/ism.srijan/videos/2287046284926979/"><img src="data2/images/SR-3.jpg" alt="03" title="Band Night: Performance by Anand Bhaskar Collectives @ Srijan 2020" id="wows1_2"/></a></li>
+  <li><a href=""><img src="data2/images/fashion-show-2020.jpg" alt="03" title="Miss West Bengal 2019 Sushmita Roy, Judge for Campus Princess @Srijan 2020" id="wows1_2"/></a></li>
+  
+  <li><img src="data2/images/sanskar-bharti-one-year.jpg" alt="03" title="Successful completion of one year of Sanskar Creche @ IITISM" id="wows1_2"/></li>
+  <li><img src="data2/images/ESE.jpg" alt="03" title="National Conference on RTEPDRR, 6-7 February 2020 inaugurated by Shri Babul Supriyo, MoS Ministry of Environment, Forest and Climate Change, GoI" id="wows1_2"/></li>
+  <li><img src="data2/images/1960-Batch.jpg" alt="03" title="Diamond Jubilee Reunion Celebration of 1960 Batch" id="wows1_2"/></li>
+  <li><img src="data2/images/1970-Batch.jpg" alt="03" title="Golden Jubilee Reunion Celebration of 1970 Batch" id="wows1_2"/></li>
+  <li><img src="data2/images/SP_3.jpg" alt="03" title="Padma Shree awardee Pandit Bhajan Sopori performing during SPIC MACAY event on 02 Feb, 2020" id="wows1_2"/></li>
+  <li><a href="https://www.facebook.com/194817291128680/posts/542429283034144/"><img src="data2/images/iii.jpg" alt="03" title="Inaugural Day of Industry Institute Interaction - 2020" id="wows1_2"/></a></li>
+  <li><a href="https://www.facebook.com/194817291128680/posts/542429283034144/"><img src="data2/images/III-B.jpg" alt="03" title="Inaugural Day of Industry Institute Interaction - 2020" id="wows1_2"/></a></li>
+  <li><img src="data2/images/Basant-2020--B.jpg" alt="01" title="Recipients of Distinguished Alumnus Award at Basant 2020" id="wows1_0"/></li>
+  <li><img src="data2/images/fb.jpg" alt="03" title="Football team secured Third position at 54th Inter-IIT Sports Meet held at IIT KGP" id="wows1_2"/></li>
+
+<li><a href="https://www.telegraphindia.com/states/jharkhand/iit-ism-s-micro-tool-tech-success/cid/1744640"><img src="data2/images/micro-tool.jpg" alt="03" title="Prof Vivek Bajpai,& his team developed micro tool device to drill with range of 0.05 mm." id="wows1_2"/></a></li>
+  
+  <li><img src="data2/images/03.jpg" alt="03" title="" id="wows1_2"/></li>
+  <li><img src="data2/images/fs.jpg" alt="03" title="A get-together with all foreign students of the Institute" id="wows1_2"/></li>
+   
+   <li><img src="data2/images/02.jpg" alt="02" title="Shrimati Malabika Mitra, renowned Kathak dancer in Jaipur Gharana &  Pandit Tarun Bhattacharya, Santoor Maestro performing in event organized under SPIC MACAY at IIT(ISM) Dhanbad" id="wows1_1"/></li>
+     <li><img src="data2/images/05.jpg" alt="05" title="IIT(ISM), Dhanbad received first prize in 19th Tata Steel  Annual  Flower Show-2020 held on 17 Jan @ Jamadoba" id="wows1_4"/></li>
+
+  <li><img src="data2/images/01.jpg" alt="01" title="Basant-2020 (Diamond Jubilee Reunion of 1960 Batch and Golden Jubilee Reunion 1970 Batch)" id="wows1_0"/></li>
+   
+  <li><img src="data2/images/04.jpg" alt="04" title="04" id="wows1_3"/></li>
+    <li><img src="data2/images/05.jpg" alt="05" title="05" id="wows1_4"/></li>
+    <li><img src="data2/images/06.jpg" alt="06" title="06" id="wows1_5"/></li>
+    <li><img src="data2/images/07.jpg" alt="07" title="07" id="wows1_6"/></li>
+    <li><img src="data2/images/08.jpg" alt="08" title="08" id="wows1_7"/></li>
+    <li><img src="data2/images/09.jpg" alt="09" title="09" id="wows1_8"/></li>
+    <li><img src="data2/images/10.jpg" alt="10" title="40th Convocation held on  21 December, 2019" id="wows1_9"/></li>
+    
+   <li><img src="data2/images/12.jpg" alt="12" title="Silver Jubilee Celebration of 1994 Batch" id="wows1_11"/></li>
+  <li><img src="data2/images/04.jpg" alt="04" title="Winners from IIT(ISM) Dhanbad at 6th All India Bushikan Shoto Karate Championship held at Dhanbad from 11-12 January 2020" id="wows1_11"/></li>
+   -->
+    <!--<li><a href=""><img src="data2/images/11.jpg" alt="11" title="Silver Jubilee Celebration of 1994 Batch" id="wows1_10"/></a></li>
+       <li><img src="data2/images/13.jpg" alt="13" title="13" id="wows1_4"/></li>
+       <li><img src="data2/images/14.jpg" alt="14" title="14" id="wows1_5"/></li> -->
+  </ul></div>
+  <div class="ws_bullets">
+  <div>
+   <!-- <a href="#" title="IIT(ISM), Dhanbad received first prize in 19th Tata Steel  Annual  Flower Show-2020 held on 17 Jan @ Jamadoba"><span><img src="data2/tooltips/mali.jpg" alt="01"/>01</span></a>
+    -->
+  <!--<a href="" title="Team Navacharitam from IIT (ISM) Dhanbad won the #KPMG India Finals.  "><span><img src="data2/tooltips/kpmg.jpg" alt="03"/>3</span></a>
+   
+  <a href="https://www.telegraphindia.com/states/jharkhand/iit-ism-s-micro-tool-tech-success/cid/1744640" title="Prof Vivek Bajpai,& his team developed micro tool device to drill with range of 0.05 mm."><span><img src="data2/tooltips/micro-tool.jpg" alt="03"/>3</span></a>
+    
+  <a href="" title="Prof. Miroslaw Karbowniczek, AGH University of S&T, Poland during an Invited Lecture"><span><img src="data2/tooltips/guest-poland.jpg" alt="03"/>3</span></a>
+    <a href="" title="International Seminar on 5G and beyond for rural upliftment"><span><img src="data2/tooltips/5G_1.jpg" alt="03"/>3</span></a>
+    <a href="" title="Padma Shree Dr. H K Gupta @ GEOconfluence 2020"><span><img src="data2/tooltips/GEOconfluence-2020__3.jpg" alt="03"/>3</span></a>
+    
+  <a href="https://www.facebook.com/ism.srijan/videos/174924067097087/" title="Star Night: Performance by Darshan Raval @Srijan 2020 "><span><img src="data2/tooltips/SR-1.jpg" alt="03"/>3</span></a>
+    <a href="https://www.facebook.com/107585406021823/posts/2659814907465514/" title="EDM Night (DJ Night): Performance by DJ Zenith @ Srijan 2020"><span><img src="data2/tooltips/SR-2.jpg" alt="03"/>3</span></a>
+    <a href="https://www.facebook.com/ism.srijan/videos/2287046284926979/" title="Band Night: Performance by Anand Bhaskar Collectives @ Srijan 2020"><span><img src="data2/tooltips/SR-3.jpg" alt="03"/>3</span></a>
+    <a href="" title="Miss West Bengal 2019 Sushmita Roy, Judge for Campus Princess @Srijan 2020"><span><img src="data2/tooltips/fashion-show-2020.jpg" alt="03"/>3</span></a>
+    
+  <a href="#" title="Successful completion of one year of Sanskar Creche @ IITISM"><span><img src="data2/tooltips/sanskar-bharti-one-year.jpg" alt="03"/>3</span></a>
+  <a href="#" title="National Conference on RTEPDRR, 6-7 February 2020 inaugurated by Shri Babul Supriyo, MoS Ministry of Environment, Forest and Climate Change, GoI"><span><img src="data2/tooltips/ESE.jpg" alt="03"/>3</span></a>
+  <a href="#" title="Diamond Jubilee Reunion Celebration of 1960 Batch"><span><img src="data2/tooltips/1960-Batch.jpg" alt="03"/>3</span></a>
+    <a href="#" title="Golden Jubilee Reunion Celebration of 1970 Batch"><span><img src="data2/tooltips/1970-Batch.jpg" alt="03"/>3</span></a>
+    <a href="#" title="Padma Shree awardee Pandit Bhajan Sopori performing during SPIC MACAY event on 02 Feb, 2020"><span><img src="data2/tooltips/SP_3.jpg" alt="03"/>3</span></a>
+    <a href="https://www.facebook.com/194817291128680/posts/542429283034144/" title="Inaugural Day of Industry Institute Interaction - 2020"><span><img src="data2/tooltips/iii.jpg" alt="03"/>3</span></a>
+    <a href="https://www.facebook.com/194817291128680/posts/542429283034144/" title="Inaugural Day of Industry Institute Interaction - 2020"><span><img src="data2/tooltips/III-B.jpg" alt="03"/>3</span></a>
+    <a href="#" title="Recipients of Distinguished Alumnus Award at Basant 2020"><span><img src="data2/tooltips/Basant-2020--B.jpg" alt="01"/>1</span></a>
+    <a href="#" title="Football team secured Third position at 54th Inter-IIT Sports Meet held at IIT KGP"><span><img src="data2/tooltips/fb.jpg" alt="03"/>3</span></a>
+  
+<a href="https://www.telegraphindia.com/states/jharkhand/iit-ism-s-micro-tool-tech-success/cid/1744640" title="Prof Vivek Bajpai,& his team developed micro tool device to drill with range of 0.05 mm. "><span><img src="data2/tooltips/micro-tool.jpg" alt="03"/>3</span></a>
+   
+ <a href="#" title=""><span><img src="data2/tooltips/03.jpg" alt="03"/>3</span></a>
+    <a href="#" title="A get-together with all foreign students of the Institute"><span><img src="data2/tooltips/fs.jpg" alt="03"/>3</span></a>
+     <a href="#" title="Shrimati Malabika Mitra, renowned Kathak dancer in Jaipur Gharana &  Pandit Tarun Bhattacharya, Santoor Maestro performing in event organized under SPIC MACAY at IIT(ISM) Dhanbad"><span><img src="data2/tooltips/02.jpg" alt="02"/>2</span></a>
+    <a href="#" title="IIT(ISM), Dhanbad received first prize in 19th Tata Steel  Annual  Flower Show-2020 held on 17 Jan @ Jamadoba"><span><img src="data2/tooltips/05.jpg" alt="05"/>5</span></a>
+  
+  <a href="#" title="Basant-2020 (Diamond Jubilee Reunion of 1960 Batch and Golden Jubilee Reunion 1970 Batch)"><span><img src="data2/tooltips/01.jpg" alt="01"/>1</span></a>
+   
+  <a href="#" title="04"><span><img src="data2/tooltips/04.jpg" alt="04"/>4</span></a>
+    <a href="#" title="05"><span><img src="data2/tooltips/05.jpg" alt="05"/>5</span></a>
+    <a href="#" title="06"><span><img src="data2/tooltips/06.jpg" alt="06"/>6</span></a>
+    <a href="#" title="07"><span><img src="data2/tooltips/07.jpg" alt="07"/>7</span></a>
+    <a href="#" title="08"><span><img src="data2/tooltips/08.jpg" alt="08"/>8</span></a>
+    <a href="#" title="09"><span><img src="data2/tooltips/09.jpg" alt="09"/>9</span></a> 
+    <a href="#" title="40th Convocation held on  21 December, 2019"><span><img src="data2/tooltips/10.jpg" alt="10"/>10</span></a>
+    <a href="#" title="Silver Jubilee Celebration of 1994 Batch"><span><img src="data2/tooltips/12.jpg" alt="12"/>12</span></a>
+    <a href="#" title="Winners from IIT(ISM) Dhanbad at 6th All India Bushikan Shoto Karate Championship held at Dhanbad from 11-12 January 2020"><span><img src="data2/tooltips/04.jpg" alt="04"/>04</span></a>
+  -->  
+     <!--<a href="#" title="Silver Jubilee Celebration of 1994 Batch"><span><img src="data2/tooltips/11.jpg" alt="11"/>11</span></a>
+ <a href="#" title="13"><span><img src="data2/tooltips/13.jpg" alt="13"/>13</span></a>
+    <a href="#" title="14"><span><img src="data2/tooltips/14.jpg" alt="14"/>14</span></a> -->
+  </div></div>
+  <div class="ws_shadow"></div>
+  </div>
+
+    </div>
+         </div>
+         <div class="col-md-3">
+         <div class="card shadow">
+             <div class="card-header" style="">Important Links</div>
+             <div class="card-body" style="padding: 0.80rem;" >
+
+  
+<ul>
+
+<li><b>  <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/MISSION-2026-IIT-ISM-DHANBAD.pdf" style="color:#000;">IIT (ISM) @ 2026: Dream Together ! Build Together! </a></b></li>
+                  <hr>
+                  <li><b>      <a href="https://www.iitism.ac.in/index.php/Pages/ism_opening_main" target="_blank" style="color:#000;">Recruitment @IIT ISM</a></b></li>
+                  <hr>
+                  
+                  <li><b>  <a href="https://www.iitism.ac.in/assets/pdfs/ARIIA-2020/ARI-U-0205_20.11.2019.pdf" style="color:#000;">ARIIA 2020</a></b></li>
+                  <hr>
+                  <li><b>   <a href="https://www.iitism.ac.in/index.php/Pages/nirfdatanew" style="color:#000;">NIRF-DATA</a></b></li>
+				  <hr>
+				  <li><b>  <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/cinereview-aju.pdf" style="color:#000;">Cinereviews@Aju’s</a></b></li>
+                  
+
+
+
+
+</ul>
+
+        
+     
+                 
+                 
+            
+              
+          
+             </div>
+          </div>
+         </div>
+      </div>
+    <div class="text-center" id="more" style="padding-top: 10px;">
+ 
+  </div>
+     
+   </div>
+
+</div>
+
+
+
+</div>
+
+</div>
+
+
+      <div class="container-fluid" >
+ 
+
+     
+   </div>
+</div>
+
+
+<div class="videos animatedParent animateOnce">
+ <div class="container">
+    <div class="row">
+       <div class="col-md-4">
+       <div class="card shadow">
+               <div class="card-header">Facebook</div>
+               <div class="card-body" style="line-height: 24px;">
+    <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FIITISMDHNB&tabs=timeline&width=300&height=500&small_header=false&adapt_container_width=false&hide_cover=false&show_facepile=true&appId" width="300" height="250" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true" allow="encrypted-media"></iframe>
+  
+
+  </div>
+            </div>
+       </div>
+       <div class="col-md-4">
+        <!--      <div id="demo" class="carousel slide" data-ride="carousel"> -->
+        <div id="demo" class="carousel slide" >
+               <!-- Indicators -->
+               <ul class="carousel-indicators">
+                  <li data-target="#demo" data-slide-to="0" class="active"></li>
+                  <li data-target="#demo" data-slide-to="1"></li>
+                  <li data-target="#demo" data-slide-to="2"></li>
+                  <li data-target="#demo" data-slide-to="3"></li>
+                  <li data-target="#demo" data-slide-to="4"></li>
+                  <li data-target="#demo" data-slide-to="5"></li>
+                  <li data-target="#demo" data-slide-to="6"></li>
+                  <li data-target="#demo" data-slide-to="7"></li>
+                  <li data-target="#demo" data-slide-to="8"></li>
+                  <li data-target="#demo" data-slide-to="9"></li>
+                  <li data-target="#demo" data-slide-to="10"></li>
+                  <li data-target="#demo" data-slide-to="11"></li>
+               <!--    <li data-target="#demo" data-slide-to="12"></li>
+                  <li data-target="#demo" data-slide-to="13"></li>
+                  <li data-target="#demo" data-slide-to="14"></li>
+                  <li data-target="#demo" data-slide-to="15"></li>
+                  <li data-target="#demo" data-slide-to="16"></li> -->
+
+               </ul>
+               <!-- The slideshow -->
+         
+               <div class="carousel-inner">
+
+               <!-- <div class="carousel-item active">
+
+               <iframe width="100%" height="365" src="https://www.youtube.com/embed/A1UoLWjAjdo?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                 
+               </div> -->
+          
+<!----
+               <div class="carousel-item ">
+                    <iframe width="100%" height="365" src="https://www.youtube.com/embed/RvOlGn5U1JM?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <iframe width="100%" height="365" src="https://www.youtube.com/embed/q-21325-FQA?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                  </div>--->
+
+                  <div class="carousel-item active">
+               <iframe width="100%" height="365" src="https://www.youtube.com/embed/5DqWoz1MyD4?&rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                   
+               </div>
+                  <div class="carousel-item ">
+               <iframe width="100%" height="365" src="https://www.youtube.com/embed/KZF-gyObSFo?&rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                   
+               </div>
+                   <div class="carousel-item ">
+                    <iframe width="100%" height="365" src="https://www.youtube.com/embed/xUlgl_DAjuI?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <!--  <iframe width="100%" height="365" src="https://www.youtube.com/embed/q-21325-FQA?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+                  </div>
+           <!-- <div class="carousel-item">
+                     <iframe width="100%" height="365" src="https://www.youtube.com/embed/LRjmXwA1pOk?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                  </div> -->
+          <div class="carousel-item">
+                     <iframe width="100%" height="365" src="https://www.youtube.com/embed/Tp9iD7YAcKo?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                  </div>
+                  <!---
+                  <div class="carousel-item">
+                     <iframe width="100%" height="365" src="https://www.youtube.com/embed/JWRHy5xZnV4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                  </div>---->
+                  <div class="carousel-item">
+                    <iframe width="100%" height="365" src="https://www.youtube.com/embed/ufOZzNneqxA?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                  </div>
+                  <div class="carousel-item">
+                      <iframe width="100%" height="365" src="https://www.youtube.com/embed/2W4Xw7MOVIs?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                
+                  </div>
+
+                  <div class="carousel-item">
+
+          <iframe width="100%" height="365" src="https://www.youtube.com/embed/8hKeqR8f3P0?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                  </div>
+                  <div class="carousel-item">
+
+          <iframe width="100%" height="365" src="https://www.youtube.com/embed/LXmJdq1YHag?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                  </div>
+
+                   <div class="carousel-item">
+
+           <iframe width="100%" height="365" src="https://www.youtube.com/embed/JPk248kjzZg?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+         <!--  <iframe width="100%" height="365" src="https://www.youtube.com/embed/j1dT4L3Eeaw?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+                  </div>
+
+                   <div class="carousel-item">
+                  <iframe width="100%" height="365" src="https://www.youtube.com/embed/wt0PG9oXCeI?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+           <!--  <iframe width="100%" height="365" src="https://www.youtube.com/embed/hQ9SFEPu0QA?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+                  </div>
+                   <div class="carousel-item">
+                    <iframe width="100%" height="365" src="https://www.youtube.com/embed/UrPug6q9omo?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+         <!--  <iframe width="100%" height="365" src="https://www.youtube.com/embed/k8DD7fQYUss?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+                  </div>
+                   <div class="carousel-item">
+                    <iframe width="100%" height="365"src="https://www.youtube.com/embed/hsa7pt4EQEo?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+           <!--  <iframe width="100%" height="365" src="https://www.youtube.com/embed/kXAwVodJFbw?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+                   </div>
+                    <div class="carousel-item">
+                      <iframe width="100%" height="365" src="https://www.youtube.com/embed/flD7Deo-2To?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <!--     <iframe width="100%" height="365" src="https://www.youtube.com/embed/MrN7ZHhRgho?&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+                  </div>
+               </div>         
+            </div>
+         </div>
+         <div class="col-md-4">
+            <div class="card shadow">
+               <div class="card-header">Twitter</div>
+               <div class="card-body" style="line-height: 24px;">
+         
+         <a class="twitter-timeline" href="https://twitter.com/IITISM_DHANBAD?ref_src=twsrc%5Etfw"  height="250">Tweets by IITISM_DHANBAD</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+            </div>
+            </div>
+         </div>
+     
+    </div>
+ </div>
+</div>
+<!-- Adding Social sites Information here -->
+
+
+
+<div class="videos animatedParent animateOnce">
+
+
+
+
+   
+    
+   
+  
+  
+  
+  
+   
+   
+</div>
+<!-- Adding New Faculty Information here -->
+<!----
+<br>
+<h3 style="margin-bottom: 10px;" class="text-center">New Faculty</h3>
+
+<div class="videos animatedParent animateOnce">
+  
+       
+
+   <div class="container">
+      <div class="row">
+     <div class="col-md-12">
+
+  <div class="newfaculty"  style=" margin: 0% auto;
+  width: 210px;
+  height: 200px;
+  position: relative;
+  perspective: 1000px;  margin: 4% auto;">
+
+
+    <div id="carouse">
+
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+         <a href="#"><img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/1218/1218.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Prof. G. Sahoo</b><br>
+
+    Visiting Professor
+ 
+    
+    </p>
+    <p>   Computer Sc. & Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/1210/1210.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Ranveer Singh</b><br>
+
+    Visiting Assistant Professor
+ 
+    
+    </p>
+    <p>   Computer Sc. & Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/1208/1208.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Vivek Shankar Pinnamaraju</b><br>
+
+    Assistant Professor
+ 
+    
+    </p>
+    <p>   Chemical Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+	
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/9025/9025.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Ashish Yadav</b><br>
+
+    Assistant Professor
+ 
+    
+    </p>
+    <p>   Chemical Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+	
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/1211/1211.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Prashant Kumar Gupta</b><br>
+
+    Assistant Professor
+ 
+    
+    </p>
+    <p>   Chemical Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+	
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/1192/1192.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Ejaz Ahmad</b><br>
+
+    Assistant Professor
+ 
+    
+    </p>
+    <p>   Chemical Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+	
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/1214/1214.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Sikha Singh</b><br>
+
+    Assistant Professor
+ 
+    
+    </p>
+    <p>   Management Studies</p>
+            </div>
+      
+    </div>
+    </figure>
+	
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/1193/1193.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Shuvashree Mondal</b><br>
+
+    Assistant Professor
+ 
+    
+    </p>
+    <p>   Maths & Computing</p>
+            </div>
+      
+    </div>
+    </figure>
+
+   <figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/9035/9035.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr Shrawan Kumar Trivedi</b><br>
+
+    Assistant Professor
+ 
+    
+    </p>
+    <p>   Management Studies</p>
+            </div>
+      
+    </div>
+    </figure>
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/9038/9038.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Tusharkanti Dey</b><br>
+
+    Visiting Assistant Professor
+ 
+    
+    </p>
+    <p>   Physics</p>
+            </div>
+      
+    </div>
+    </figure>
+	
+	
+	 <figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/new-faculty/aparna.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Aparna Neettiyath</b><br>
+
+    Visiting Assistant Professor
+ 
+    
+    </p>
+    <p>   Electronics Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+	
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/9033/9033.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Namrata Sharma</b><br>
+
+    Visiting Assistant Professor
+ 
+    
+    </p>
+    <p>   Humanities & Social Sciences</p>
+            </div>
+      
+    </div>
+    </figure>
+	 <figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/new-faculty/vikky.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Vikky Anand</b><br>
+
+    Visiting Assistant Professor
+ 
+    
+    </p>
+    <p>   Chemical Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/new-faculty/arun-mech.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Arun Dayal Udai</b><br>
+
+    Assistant Professor
+ 
+    
+    </p>
+    <p>   Mechanical Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+	<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/1209/1209.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Amlan Kar</b><br>
+
+    Assistant Professor
+ 
+    
+    </p>
+    <p>   Mechanical Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+     <figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/new-faculty/madhulika-cse.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Ms. Madhulika Mohanty</b><br>
+
+    Visiting Assistant Professor
+ 
+    
+    </p>
+    <p>   Computer Science & Engg</p>
+            </div>
+      
+    </div>
+    </figure>
+  
+
+     <figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/new-faculty/piyush-agp.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Piyush Sarkar</b><br>
+
+    Visiting Assistant Professor
+ 
+    
+    </p>
+    <p>   Applied Geophysics</p>
+            </div>
+      
+    </div>
+    </figure>
+<figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="img/new-faculty/sameer-hss.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Ahmed Sameer</b><br>
+
+    Visiting Assistant Professor
+ 
+    
+    </p>
+    <p>   Humanities and Social Sciences</p>
+            </div>
+      
+    </div>
+    </figure>
+     <figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="img/new-faculty/Shashank_Bansal.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center;">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Shashank Bansal</b> <br>Assistant Professor</p>
+               <p>Management Studies</p>
+            </div>
+      
+    </div>
+    </figure>-->
+   <!-- <figure>
+   <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="img/new-faculty/photo_renu.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Renu V. </b> <br> Assistant Professor  </p>
+               <p>Civil Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+  
+    <figure>
+     <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+           <img class="card-img-top" src="img/new-faculty/himanshu_gupta.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center;">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Himanshu Gupta </b><br>
+Assistant Professor</p>
+<p>Management Studies</p>
+            </div>
+      
+    </div>
+    </figure>
+
+        <figure>
+      <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="img/new-faculty/Majumdar.jpeg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center;">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Alik Sundar Majumdar </b>  <br>Assistant Professor</p>
+               <p>Applied Geology</p>
+            </div>
+      
+    </div>
+    </figure>
+
+
+           <figure>
+      <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+           <img class="card-img-top" src="img/new-faculty/Aparna.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center; ">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Aparna Krishna</b> <br>Assistant Professor</p>
+               <p> Management Studies</p>
+            </div>
+      
+    </div>
+    </figure>-->
+  <!--<figure>
+           <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="img/new-faculty/Pulliam_headshot-AGP.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center;">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Prof. Jay Pulliam</b>  <br>Professor of Geophysics at Baylor University (Texas), joined as a visiting Fulbright-Nehru Distinguished Chair 
+
+<br>
+Applied Geophysics
+               </p>
+             
+            </div>
+      
+        </div>
+    </figure>-->
+  <!--<figure>
+           <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="img/new-faculty/Reddy-Photo-1-1090x1090.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center;">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Prof. K. R. Reddy</b>  <br>Professor, University of Illinois,Chicago, USA, Visiting SPARC Faculty 
+
+<br>
+Civil Engineering
+               </p>
+             
+            </div>
+      
+        </div>
+    </figure>
+
+
+           <figure>
+    <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="img/new-faculty/Dr Banti Deori.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center;">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr Banti Deori </b><br> Visiting Assistant Professor </p>
+               <p>Humanities and Social Sciences</p>
+            </div>
+      
+    </div>
+    </figure>
+  <figure>
+       <div class="card" style="border: 0px solid rgba(0,0,0,.125);">
+            <img class="card-img-top" src="img/new-faculty/mech-swagata-bhaumik.jpg" alt="Card image" style="width:100%;" height="100">
+            <div class="card-body" style="background: #ccc;    padding: 0.10rem;text-align: center;">
+               <p class="card-text" style="font-size: 10px;color:#000;" ><b>Dr. Swagata Bhaumik</b> <br>Assistant Professor</p>
+               <p>Mechanical Engineering</p>
+            </div>
+      
+    </div>
+    </figure>
+
+
+
+        
+    </div>
+      
+   </div>
+     
+      </div>
+   </div>
+   
+</div>
+</div>
+----->
+
+<br>
+<!-- Added new faculty information upto here -->
+
+
+<div class="achievements animatedParent animateOnce" data-appear-top-offset='-150' style="background: #F7F7F7;">
+   <div class="container">
+      <h3 style="padding-bottom: 10px;" class="text-center">Recent Achievements</h3>
+      <div class="slickcarousel animated fadeIn slow">
+
+      <div class="card ">
+      
+      <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/salivan_sir2020.jpg" alt="Card image" style="width:100%">
+      <div class="card-body">
+         <p class="card-text"  ><font face="Arial, Helvetica, sans-serif" size="-1">Prof. Shalivahan, Dept. of Applied Geophysics has been awarded with VAJRA (Visiting Advanced Joint Research) Faculty scheme by DST under SERB.
+Dr. Andre Revil from Univ. Savoie Mont-blanc Isterre (CNRS), Paris, France will be hosted as VAJRA faculty. 
+ <br> </font></p>
+      </div>
+   </div>
+	  
+	
+		 <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/987/emp_987_20151118064637.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"  ><font face="Arial, Helvetica, sans-serif" size="-1">Prof G. K. Vishwakarma, Dept of Math & Computing, has been selected as country (India)  representative for the Committee of Young Statisticians-International Statistical Institute, Netherlands.</font></p>
+            </div>
+         </div>
+		 <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/parthasarathi-das.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font face="Arial, Helvetica, sans-serif" size="-1">Prof Parthasarathi Das, Dept. of Chemistry has been selected as a member of the newly elected Council of "Chemical Research Society of India (CRSI), Bangalore 2020-2023".</font></p>
+            </div>
+         </div>
+		 <!--<div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/987/emp_987_20151118064637.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font face="Arial, Helvetica, sans-serif" size="-1">Prof G. K. Vishwakarma, Dept of Math & Computing, has been elected as executive council member (East Zone) of the International Biometric Society (Indian Region) USA for 2020-2021.</font></p>
+            </div>
+         </div>
+
+         <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/987/emp_987_20151118064637.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font face="Arial, Helvetica, sans-serif" size="-1">Prof G. K. Vishwakarma, Dept of Math & Computing, has been appointed  as an Associate Editor (Data analysis, statistics and modelling) of BMC Medical Research Methodology.</font></p>
+            </div>
+         </div>
+		--!>
+         <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/Udit Pant Profile.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font face="Arial, Helvetica, sans-serif" size="-1">Mr. Udit Pant (Ad. No. 19PR0008), a JRF, Dept. of Physics, has been selected as the Early Career Marie Curie Fellow at Queen's University in Belfast, the United Kingdom, for the year (2020-2023).</font></p>
+            </div>
+         </div>
+
+
+		 <!--
+		<div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/employee/778/emp_778_20151118051630.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font size="-1"> Prof. Ranjit Upadhyay, Dept. of Maths & Computing , appointed as the Associate editor of the Q1 ranked journal Advances in Difference Equations from Springer</font></p>
+            </div>
+        </div>
+		<div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/Satabdi.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font size="-1">Dr. Satabdi Misra, Dept of AGL has been awarded ISCA Young Scientist Award at 107th Indian Science Congress Association held at Bangalore, during 03-07 Jan, 2020 </font></p>
+            </div>
+        </div>
+		<div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/Mriganka.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font size="-1">Mr. Mriganka Shekhar Chaki, Dept. of Maths & Computing won the Best Poster Award in Maths. Science (including Stat.) Section in Indian Science Congress held at Bangalore, during 03-07 Jan, 2020 </font></p>
+            </div>
+        </div>
+		<div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/suman.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font size="-1">Ms. Suman Goyal, Dept. of Mathematics and Computing has won the Best Poster Award in Mathematical Sc. (including Stat) in Indian Science Congress held at Bangalore 3-7 Jan, 2020 </font></p>
+            </div>
+        </div>
+		<div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/employee/373/emp_373_20151118050714.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font size="-1">Prof. Atul Kumar Varma has been elected Sectional President of Earth System Sciences Section of 108th session of Indian Science Congress Association to be held in 2021. </font></p>
+            </div>
+        </div>
+		<div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/employee/740/emp_740_20151118051304.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font size="-1">Prof Shishir Gupta, Dept. of Maths & Computing has been elected as SECTIONAL PRESIDENT of MATHEMATICAL SCIENCES (INCLUDING STATISTICS) of INDIAN SCIENCE CONGRESS to be held in 2021. </font></p>
+            </div>
+        </div>
+		<div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/employee/987/emp_987_20151118064637.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font size="-1">International Academy of Physical Sciences, India conferred/awarded Prof. Gajendra K. Vishwakarma  "Associate Fellow" for his valuable contributions to "Statistics" </font></p>
+            </div>
+        </div>
+		<div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/vishal.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font size="-1">Mr. Vishal Bagale, Research Scholar, Department of FMME has received Prestigious, SERB- Teachers Associateship for research excellence (TARE) for a period of 3 years.</font></p>
+            </div>
+        </div>
+    <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/nawaz.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font size="-1">Mr. Ahmad Nawaz, Research Scholar, Department of Environmental Sc. & Engg has been awarded Shastri Research Student Fellowship: Post-Doctoral Category 2019-20 with Prof Hadis Zarrin Ryerson University.</font></p>
+            </div>
+        </div> -->
+    <!--<div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/mkjaward-2019.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Prof. M.K.Jain awarded with the Prof. H.R.Anireddy Award for Mining Engineering Research for 2018 by THE INDIAN MINING & ENGINEERING JOURNAL.</p>
+            </div>
+        </div>
+    <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/eminent/SHASHI-SHANKER.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><a href="https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongc-cmd-honoured-with-distinguished-fellowship-of-iod-2019/70876055">Shri Shashi Shanker (1982 batch  ISM BTech PE alumnus), Chairman and Managing Director, ONGC has been honoured
+with the distinguished fellowship of IOD.</a></p>
+            </div>
+        </div>
+    <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/shashank_2013je1039.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><a href="https://www.washington.edu/news/2019/08/21/3-uw-graduate-students-earn-nasa-fellowships-continue-legacy-of-success/?fbclid=IwAR2WGDyou3PM1nGM5PPOiEWX9uxvUIxS7tQU4CIDChnsGSDu569fbqZFZSQ ">Mr. Shashank Bhushan, AGL(2018), is the recipient of the prestigious NASA fellowship that funds student research projects in the fields of Earth and planetary sciences and astrophysics.</a></p>
+            </div>
+        </div>
+    <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/16dp000075.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Mr. Dharvendra Pratap Yadav, our Research Scholar, is the team member of Earth Station configuration, realisation and testing  for Chandrayan – 2 mission</p>
+            </div>
+        </div>-->
+    <!-- <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/employee/803/emp_803_20151118052226.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Prof. Keka Ojha  received Distinguished Achievement Award for Petroleum Engineering Faculty for South Asia &
+the Pacific Region 2019</p>
+            </div>
+        </div>
+    <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/802.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Prof. Ajay Mandal received Regional Technical Award- Reservoir Description and Dynamics for South Asia & the Pacific Region 2019</p>
+            </div>
+        </div>
+    <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/employee/685/emp_685_20151118051108.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Prof. B. C. Sarkar received MEAI-SRG Info. Tech Award from Shri Ashok Parija, Advocate General, Odisha on 29.06.2019 for contribution to IT applications in Mineral Industry</p>
+            </div>
+        </div>
+         <div class="card">
+            <a href="https://www.iitism.ac.in//uploads/news_events/admin/13-05-2019-06:05:54_notices_Prof_Sekhar_Dutta_of_the_Department_of_Civil_Engineering_has_been_selected_as_a_Fellow_of_the_Institution_of_Civil_Engineers,_UK_(FICE).pdf"><img class="card-img-top" src="https://www.iitism.ac.in/employee/1074/emp_1074_20150413142356.jpg" alt="Card image" style="width:100%;">
+            <div class="card-body">
+               <p class="card-text">Prof Sekhar Dutta of the Department of Civil Engineering has been selected as a Fellow of the Institution of Civil Engineers, UK (FICE)</p></a>
+            </a></div>
+         </div>
+     <div class="card">
+            <a href="https://www.iitism.ac.in/assets/img/achievement/ECE-RKC-Paper-IEEE.pdf"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/1040.jpg" alt="Card image" style="width:100%;">
+            <div class="card-body">
+               <p class="card-text">Prof. Raghvendra Kumar Chaudhary, Dept of Electronics Engg. his paper "Four-Port MIMO Cognitive Radio System for Mid-Band 5G Applications" accepted for publication in IEEE </p></a>
+            </div>
+         </div>
+		 
+         <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/ts-agl.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Prof. T H Syed, Dept. of Applied Geology has been selected for the National Geoscience Award – 2018</p>
+            </div>
+         </div>
+         <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/rima-chaterjee.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Prof. Rima Chatterjee, AGP, SEG (Society of Exploration Geophysicist) Honorary Lecture Award, South &amp; East Asia – 2018</p>
+            </div>
+         </div>
+         <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/802.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Prof. Ajay Mandal of Department of Petroleum Engineering has been appointed member for the Enhanced Recovery Committee (ERC) by GoI</p>
+            </div>
+         </div>
+         <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/1040.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Prof. Raghvendra Kumar Chaudhary, Dept of Electronics Engg.has been awarded with IEI Young Engineers Award 2019-20.</p>
+            </div>
+         </div>
+        <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/employee/851/emp_851_20151118054003.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Prof. Niladri Das, Dept. of Management Studies has been awarded with Global Emerald Literati Award 2019 by Emerald Publishing Group, UK</p>
+            </div>
+         </div>
+         <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/employee/1054/emp_1054_ism,logo.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Prof.(Ms) Sowmiya Chawla , Department of Civil Engineering has been awarded with IEI Young Engineers Award 2019-20.</p>
+            </div>
+         </div>
+         <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/drpardas.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text">Prof. Parthasarathi Das, Department of Applied Chemistry has been awarded with the prestigious CRSI Bronze Medal.</p>
+            </div>
+         </div> -->
+       
+      </div>
+   </div>
+</div>
+
+
+
+<div class="news animatedParent slow animateOnce" data-appear-top-offset='-150'>
+   <div class="container">
+      <h3 class="text-center" style="padding-bottom: 10px;">Alumnus Bringing Laurels</h3>
+      <div class="row" style="padding-top: 10px;">
+         <div class="col-md-9 offset-md-1 animated fadeIn slow">
+            <div class="row">
+               <div class="col-md-4">
+                  <div class="overlay">
+                     <div class="image_content">
+                        <img src="https://www.iitism.ac.in/assets/img/eminent/Dr-Kalachand-Sain-agp-1988.jpg" alt="Notebook" style="width:100%;">
+                        <div class="content">
+                           <p>Dr. Kalachand Sain, Director, Wadia Institute of Himalayan Geology</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="overlay">
+                     <div class="image_content">
+                        <img src="https://www.iitism.ac.in/assets/img/eminent/mrinal-sen.jpg" alt="Notebook" style="width:100%;">
+                        <div class="content">
+                           <p>Prof. Mrinal Sen,awarded with very prestigious Virgil Kauffman Gold Medal</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="overlay">
+                     <div class="image_content">
+                        <img src="https://www.iitism.ac.in/assets/img/eminent/dinesh-gupta.jpg" alt="Notebook" style="width:100%;">
+                        <div class="content">
+                           <p>Dr. Dinesh Gupta, Ex-DG GSI</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="overlay">
+                     <div class="image_content">
+                        <img src="https://www.iitism.ac.in/assets/img/eminent/SHASHI-SHANKER.jpg" alt="Notebook" style="width:100%;">
+                        <div class="content">
+                           <p>Shri Shashi Shanker, CMD, ONGC</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="overlay">
+                     <div class="image_content">
+                        <img src="https://www.iitism.ac.in/assets/img/eminent/U-D-Chaubey.jpg" alt="Notebook" style="width:100%;">
+                        <div class="content">
+                           <p>Shri U D Chaubey, Ex-CMD GAIL</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="overlay">
+                     <div class="image_content">
+                        <img src="https://www.iitism.ac.in/assets/img/eminent/vpdimri.jpeg" alt="Notebook" style="width:100%;">
+                        <div class="content">
+                           <p>Padma Shri Dr. Vijay Prasad Dimri - Padma Shri 2010</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+     
+
+      </div>
+   </div>
+</div>
+
+
+
+
+
+
+
+
+
+<div class="campus">
+   <div class="container">
+      <h3 class="text-center" style="padding-bottom: 10px;">Campus Life</h3>
+      <div class="row" style="padding: 10px 0;">
+         <div class="col-md-3">
+     <div class="test">
+    <img src="https://www.iitism.ac.in/assets/img/1.jpg" />
+</div>
+        </div>
+         <div class="col-md-3">
+             <div class="test">
+    <img src="https://www.iitism.ac.in/assets/img/2.jpg" />
+</div>
+         </div>
+         <div class="col-md-3">
+             <div class="test">
+    <img src="https://www.iitism.ac.in/assets/img/3.jpg" />
+</div>
+         </div>
+         <div class="col-md-3">
+             <div class="test">
+    <img src="https://www.iitism.ac.in/assets/img/4.jpg" />
+</div>
+         </div>
+         <div class="col-md-3">
+           <div class="test">
+    <img src="https://www.iitism.ac.in/assets/img/5.jpg" />
+</div>
+         </div>
+         <div class="col-md-3">
+             <div class="test">
+    <img src="https://www.iitism.ac.in/assets/img/6.jpg" />
+</div>
+         </div>
+         <div class="col-md-3">
+             <div class="test">
+    <img src="https://www.iitism.ac.in/assets/img/2.jpg" />
+</div>
+         </div>
+         <div class="col-md-3">
+             <div class="test">
+    <img src="https://www.iitism.ac.in/assets/img/3.jpg" />
+</div>
+         </div>
+      </div>
+    <div class="text-center" id="more" style="padding-top: 10px;">
+      <!-- <a href="https://www.iitism.ac.in/campuslife/campus.php" class="btn btn-info">More About Campus Life</a> -->
+  </div>
+     
+   </div>
+</div>
+<!-- Modal -->
+
+
+
+
+
+
+
+
+<div class="achievements animatedParent animateOnce" data-appear-top-offset='-150' style="background: #F7F7F7;">
+   <div class="container">
+      <h3 style="padding-bottom: 10px;" class="text-center">Some useful Sites </h3>
+      <div class="slickcarousel animated fadeIn slow">
+    
+  
+         <div class="card">
+            <a href="https://nptel.ac.in/"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/imp-sites/nptel-logo.png" alt="Card image" style="width:90%;height:90px;margin:2%;"> </a>
+        
+         </div>
+     
+    
+    <div class="card">
+            <a href="http://e-yantra.org/"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/imp-sites/EyantraLogoLarge.png" alt="Card image" style="width:90%;height:90px;margin:2%;"> </a>
+        
+         </div>
+     <div class="card">
+            <a href="http://www.vlab.co.in/"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/imp-sites/vlab.jpg" alt="Card image" style="width:90%;height:90px;margin:2%;"> </a>
+        
+         </div>
+        <div class="card">
+            <a href="http://sos-tools.org/"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/imp-sites/sos_1.png" alt="Card image" style="width:90%;height:90px; margin:2%;"> </a>
+        
+         </div>
+      <div class="card">
+            <a href="https://www.inflibnet.ac.in/ess/"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/imp-sites/sodh.png" alt="Card image" style="width:90%;height:90px;margin:2%;"> </a>
+        
+         </div>
+     
+     
+       <div class="card">
+            <a href="https://data.gov.in/"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/imp-sites/data.png" alt="Card image" style="width:90%;height:90px; margin:2%;"> </a>
+        
+         </div>
+     
+     
+       <div class="card">
+            <a href="http://www.dst.gov.in/"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/imp-sites/dst.png" alt="Card image" style="width:90%;height:90px; margin:2%;"> </a>
+        
+         </div>
+     
+     
+       <div class="card">
+            <a href="http://www.serb.gov.in/home.php"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/imp-sites/nserb.png" alt="Card image" style="width:90%;height:90px; margin:2%;"> </a>
+        
+         </div>
+     
+     
+     <div class="card">
+            <a href="https://www.startupindia.gov.in/"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/imp-sites/startup.jpg" alt="Card image" style="width:90%;height:90px;margin:2%;"> </a>
+        
+         </div>
+     <div class="card">
+            <a href="https://pmrf.in/"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/imp-sites/pmrf.png" alt="Card image" style="width:90%;height:90px;margin:2%;"> </a>
+        
+        </div>
+        <div class="card">
+            <a href="https://www.vidyalakshmi.co.in/Students/index"><img class="card-img-top" src="https://www.iitism.ac.in/assets/img/imp-sites/vl.png" alt="Card image" style="width:90%;height:90px;margin:2%;"> </a>
+        
+        </div>
+
+      </div>
+   </div>
+</div>
+
+
+
+
+
+
+
+<a id="back2Top" title="Back to top" href="#">Top</a>
+
+<div class="footer " style="font-size: 13.5px; line-height: 12px;">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-3">
+				<h6>Links</h6>
+				<a href="https://www.iitism.ac.in/rti.php"><p>RTI</p></a>
+				<a href=" https://www.iitism.ac.in/index.php/pages/gender_sensation"><p>Internal Complaints Committee</p></a>
+				<a href="https://www.iitism.ac.in/index.php/pages/geocontent"><p>Geological Museum</p></a>
+				<a href="https://www.iitism.ac.in/index.php/pages/onlinepaymentlink"><p>Online Payment Link</p></a>
+				<a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/Holiday-2020.pdf"><p>List of Holidays</p></a>				
+				<a href="https://www.iitism.ac.in/index.php/pages/ar"><p>Annual Reports</p></a> 
+				<a href="https://www.iitism.ac.in/index.php/pages/nirfdataold"><p>NIRF Data -Old</p></a>
+			</div>
+			<div class="col-md-3">
+				<h6>Links .</h6>
+				<a href="https://www.iitism.ac.in/~academics/#supports"><p>Grievances</p></a>
+	
+			
+				<a href="https://www.iitism.ac.in/assets/pdfs/academics/Procedure-for-student-verification.pdf"><p>Degree/Student Verification</p></a>
+				<a href="https://www.iitism.ac.in/assets/pdfs/academics/Procedure-for-student-verification.pdf"><p>Transcript</p></a>
+				<a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/IITISM-STATUTES.pdf"><p>Statute of IIT ISM</p></a> 
+				<a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/11-07-2019-03:07:23_notices.pdf"><p>FEE OF FOREIGN STUDENTS</p></a> 
+				<a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/28-07-2019-11:07:10_notices.pdf"><p>Digital Life Certificate</p></a> 
+				
+			</div>
+			<div class="col-md-3">
+				<h6>Links..</h6>
+				<a href="https://www.iitism.ac.in/assets/pdfs/institute/Asset.pdf"><p>Assets</p></a>
+				<a href="https://www.iitism.ac.in/assets/pdfs/institute/List-of-Hospitals.pdf"><p>List of Hospitals</p></a>
+				<a href="https://www.iitism.ac.in/assets/pdfs/dean/faculty/Faculty-Hand-Book.pdf"><p>Faculty Hand Book</p></a>
+				<a href="https://www.iitism.ac.in/~academics/#forms"><p>Forms and Rules Students</p></a>
+				<a href="https://www.iitism.ac.in/index.php/pages/formsrulesemp"><p>Forms and Rules Employees</p></a>
+				<a href="https://www.iitism.ac.in/index.php/pages/bogmeeting"><p>BoG Minutes</p></a>
+				<a href="https://www.iitism.ac.in/assets/pdfs/GJLT.pdf"><p>GJLT Booking Form</p></a>
+			</div>
+			<!--<div class="col-md-3">
+				<h6>Quick Links</h6>
+				<a href="#"><p>Contribute</p></a>
+				<a href="#"><p>Publications</p></a>
+				<a href="#"><p>Alumni in News</p></a>
+				<a href="#"><p>Notable in Alumni</p></a>
+				<a href="#"><p>IRAA Office</p></a>
+			</div>
+			<div class="col-md-3">
+				<h6>Explore</h6>
+				<a href="https://www.iitism.ac.in/iraa/"><p>International Relations</p></a>
+			
+				<a href="#"><p>Societal Missions</p></a>
+				<a href="#"><p>Innovation and Incubation</p></a>
+				
+			</div>		 -->
+			<div class="col-md-3">
+				<h6>Contact Us</h6>
+				<p style="line-height: 2">Main Campus
+				IIT (ISM), Dhanbad
+				Jharkhand, INDIA, 826004
+				<a href="https://www.iitism.ac.in/assets/pdfs/telephone_directory/TD.pdf"><p>Telephone Directory</p></a>
+				</p>
+				<div>
+				<br>
+				
+						
+			
+						
+				<div><p>Visiter:</p> <img src='https://www.free-website-hit-counter.com/c.php?d=9&id=123755&s=5' border='0' alt=''><br ><small></small></div>
+							<!-- <a href="https://www.facebook.com/IITISMDHNB" class="fa fa-facebook"></a>
+							<a href="https://twitter.com/iitism_dhanbad" class="fa fa-twitter"></a> -->
+						<!--	<a href="#" class="fa fa-linkedin"></a>-->
+				</div>
+			</div>
+		</div>
+		<p class="text-center" style="padding-top: 10px;"><small>&copy; IIT (ISM) All Rights Reserved</small></p>
+	</div>
+</div>
+
+<script type="text/javascript" src="https://www.iitism.ac.in/assets/slick/slick.min.js"></script>
+<script type="text/javascript" src="https://www.iitism.ac.in/assets/js/css3-animate-it.js"></script>
+
+
+<script type="text/javascript" src="https://www.iitism.ac.in/assets/engine2/wowslider.js"></script>
+	<script type="text/javascript" src="https://www.iitism.ac.in/assets/engine2/script.js"></script>
+
+<script type="text/javascript">
+
+
+
+    $(document).ready(function(){
+      $('.slickcarousel').slick({
+		  slidesToShow: 4,
+		  slidesToScroll: 1,
+		  autoplay: true,
+		  autoplaySpeed: 2000,
+		  arrow:true,
+		  responsive: [
+    {
+      breakpoint: 1024,
+      settings: {
+        slidesToShow: 3,
+        slidesToScroll: 3,
+        infinite: true,
+        dots: true
+      }
+    },
+    {
+      breakpoint: 600,
+      settings: {
+        slidesToShow: 2,
+        slidesToScroll: 2
+      }
+    },
+    {
+      breakpoint: 480,
+      settings: {
+        slidesToShow: 1,
+        slidesToScroll: 1
+      }
+    }
+    // You can unslick at a given breakpoint now by adding:
+    // settings: "unslick"
+    // instead of a settings object
+  ]
+
+		});
+    });
+    $(window).scroll(function() {
+    var height = $(window).scrollTop();
+    if (height > 300) {
+        $('#back2Top').fadeIn();
+    } else {
+        $('#back2Top').fadeOut();
+    }
+    if(height>$(window).height()-100){
+    	$('#top_header').hide();
+    	$('#clg_name').addClass('clgnamefont');
+    	$('.navbar').addClass('fixedTop');
+    }else{
+    	$('#top_header').show();
+    	$('#clg_name').removeClass('clgnamefont');
+    	$('.navbar').removeClass('fixedTop');
+    }
+});
+	$(document).ready(function() {
+	    $("#back2Top").click(function(event) {
+	        event.preventDefault();
+	        $("html, body").animate({ scrollTop: 0 }, "slow");
+	        return false;
+	    });
+
+	});
+
+
+	function openSearch() {
+		var myOverlay = document.getElementById("myOverlay");
+	    myOverlay.style.display = "block";
+	    window.addEventListener("click", function(e){
+	    	if(e.target == myOverlay){
+	    		myOverlay.style.display = "none";
+	    	}
+	    });
+	}
+
+	function closeSearch() {
+	  document.getElementById("myOverlay").style.display = "none";
+	}
+
+  </script>
+    <script>
+$(document).ready(function(){
+
+    $(".filter-button").click(function(){
+        var value = $(this).attr('data-filter');
+        
+        if(value == "all")
+        {
+            //$('.filter').removeClass('hidden');
+            $('.filter').show('1000');
+        }
+        else
+        {
+//            $('.filter[filter-item="'+value+'"]').removeClass('hidden');
+//            $(".filter").not('.filter[filter-item="'+value+'"]').addClass('hidden');
+            $(".filter").not('.'+value).hide('3000');
+            $('.filter').filter('.'+value).show('3000');
+            
+        }
+    });
+    
+    if ($(".filter-button").removeClass("active")) {
+$(this).removeClass("active");
+}
+$(this).addClass("active");
+
+});
+</script>
 
 </body>
 </html>
