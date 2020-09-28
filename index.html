@@ -252,7 +252,9 @@ mark {
           
           
           <a href="https://www.iitism.ac.in/index.php/Admission" target="_blank">Admissions</a>
-            <a href="https://www.iitism.ac.in/iraa/" target="_blank">International Relations</a>
+            <a href="https://ir.iitism.ac.in/" target="_blank">International Relations</a>
+
+            <!-- <a href="https://www.iitism.ac.in/iraa/" target="_blank">International Relations</a> -->
             <a href="http://www.iitismlib.ac.in/" target="_blank">Library</a>
             <a href="https://www.iitism.ac.in/index.php/faculty" target="_blank">Faculty</a> 
 						<a href="https://mis.iitism.ac.in/" target="_blank">MIS (Intra)</a>
@@ -455,14 +457,15 @@ mark {
     </li>
            <li class="nav-item">
             <a class="nav-link" href="https://www.iitism.ac.in/~dsw" target="_blank">Students' Welfare
-</a
+</a>
 
 </li>
       <li class="nav-item">
-            <a class="nav-link" href="https://www.iitism.ac.in/deans/rnd/index.php" target="_blank">Research</a>
+            <a class="nav-link" href="https://www.iitism.ac.in/deans/research/index.php" target="_blank">Research</a>
+            <!-- <a class="nav-link" href="https://www.iitism.ac.in/deans/rnd/index.php" target="_blank">Research</a> -->
           </li>
 
-
+<li>   <a href="https://www.iitism.ac.in/index.php/pages/indexhindi" >	&nbsp;<i class="fa fa-language" aria-hidden="true"></i> हिन्दी</a> </li>
 
      
         </ul>
@@ -946,6 +949,37 @@ filter: none;
   & > span { display: inline-block; transform: skew(21deg); } 
 }
 
+
+.btnnewblink {
+   animation: blinkingBackground 2s infinite;
+    width:100%;
+  color: #fff;
+   /* background: #003262;  */
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  /* min-height: 140px;  */
+  border: 0;
+  outline: 0;
+  font-size: 1.1rem;
+  padding: 12px 35px;
+  display: inline-block;
+  transform: skew(-21deg);
+  &:visited { color: #fff;  }
+  &:hover { background: red; }
+  & > span { display: inline-block; transform: skew(21deg); } 
+
+
+	
+	@keyframes blinkingBackground{
+		0%		{ background-color: #10c018;}
+		25%		{ background-color: #1056c0;}
+		50%		{ background-color: #ef0a1a;}
+		75%		{ background-color: #254878;}
+		100%	        { background-color: #04a1d5;}
+	}
+}
+
 .btnnew1{
 
    width:100%;
@@ -1018,17 +1052,48 @@ filter: none;
 
 }
 
+
+.blink-bg{
+		color: #fff;
+		/* padding: 10px;
+		display: inline-block;
+		border-radius: 5px; */
+		animation: blinkingBackground 2s infinite;
+	}
+	@keyframes blinkingBackground{
+		0%		{ background-color: #10c018;}
+		25%		{ background-color: #1056c0;}
+		50%		{ background-color: #ef0a1a;}
+		75%		{ background-color: #254878;}
+		100%	        { background-color: #04a1d5;}
+	}
+
 </style>
 <br>
 <br>
 <br>
 
 <div class="mobcard">
-<marquee  direction="left"   onmouseover="this.stop();" onmouseout="this.start(); " scrollamount="10" style="color:red;background-color:#072f12a3;    margin-top: px;"><h5 style="margin-bottom:px;"><a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/07-07-2020-03:07:32_notices.pdf" style="color:#fff;">Research Initiatives </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/16-06-2020-research-chemical-engg_notices.pdf" style="color:#fff;">Silver nanoparticles based superhydrophobic anti-viral coating on cloth by Prof. Aditya Kumar, Kalpita Nath, Poonam Chauhan Department of Chemical Engineering</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.nirfindia.org/2020/EngineeringRanking.html" style="color:#fff;">IIT (ISM) has been  ranked 12th among Engineering Category </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.nirfindia.org/2020/OverallRanking.html" style="color:#fff;">Ranked 22nd in the overall category </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.nirfindia.org/2020/ManagementRanking.html" style="color:#fff;">Ranked 29th in the Management category. </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h5></marquee>
-    
+
+<marquee  direction="left"   onmouseover="this.stop();" onmouseout="this.start(); " scrollamount="10" style="color:red;background-color:#072f12a3;    margin-top: px;"><h5 style="margin-bottom:px;">&nbsp;&nbsp;&nbsp;<a href="https://www.iitism.ac.in/assets/uploads/news_events/Hindi Pakhwada _ Notice 2020.pdf" style="color:#fff;">हिन्दी पखवाड़ा 2020 : आयोजन संबंधी सूचना  </a>&nbsp;&nbsp;&nbsp;<a href="https://innovate.mygov.in/vaibhav-summit/" style="color:#fff;">Vaishwik Bharatiya Vaigyanik Summit  </a>&nbsp;&nbsp;</h5></marquee>
+
+<!-- <marquee  direction="left"   onmouseover="this.stop();" onmouseout="this.start(); " scrollamount="10" style="color:red;background-color:#072f12a3;    margin-top: px;"><h5 style="margin-bottom:px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.iitism.ac.in/index.php/Admission" style="color:#fff;">Notification of Merit List of Ph.D. Admission 2020-2021 </a>&nbsp;&nbsp;</h5></marquee>
+     
+<marquee  direction="left"   onmouseover="this.stop();" onmouseout="this.start(); " scrollamount="10" style="color:red;background-color:#072f12a3;    margin-top: px;"><h5 style="margin-bottom:px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a style="color:#fff;">Prof. Prem Vrat has been appointed as Chairman, Board of Governors, IIT (ISM) Dhanbad  </a>&nbsp;&nbsp;</h5></marquee>
+
+ <marquee  direction="left"   onmouseover="this.stop();" onmouseout="this.start(); " scrollamount="10" style="color:red;background-color:#072f12a3;    margin-top: px;"><h5 style="margin-bottom:px;"><a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/07-07-2020-03:07:32_notices.pdf" style="color:#fff;">Research Initiatives </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/16-06-2020-research-chemical-engg_notices.pdf" style="color:#fff;">Silver nanoparticles based superhydrophobic anti-viral coating on cloth by Prof. Aditya Kumar, Kalpita Nath, Poonam Chauhan Department of Chemical Engineering</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.nirfindia.org/2020/EngineeringRanking.html" style="color:#fff;">IIT (ISM) has been  ranked 12th among Engineering Category </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.nirfindia.org/2020/OverallRanking.html" style="color:#fff;">Ranked 22nd in the overall category </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.nirfindia.org/2020/ManagementRanking.html" style="color:#fff;">Ranked 29th in the Management category. </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h5></marquee>
+     -->
 
 <div class="container-fluid">
   <div class="row ten-columns">
+
+
+  <!-- <div class="col-sm-2 col-md-2">
+
+<a href="https://newadmission.iitism.ac.in/" class="btnnewblink" style="  border-top-left-radius: 20px;  border-bottom-left-radius: 35px;border-top-right-radius: 35px;  border-bottom-right-radius: 20px;">
+<span    style="font-size:0.8rem;color:yellow;"><b>New Student Registration</b> </span></a>
+
+</div> -->
 
   <div class="col-sm-2 col-md-2">
 
@@ -1037,6 +1102,7 @@ filter: none;
 
 
 </div>
+
 
 
 <div class="col-sm-2 col-md-2">
@@ -1049,11 +1115,26 @@ filter: none;
 
 <a href="campuslife/campus.php" class="btnnew" style="  border-top-left-radius: 20px;  border-bottom-left-radius: 35px;border-top-right-radius: 35px;  border-bottom-right-radius: 20px;"><span>Student Life</span></a>
 
-</div>
+</div> 
+
+ 
+
+
+
+
+
+<!-- <div class="col-sm-2 col-md-2">
+
+<a href="campuslife/campus.php" class="btnnew" style="  border-top-left-radius: 20px;  border-bottom-left-radius: 35px;border-top-right-radius: 35px;  border-bottom-right-radius: 20px;"><span>Student Life</span></a>
+
+</div> -->
 
 <div class="col-sm-2 col-md-2">
 
-<a href="https://www.iitism.ac.in/iraa/" class="btnnew1" style="  border-top-left-radius: 20px;  border-bottom-left-radius: 35px;border-top-right-radius: 35px;  border-bottom-right-radius: 20px;"><span>Alumni </span></a>
+<a href="https://alumni.iitism.ac.in/" class="btnnew1" style="  border-top-left-radius: 20px;  border-bottom-left-radius: 35px;border-top-right-radius: 35px;  border-bottom-right-radius: 20px;"><span>Alumni </span></a>
+
+
+<!-- <a href="https://www.iitism.ac.in/iraa/" class="btnnew1" style="  border-top-left-radius: 20px;  border-bottom-left-radius: 35px;border-top-right-radius: 35px;  border-bottom-right-radius: 20px;"><span>Alumni </span></a> -->
 
 </div>
 
@@ -1080,15 +1161,16 @@ document.getElementById('gsc-i-id1').placeholder = 'IIT(ISM) Search';
 };
 </script>
 
+<script async src="https://cse.google.com/cse.js?cx=003284316188845273374:nchcrbshgs8"></script>
+<div class="gcse-search"></div>
 
-
-<script async="" src="https://cse.google.com/cse.js?cx=015635794244594949211:1svva71wo9g"></script>
+<!-- <script async="" src="https://cse.google.com/cse.js?cx=015635794244594949211:1svva71wo9g"></script> -->
 <div class="text-center mc" style="padding-bottom:">
 
              </div>
              
 
-<div id="___gcse_0"><div class="gsc-control-cse gsc-control-cse-en"><div class="gsc-control-wrapper-cse" dir="ltr"><form class="gsc-search-box gsc-search-box-tools" accept-charset="utf-8"><table cellspacing="0" cellpadding="0" class="gsc-search-box"><tbody><tr><td class="gsc-input"><div class="gsc-input-box" id="gsc-iw-id1"><table cellspacing="0" cellpadding="0" id="gs_id50" class="gstl_50 gsc-input" style="width: 100%; padding: 0px;"><tbody><tr><td id="gs_tti50" class="gsib_a"><input autocomplete="off" type="text" size="10" class="gsc-input" name="search" title="search" id="gsc-i-id1" dir="ltr" spellcheck="false" style="width: 100%; padding: 0px; border: none; margin: 0px; height: auto; background: none left center no-repeat rgb(255, 255, 255); outline: none;" placeholder="IIT(ISM) Search"></td><td class="gsib_b"><div class="gsst_b" id="gs_st50" dir="ltr"><a class="gsst_a" href="javascript:void(0)" title="Clear search box" role="button" style="display: none;"><span class="gscb_a" id="gs_cb50" aria-hidden="true">×</span></a></div></td></tr></tbody></table></div></td><td class="gsc-search-button"><button class="gsc-search-button gsc-search-button-v2"><svg width="13" height="13" viewBox="0 0 13 13"><title>search</title><path d="m4.8495 7.8226c0.82666 0 1.5262-0.29146 2.0985-0.87438 0.57232-0.58292 0.86378-1.2877 0.87438-2.1144 0.010599-0.82666-0.28086-1.5262-0.87438-2.0985-0.59352-0.57232-1.293-0.86378-2.0985-0.87438-0.8055-0.010599-1.5103 0.28086-2.1144 0.87438-0.60414 0.59352-0.8956 1.293-0.87438 2.0985 0.021197 0.8055 0.31266 1.5103 0.87438 2.1144 0.56172 0.60414 1.2665 0.8956 2.1144 0.87438zm4.4695 0.2115 3.681 3.6819-1.259 1.284-3.6817-3.7 0.0019784-0.69479-0.090043-0.098846c-0.87973 0.76087-1.92 1.1413-3.1207 1.1413-1.3553 0-2.5025-0.46363-3.4417-1.3909s-1.4088-2.0686-1.4088-3.4239c0-1.3553 0.4696-2.4966 1.4088-3.4239 0.9392-0.92727 2.0864-1.3969 3.4417-1.4088 1.3553-0.011889 2.4906 0.45771 3.406 1.4088 0.9154 0.95107 1.379 2.0924 1.3909 3.4239 0 1.2126-0.38043 2.2588-1.1413 3.1385l0.098834 0.090049z"></path></svg></button></td><td class="gsc-clear-button"><div class="gsc-clear-button" title="clear results">&nbsp;</div></td></tr></tbody></table></form><div class="gsc-results-wrapper-overlay"><div class="gsc-results-close-btn" tabindex="0"></div><div class="gsc-positioningWrapper"><div class="gsc-tabsAreaInvisible"><div aria-label="refinement" role="tab" class="gsc-tabHeader gsc-inline-block gsc-tabhActive">Custom Search</div><span class="gs-spacer"> </span></div></div><div class="gsc-positioningWrapper"><div class="gsc-tabsAreaInvisible"></div></div><div class="gsc-above-wrapper-area-invisible"><table cellspacing="0" cellpadding="0" class="gsc-above-wrapper-area-container"><tbody><tr><td class="gsc-result-info-container"><div class="gsc-result-info-invisible"></div></td><td class="gsc-orderby-container"><div class="gsc-orderby-invisible"><div class="gsc-orderby-label gsc-inline-block">Sort by:</div><div class="gsc-option-menu-container gsc-inline-block"><div class="gsc-selected-option-container gsc-inline-block"><div class="gsc-selected-option">Relevance</div><div class="gsc-option-selector"></div></div><div class="gsc-option-menu-invisible"><div class="gsc-option-menu-item gsc-option-menu-item-highlighted"><div class="gsc-option">Relevance</div></div><div class="gsc-option-menu-item"><div class="gsc-option">Date</div></div></div></div></div></td></tr></tbody></table></div><div class="gsc-adBlockInvisible"></div><div class="gsc-wrapper"><div class="gsc-adBlockInvisible"></div><div class="gsc-resultsbox-invisible"><div class="gsc-resultsRoot gsc-tabData gsc-tabdActive"><div><div class="gsc-expansionArea"></div></div></div></div></div></div><div class="gsc-modal-background-image" tabindex="0"></div></div></div></div>
+<!-- <div id="___gcse_0"><div class="gsc-control-cse gsc-control-cse-en"><div class="gsc-control-wrapper-cse" dir="ltr"><form class="gsc-search-box gsc-search-box-tools" accept-charset="utf-8"><table cellspacing="0" cellpadding="0" class="gsc-search-box"><tbody><tr><td class="gsc-input"><div class="gsc-input-box" id="gsc-iw-id1"><table cellspacing="0" cellpadding="0" id="gs_id50" class="gstl_50 gsc-input" style="width: 100%; padding: 0px;"><tbody><tr><td id="gs_tti50" class="gsib_a"><input autocomplete="off" type="text" size="10" class="gsc-input" name="search" title="search" id="gsc-i-id1" dir="ltr" spellcheck="false" style="width: 100%; padding: 0px; border: none; margin: 0px; height: auto; background: none left center no-repeat rgb(255, 255, 255); outline: none;" placeholder="IIT(ISM) Search"></td><td class="gsib_b"><div class="gsst_b" id="gs_st50" dir="ltr"><a class="gsst_a" href="javascript:void(0)" title="Clear search box" role="button" style="display: none;"><span class="gscb_a" id="gs_cb50" aria-hidden="true">×</span></a></div></td></tr></tbody></table></div></td><td class="gsc-search-button"><button class="gsc-search-button gsc-search-button-v2"><svg width="13" height="13" viewBox="0 0 13 13"><title>search</title><path d="m4.8495 7.8226c0.82666 0 1.5262-0.29146 2.0985-0.87438 0.57232-0.58292 0.86378-1.2877 0.87438-2.1144 0.010599-0.82666-0.28086-1.5262-0.87438-2.0985-0.59352-0.57232-1.293-0.86378-2.0985-0.87438-0.8055-0.010599-1.5103 0.28086-2.1144 0.87438-0.60414 0.59352-0.8956 1.293-0.87438 2.0985 0.021197 0.8055 0.31266 1.5103 0.87438 2.1144 0.56172 0.60414 1.2665 0.8956 2.1144 0.87438zm4.4695 0.2115 3.681 3.6819-1.259 1.284-3.6817-3.7 0.0019784-0.69479-0.090043-0.098846c-0.87973 0.76087-1.92 1.1413-3.1207 1.1413-1.3553 0-2.5025-0.46363-3.4417-1.3909s-1.4088-2.0686-1.4088-3.4239c0-1.3553 0.4696-2.4966 1.4088-3.4239 0.9392-0.92727 2.0864-1.3969 3.4417-1.4088 1.3553-0.011889 2.4906 0.45771 3.406 1.4088 0.9154 0.95107 1.379 2.0924 1.3909 3.4239 0 1.2126-0.38043 2.2588-1.1413 3.1385l0.098834 0.090049z"></path></svg></button></td><td class="gsc-clear-button"><div class="gsc-clear-button" title="clear results">&nbsp;</div></td></tr></tbody></table></form><div class="gsc-results-wrapper-overlay"><div class="gsc-results-close-btn" tabindex="0"></div><div class="gsc-positioningWrapper"><div class="gsc-tabsAreaInvisible"><div aria-label="refinement" role="tab" class="gsc-tabHeader gsc-inline-block gsc-tabhActive">Custom Search</div><span class="gs-spacer"> </span></div></div><div class="gsc-positioningWrapper"><div class="gsc-tabsAreaInvisible"></div></div><div class="gsc-above-wrapper-area-invisible"><table cellspacing="0" cellpadding="0" class="gsc-above-wrapper-area-container"><tbody><tr><td class="gsc-result-info-container"><div class="gsc-result-info-invisible"></div></td><td class="gsc-orderby-container"><div class="gsc-orderby-invisible"><div class="gsc-orderby-label gsc-inline-block">Sort by:</div><div class="gsc-option-menu-container gsc-inline-block"><div class="gsc-selected-option-container gsc-inline-block"><div class="gsc-selected-option">Relevance</div><div class="gsc-option-selector"></div></div><div class="gsc-option-menu-invisible"><div class="gsc-option-menu-item gsc-option-menu-item-highlighted"><div class="gsc-option">Relevance</div></div><div class="gsc-option-menu-item"><div class="gsc-option">Date</div></div></div></div></div></td></tr></tbody></table></div><div class="gsc-adBlockInvisible"></div><div class="gsc-wrapper"><div class="gsc-adBlockInvisible"></div><div class="gsc-resultsbox-invisible"><div class="gsc-resultsRoot gsc-tabData gsc-tabdActive"><div><div class="gsc-expansionArea"></div></div></div></div></div></div><div class="gsc-modal-background-image" tabindex="0"></div></div></div></div> -->
 
  </div>
 
@@ -1117,8 +1199,80 @@ document.getElementById('gsc-i-id1').placeholder = 'IIT(ISM) Search';
                       <br>  
                         
                                                 
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/18-09-2020-11:09:19_academic.pdf">
+                 1   .&nbsp;Office Order dated 16.09.2020 regarding Guidelines for Extension of Ph.D. Program exceeding the prescribed Maximum Duration  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/15-09-2020-03:09:18_notices.pdf">
+                 2   .&nbsp;हिन्दी पखवाड़ा 2020 : आयोजन संबंधी सूचना  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/14-09-2020-02:09:20_academic.pdf">
+                 3   .&nbsp;Guidelines for resolving issues related to payment of semester fees  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/14-09-2020-02:09:17_academic.pdf">
+                 4   .&nbsp;Form related to refund of extra  payment of semester fees ( Existing Students)  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/01-09-2020-08:09:32_academic.pdf">
+                 5   .&nbsp;Form to claim refund of excess fee paid by Candidates Offered Admission 2020  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/28-08-2020-07:08:49_academic.pdf">
+                 6   .&nbsp;Commencement of Online Classes for 1st Semester PG & PhD Students from 31 August 2020  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/28-08-2020-07:08:42_notices.pdf">
+                 7   .&nbsp;Extension of MCM  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
+                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/25-08-2020-08:08:26_academic.pdf">
+                 8   .&nbsp;Notice for Students Paying their Semester Fee Through Bank Loan  </a>
+                          <br>  
+                      
+                        
+                        
+                      <br>  
+                        
+                                                
                           <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/02-08-2020-09:08:01_notices.pdf">
-                 1   .&nbsp;General Guidelines for Students | Monsoon Semester (2020-2021)  </a>
+                 9   .&nbsp;General Guidelines for Students | Monsoon Semester (2020-2021)  </a>
                           <br>  
                       
                         
@@ -1127,79 +1281,7 @@ document.getElementById('gsc-i-id1').placeholder = 'IIT(ISM) Search';
                         
                                                 
                           <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/02-08-2020-09:08:30_notices.pdf">
-                 2   .&nbsp;NOTICE FOR LATE REGISTRATION WITH LATE FEE  </a>
-                          <br>  
-                      
-                        
-                        
-                      <br>  
-                        
-                                                
-                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/31-07-2020-05:07:55_notices.pdf">
-                 3   .&nbsp;New National Education Policy-2020 (Hindi)  </a>
-                          <br>  
-                      
-                        
-                        
-                      <br>  
-                        
-                                                
-                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/31-07-2020-05:07:35_notices.pdf">
-                 4   .&nbsp;New National Education Policy-2020 (English)  </a>
-                          <br>  
-                      
-                        
-                        
-                      <br>  
-                        
-                                                
-                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/30-07-2020-03:07:01_notices.pdf">
-                 5   .&nbsp;Fee Structure for the Academic session 2019-20 ( for students of 2 Yr M Tech  M. Sc. Tech  3 Yr M.Sc Tech  MBA etc)  </a>
-                          <br>  
-                      
-                        
-                        
-                      <br>  
-                        
-                                                
-                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/30-07-2020-03:07:53_notices.pdf">
-                 6   .&nbsp;Fee Structure for the Academic session 2019-20 ( for JEE (Advanced) students)  </a>
-                          <br>  
-                      
-                        
-                        
-                      <br>  
-                        
-                                                
-                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/30-07-2020-03:07:05_notices.pdf">
-                 7   .&nbsp;Fee Structure for the Academic session 2019-20 ( For PhD ( Full Time) )  </a>
-                          <br>  
-                      
-                        
-                        
-                      <br>  
-                        
-                                                
-                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/30-07-2020-03:07:38_notices.pdf">
-                 8   .&nbsp;Fee Structure for the Academic session 2019-20 ( For PhD ( Part Time) )  </a>
-                          <br>  
-                      
-                        
-                        
-                      <br>  
-                        
-                                                
-                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/29-07-2020-11:07:36_notices.pdf">
-                 9   .&nbsp;GATE cut off marks of each category for round B in M. Tech. Admission in IIT (ISM)  </a>
-                          <br>  
-                      
-                        
-                        
-                      <br>  
-                        
-                                                
-                          <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/16-07-2020-07:07:36_notices.pdf">
-                 10   .&nbsp;Notice regarding SC/ST Mess subsidy and pocket allowance.  </a>
+                 10   .&nbsp;NOTICE FOR LATE REGISTRATION WITH LATE FEE  </a>
                           <br>  
                       
                                    </b></p>
@@ -1220,11 +1302,14 @@ document.getElementById('gsc-i-id1').placeholder = 'IIT(ISM) Search';
 <div class="mobslider">
   <div id="wowslider-container1" style="" >
   <div class="ws_images"><ul>
-  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/DLC.png" alt="01" title="" id="wows1_2"/></a></li>
+  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/frsc-pdas.png" alt="01" title="" id="wows1_2"/></a></li>
+ <!--  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/DLC.png" alt="01" title="" id="wows1_2"/></a></li>
+<li><a><img src="https://www.iitism.ac.in/assets/data2/images/chaitali sarkar.jpg" alt="01" title="" id="wows1_2"/></a></li>
 
-
-  <li><a><img src="https://www.iitism.ac.in/assets/data2/images/chaitali sarkar.jpg" alt="01" title="" id="wows1_2"/></a></li>
-
+-->
+<li><a href="https://www.accountingtoday.com/news/kpmg-announces-17th-annual-ideation-challenge-winners"><img src="https://www.iitism.ac.in/assets/data2/images/kpmg.png" alt="01" title="" id="wows1_2"/></a></li>
+ 
+  
 
 <!-- 
   <li><a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/16-06-2020-12:06:55_notices.pdf"><img src="https://www.iitism.ac.in/assets/data2/images/cobid3.png" alt="01" title="" id="wows1_2"/></a></li> -->
@@ -2011,7 +2096,30 @@ Civil Engineering
       <h3 style="padding-bottom: 10px;" class="text-center">Recent Achievements</h3>
       <div class="slickcarousel animated fadeIn slow">
 
+
       <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/978/978.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"  ><font face="Arial, Helvetica, sans-serif" size="-1">Prof. Ravi Gangwar, Dept. of ECE has received IETE- Smt. Ranjana Pal Memorial Award (2020).</font></p>
+            </div>
+         </div>
+
+
+      <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/1040/1040.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"  ><font face="Arial, Helvetica, sans-serif" size="-1">Prof Raghavendra Chaudhary, Dept. of ECE conferred with INAE Young Engineer Award 2020.</font></p>
+            </div>
+         </div>
+
+
+      <div class="card ">
+            <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/parthasarathi-das.jpg" alt="Card image" style="width:100%">
+            <div class="card-body">
+               <p class="card-text"><font face="Arial, Helvetica, sans-serif" size="-1">Prof Parthasarathi Das, Dept. of Chemistry has been admitted as a Fellow of the Royal Society of Chemistry (FRSC).</font></p>
+            </div>
+         </div>
+	  <div class="card ">
       
       <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/salivan_sir2020.jpg" alt="Card image" style="width:100%">
       <div class="card-body">
@@ -2028,13 +2136,13 @@ Dr. Andre Revil from Univ. Savoie Mont-blanc Isterre (CNRS), Paris, France will 
                <p class="card-text"  ><font face="Arial, Helvetica, sans-serif" size="-1">Prof G. K. Vishwakarma, Dept of Math & Computing, has been selected as country (India)  representative for the Committee of Young Statisticians-International Statistical Institute, Netherlands.</font></p>
             </div>
          </div>
-		 <div class="card ">
+		 <!-- <div class="card ">
             <img class="card-img-top" src="https://www.iitism.ac.in/assets/img/achievement/parthasarathi-das.jpg" alt="Card image" style="width:100%">
             <div class="card-body">
                <p class="card-text"><font face="Arial, Helvetica, sans-serif" size="-1">Prof Parthasarathi Das, Dept. of Chemistry has been selected as a member of the newly elected Council of "Chemical Research Society of India (CRSI), Bangalore 2020-2023".</font></p>
             </div>
          </div>
-		 <!--<div class="card ">
+		<div class="card ">
             <img class="card-img-top" src="https://www.iitism.ac.in/assets/employee/987/emp_987_20151118064637.jpg" alt="Card image" style="width:100%">
             <div class="card-body">
                <p class="card-text"><font face="Arial, Helvetica, sans-serif" size="-1">Prof G. K. Vishwakarma, Dept of Math & Computing, has been elected as executive council member (East Zone) of the International Biometric Society (Indian Region) USA for 2020-2021.</font></p>
@@ -2448,10 +2556,10 @@ the Pacific Region 2019</p>
 			<div class="col-md-3">
 				<h6>Links .</h6>
 				<a href="https://www.iitism.ac.in/~academics/#supports"><p>Grievances</p></a>
-	
+				<a href="https://www.iitism.ac.in/~academics/#supports"><p>Student Verification/Transcript</p></a>
 			
-				<a href="https://www.iitism.ac.in/assets/pdfs/academics/Procedure-for-student-verification.pdf"><p>Degree/Student Verification</p></a>
-				<a href="https://www.iitism.ac.in/assets/pdfs/academics/Procedure-for-student-verification.pdf"><p>Transcript</p></a>
+				<!-- <a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/07-08-2020-12:08:38_notices.pdf"><p>Health Centre Manual</p></a> -->
+				<!--<a href="https://www.iitism.ac.in/assets/pdfs/academics/Procedure-for-student-verification.pdf"><p>Transcript</p></a> -->
 				<a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/IITISM-STATUTES.pdf"><p>Statute of IIT ISM</p></a> 
 				<a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/11-07-2019-03:07:23_notices.pdf"><p>FEE OF FOREIGN STUDENTS</p></a> 
 				<a href="https://www.iitism.ac.in/assets/uploads/news_events/admin/28-07-2019-11:07:10_notices.pdf"><p>Digital Life Certificate</p></a> 
