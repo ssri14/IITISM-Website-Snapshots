@@ -351,6 +351,7 @@
                         
                         <li><a href="https://www.iitism.ac.in/./dean">Deans</a></li>
                         <li><a href="https://www.iitism.ac.in/./assosciate_dean">Associate Deans</a></li>
+                        <li><a href="https://www.iitism.ac.in/./fic">Faculty In-Charge</a></li>
                         <li><a href="https://www.iitism.ac.in/./registrar">Registrar</a></li>
                         <li><a href="https://www.iitism.ac.in/./hods">HoDs</a></li>
                         <li><a href="https://www.iitism.ac.in/./library">Library In-Charge</a></li>
@@ -418,7 +419,7 @@
             <!-- <li><a href="https://www.iitism.ac.in/./innovation">Innovation</a></li> -->
             <li><a href="https://diie.iitism.ac.in/">Innovation</a></li>
             <li><a href="https://cdc.iitism.ac.in/">Placement</a></li>
-            <li><a href="https://www.iitism.ac.in/./webinar" target="_blank">Webinar Links</a></li>
+            <!-- <li><a href="https://www.iitism.ac.in/./webinar" target="_blank">Webinar Links</a></li> -->
             <li><a href="" target="_blank">Green Campus initiatives</a>
                      
                               <ul>
@@ -551,6 +552,75 @@
                   padding:0em;
                   }
                   .gsc-search-box td{border-bottom: 1px solid #54494800!important;}
+                  
+                  #con { 
+          
+
+            background-color: #D1B000;
+            color: #b1040e;
+            border-radius: 2px; 
+            font-weight: 800;
+            text-align: center; 
+            animation: animate  
+                2s linear infinite; 
+        } 
+  
+        @keyframes  animate { 
+            0% { 
+                opacity: 0; 
+            } 
+  
+            50% { 
+                opacity: 0.9; 
+            } 
+  
+            100% { 
+                opacity: 0; 
+            } 
+        } 
+
+
+
+
+        
+
+
+
+
+        .box {
+  position: relative;
+  height:  27px;
+  width: 120px;
+  display: block;
+  background: linear-gradient(0deg, black, #444444);
+}
+
+.glowing::before{
+  content: '';
+  position: absolute;
+  left: -2px;
+  top: -2px;
+  background: linear-gradient(45deg, #e8f74d, #ff6600d9, #00ff66, #13ff13, #ad27ad, #bd2681, #6512b9, #ff3300de, #5aabde);
+  background-size: 400%;
+  width: calc(100% + 5px);
+  height: calc(100% + 5px);
+  z-index: -1;
+  animation: glower 20s linear infinite;
+}
+
+@keyframes  glower {
+  0% {
+    background-position: 0 0;
+  }
+  
+  50% {
+    background-position: 400% 0;
+  }
+  
+  100% {
+    background-position: 0 0;
+  }
+}
                </style>
                <!-- <div class="alumni">
                   <a href="https://alumni.iitism.ac.in/HowtoSupport" style="letter-spacing: 0px;">
@@ -574,9 +644,13 @@
                   <li><a href="https://app.alyve.health/login?redirect=%2Fv1%2Finsurance%2Falumni-insurance%3FtypeId%3D456">Alumni Insurance Program</a></li>
                </ul>
             </li>
+            <li class="box glowing">
+                     <a href="#">Convocation</a>
+                  </li>
             <li >
                <a href="">  <button type="button" class="btn btn-default" aria-label="Justify"><span class="glyphicon glyphicon-align-justify" aria-hidden="true"></span></button></a>
                <ul>
+               
                   <!-- 
                      <li>
                            <a href="https://www.iitism.ac.in/./current_faculty">Faculty</a>
@@ -616,8 +690,8 @@
                   <!-- 
                      <li><a href="https://alumni.iitism.ac.in/">Alumni Portal</a>
                      </li> -->
-                  <li><a href="https://convocation.iitism.ac.in/">Convocation</a>
-                  </li>
+                  <!-- <li><a href="https://convocation.iitism.ac.in/">Convocation</a>
+                  </li> -->
                  <li><a href="https://people.iitism.ac.in/~download/MalviyaMission/MM-TTP-Information-Brouchure.pdf">Malviya Mission </a> </li> 
                </ul>
             </li>
@@ -972,70 +1046,87 @@
 
     <div class="carousel-inner">
 
-
-
     <div class="item active">
-            <div class="imgOverlay"></div>
-      
-            <!-- <a href="https://people.iitism.ac.in/~download/images/CSM Swachchhata Report (1).pdf"> -->
-            <!-- <img src="https://people.iitism.ac.in/~download/images/bannerjhsic.jpg" alt="First slide"> -->
-
-            
-            <img src="https://people.iitism.ac.in/~download/images/cvo1.webp" alt="First slide">
-             
            
             
-<!-- </a> -->
+
+
+           <div class="imgOverlay"></div>
+     
+           <img src="https://people.iitism.ac.in/~download/images/A10.jpg" alt="First slide">
+
+           
+
+       </div>
+
+   
+    <div class="item ">
+           
+            
+
+
+            <div class="imgOverlay"></div>
+      
+            <img src="https://people.iitism.ac.in/~download/images/DSC9272.webp" alt="First slide">
+
+            
+
+        </div>
+      
+
+        <div class="item">
+            <div class="imgOverlay"></div>
+            <a href="https://people.iitism.ac.in/~download/images/3rmtech.pdf">
+
+               <div class="imgOverlay"></div>
+
+               <img src="https://people.iitism.ac.in/~download/images/3mtech.jpg" alt="First slide">
+
+            </a>
+
+  
         </div>
 
 
 
 
-    <div class="item">
+
+    <!-- <div class="item">
             <div class="imgOverlay"></div>
       
-            <!-- <a href="https://people.iitism.ac.in/~download/images/CSM Swachchhata Report (1).pdf"> -->
-            <!-- <img src="https://people.iitism.ac.in/~download/images/bannerjhsic.jpg" alt="First slide"> -->
-
+            
             
             <img src="https://people.iitism.ac.in/~download/images/A1.jpeg" alt="First slide">
              
            
-            
-<!-- </a> -->
-        </div>
+        </div> -->
        
       <div class="item">
             <div class="imgOverlay"></div>
       
-            <!-- <img src="https://people.iitism.ac.in/~download/images/bannerjhsic.jpg" alt="First slide"> -->
+           
             
-            <img src="https://people.iitism.ac.in/~download/images/A2.jpeg" alt="First slide">
-            <!-- <div class="text-block">
+            <img src="https://people.iitism.ac.in/~download/images/A1.jpeg" alt="First slide">
           
-          <h3 id="text"><i>Concetto is ON...</i></h3>
-       
-        
-       </div> -->
        
         </div>
 
 
           <div class="item ">
             <div class="imgOverlay"></div>
-            <img src="https://people.iitism.ac.in/~download/images/A3.jpeg" alt="First slide">
+            <img src="https://people.iitism.ac.in/~download/images/A2.jpeg" alt="First slide">
             
          
        
          </div> 
 
-         <div class="item ">
+         <!-- <div class="item ">
             <div class="imgOverlay"></div>
       
             <img src="https://people.iitism.ac.in/~download/images/17-10-2023.jpeg" alt="First slide">
         
        
-        </div>  
+        </div>   -->
 <!-- 
         <div class="item ">
         	<div class="imgOverlay"></div>
@@ -1073,9 +1164,9 @@
       
             <h4 style="font-size:1.5vw;font-style:italic;">Embark on a journey of intellectual transformation with IIT(ISM)!!</h4> -->
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<!-- <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
-            <div class="clearfix"></div>
+            <div class="clearfix"></div> -->
             <!-- <div class="carousel-btns">
                 <a class="btn btn-md btn-default" href="https://people.iitism.ac.in/~mbc/media/Acads.pdf">Academic</a>
                 <a class="btn btn-md btn-default" href="https://people.iitism.ac.in/~mbc/media/Innovation.pdf">Innovation</a>
@@ -1114,8 +1205,8 @@
                             
                                                      
                            <p style="color:#fff;    line-height: 1em;padding-top:30px;font-weight:bold">
-                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_10_31_05_03_11N_1008_1698745338348.pdf">
-                              1&nbsp;. Notice regarding provisional status of the candidature of the applicants for the post of Junior Technician (Medical) (L - 3) advertised vide No. 411002/15/2023 - NFR dated 08.09.2023 - reg
+                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/academic/2023_11_15_06_38_38Uploaded_Notification.pdf">
+                              1&nbsp;. Registration open for 43rd Convocation of the Institute
                               </a>
                            <p>
                       
@@ -1124,8 +1215,8 @@
                             
                                                      
                            <p style="color:#fff;    line-height: 1em;padding-top:30px;font-weight:bold">
-                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/notices/31-10-2023-09:10:19_notices.pdf">
-                              2&nbsp;. RFP for Invitation of Bids for Investment of Funds in Short Term / Long Term deposits
+                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_11_14_05_25_56N_1008_1699959839906.pdf">
+                              2&nbsp;. Notice regarding time schedule of recruitment test(s) for the post of Junior Superintendent (PL-6) vide Advt. No. 411002/17/2023-NFR dated 08.09.2023
                               </a>
                            <p>
                       
@@ -1134,8 +1225,8 @@
                             
                                                      
                            <p style="color:#fff;    line-height: 1em;padding-top:30px;font-weight:bold">
-                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_10_30_07_26_27N_1008_1698673570916.pdf">
-                              3&nbsp;. List of Final Shortlisted applicants and Not Shortlisted applicants for the post of Staff Nurse (PL-6) against Advt. No. 411002/8/2023-NFR
+                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_11_14_05_24_16N_1008_1699959756554.pdf">
+                              3&nbsp;. Notice regarding time schedule of recruitment test(s) for the post of Junior Technician (Medical) (PL-3) vide Advt. No. 411002/15/2023-NFR dated 08.09.2023
                               </a>
                            <p>
                       
@@ -1144,8 +1235,8 @@
                             
                                                      
                            <p style="color:#fff;    line-height: 1em;padding-top:30px;font-weight:bold">
-                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_10_30_02_45_48doc02802420231030172054.pdf">
-                              4&nbsp;. Result of Practical Skill Test for appearing in the Presentation and Interview for the post of Assistant Systems Engineer (PL-10), IIT (ISM) Dhanbad
+                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_11_14_05_18_00N_1008_1699959761274.pdf">
+                              4&nbsp;. Final list of Shortlisted and Not Shortlisted applicants for the post of Junior Technician (Medical) against Advt. No. 411002/15/2023-NFR dated 08.09.2023
                               </a>
                            <p>
                       
@@ -1154,8 +1245,8 @@
                             
                                                      
                            <p style="color:#fff;    line-height: 1em;padding-top:30px;font-weight:bold">
-                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_10_29_07_21_03doc02785620231029215132.pdf">
-                              5&nbsp;. Result of Written test and CPT for appearing in the Presentation and Interview for the post of Assistant Librarian (APL-10), IIT (ISM) Dhanbad
+                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_11_10_07_40_01JS_ACCOUNTS_FINAL_RESULT.pdf">
+                              5&nbsp;. Final Result for recruitment to the post of Junior Superintendent (Accounts) (PL-6) at IIT (ISM), Dhanbad against Advertisement No. 411002/8/2023-NFR dated 21.04.2023.
                               </a>
                            <p>
                       
@@ -1164,8 +1255,8 @@
                             
                                                      
                            <p style="color:#fff;    line-height: 1em;padding-top:30px;font-weight:bold">
-                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_10_28_10_55_54Xerox_Scan_28102023225141.PDF">
-                              6&nbsp;. Result of Written test and CPT to appear for Presentation and Interview to the post of Assistant Registrar (PL-10), IIT (ISM) Dhanbad
+                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_11_10_07_36_56JT_LIB__ASI_FINAL_RESULT.pdf">
+                              6&nbsp;. Final Result for recruitment to the post of Junior Technician (Library) (PL-3) and Assistant Security Inspector (PL-3) at IIT (ISM), Dhanbad against Advertisement No. 411002/9/2023-NFR dated 27.04.2023.
                               </a>
                            <p>
                       
@@ -1174,8 +1265,8 @@
                             
                                                      
                            <p style="color:#fff;    line-height: 1em;padding-top:30px;font-weight:bold">
-                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_10_28_10_31_56Xerox_Scan_28102023222319.PDF">
-                              7&nbsp;. Result of Written test and CPT to appear for Presentation and Interview to the post of Dy. Registrar (PL-12), IIT (ISM) Dhanbad
+                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/notices/10-11-2023-10:11:28_notices.pdf">
+                              7&nbsp;. List of Shortlisted Candidates for PhD Admission 2023 (Phase II)
                               </a>
                            <p>
                       
@@ -1184,8 +1275,8 @@
                             
                                                      
                            <p style="color:#fff;    line-height: 1em;padding-top:30px;font-weight:bold">
-                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_10_27_08_35_09JT.pdf">
-                              8&nbsp;. Result of Written Test (held on 27.10.2023) for appearing in the Trade Test for the post of Junior Technician (PL-3), IIT (ISM) Dhanbad
+                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_11_10_10_20_13JA_provisional_list.pdf">
+                              8&nbsp;. List of Provisionally Shortlisted and Not Shortlisted applicants for the post of Junior Assistant (PL-3) applied against advertisement no. 411002/15/2023 – NFR dated 08.09.2023
                               </a>
                            <p>
                       
@@ -1194,8 +1285,8 @@
                             
                                                      
                            <p style="color:#fff;    line-height: 1em;padding-top:30px;font-weight:bold">
-                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_10_27_08_34_21JTS.pdf">
-                              9&nbsp;. Result of Written Test (held on 27.10.2023) for appearing in the Trade Test for the post of Junior Technical Superintendent (PL-6), IIT (ISM) Dhanbad
+                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_11_09_08_24_03STO_PROVISIONAL_LIST.pdf">
+                              9&nbsp;. List of Provisionally Shortlisted and Not Shortlisted applicants for the post of Sr. Technical Officer (PL-12) applied against advertisement no. 411002/16/2023 – NFR dated 11.09.2023
                               </a>
                            <p>
                       
@@ -1204,8 +1295,8 @@
                             
                                                      
                            <p style="color:#fff;    line-height: 1em;padding-top:30px;font-weight:bold">
-                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/notices/27-10-2023-06:10:16_notices.pdf">
-                              10&nbsp;. Call for Winter Research Internship and Long Term Research Internship Schemes
+                              <a style="color:#fff;    line-height: 1em;" href="https://people.iitism.ac.in/~download/news_and_events/est/2023_11_09_08_16_12JCA_PROVISIONAL_LIST.pdf">
+                              10&nbsp;. List of Provisionally Shortlisted and Not Shortlisted applicants for the post of Junior Coaching Assistant applied against advertisement no. 411002/15/2023 – NFR dated 08.09.2023
                               </a>
                            <p>
                       
@@ -1236,7 +1327,18 @@
                   </div>
                </div>
 
-
+               <style>
+                  .tt {
+                      animation: blinker 1s linear infinite;
+                      background-color: red;
+                  }
+                  
+                  @keyframes  blinker {
+                      50% {
+                          opacity: 0;
+                      }
+                  }
+              </style>
 
            
 
@@ -1251,8 +1353,13 @@
                     <a href=" https://people.iitism.ac.in/~download/tender/RFP(CMU)/zlhc_RFP_with_Corrigendum_1.pdf">
                         <li style="color:#fff;"><b><i class="fa fa-hand-o-right" aria-hidden="true" id="blink_text"></i> RFP-Project Management Consultancy</b></li>
                      </a>
-                     -->
-
+                     
+                     <a href="http://Pmindiawebcast.nic.in">
+                        <li style="color:#fff;"> <b> <i class="fa fa-hand-o-right tt" aria-hidden="true"></i>Dedication of Aquamarine Hostel to the Nation by the Hon’ble Prime Minister Live </b></li>
+                     </a> -->
+                     <a href="#">
+                        <li style="color:#fff;"> <b> <i class="fa fa-hand-o-right tt" aria-hidden="true"></i>43rd Convocation is scheduled on 10th December 2023. &nbsp;&nbsp;&nbsp;&nbsp;Registration link is coming soon ...</b></li>
+                     </a> 
 
                      <a href="https://people.iitism.ac.in/~download/news_and_events/admin/MISSION-2026-IIT-ISM-DHANBAD.pdf">
                         <li style="color:#fff;"> <b> <i class="fa fa-hand-o-right" aria-hidden="true"></i> IIT(ISM)@ 2026: Dream Together! Build Together!</b></li>
@@ -1282,8 +1389,7 @@
 
 
 
-                     <a href="https://people.iitism.ac.in/~download/images/CSM Swachchhata Report (1).pdf"><li style="color:#fff;"><b><i class="fa fa-hand-o-right" aria-hidden="true"></i>
-                     IIT(ISM) Observing #Swachta hi Seva Campaign 3.0</b></li></a>
+                     
 
                      <a href="https://people.iitism.ac.in/~download/images/Women's Health & Hygiene Event .pdf"><li style="color:#fff;"><b><i class="fa fa-hand-o-right" aria-hidden="true"></i>
                      Women's Health & Hygiene Event</b></li></a>
@@ -1656,7 +1762,7 @@
 
                </div>
                <div class="tabcontent">
-               <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7123590146251186176" height="1047" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
+               <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7129110768813260801" height="1026" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
                </div>
                
                <div class="tabcontent" style="text-align: center; background-image: url('https://people.iitism.ac.in/~download/iitismassets/assets/fbbg.jpg'); background-position: center;
@@ -1974,44 +2080,35 @@
          <section class="panel" data-type="events" id="featured-events" data-width="full" data-posts-per-row="5">
             <div class="grid-container">
             <figure itemscope itemtype="">
-                  <a href="https://people.iitism.ac.in/~download/images/events/A1.jpeg" class="img-wrapper" tabindex="-1" aria-hidden="true">
-                  <img src="https://people.iitism.ac.in/~download/images/events/A1.jpeg" alt="" role="presentation"></a>
+                  <a href="https://people.iitism.ac.in/~download/images/events/ViksitBharat@2047.jpeg" class="img-wrapper" tabindex="-1" aria-hidden="true">
+                  <img src="https://people.iitism.ac.in/~download/images/events/ViksitBharat@2047.jpeg" alt="" role="presentation"></a>
                   <div class="content">
-                     <p class="tag" style="    text-transform: none;">Live interaction with Akshay kumar</p>
+                     <p class="tag" style="    text-transform: none;">Viksit Bhart@2047</p>
                      <p style="text-align: justify;text-transform: none;" class="name">
-                     The great rescue of 65 miners by brave heart alumnus  Shri J S Gill unraveled by Akshay Kumar.
+                     Talk on Vedic Graduation Advice and its Relevance in the 21st Century.
                   </p>
                   </div>
                </figure>
-               <!-- <figure itemscope itemtype="">
-                  <a href="https://people.iitism.ac.in/~download/images/events/A2.jpeg" class="img-wrapper" tabindex="-1" aria-hidden="true">
-                  <img src="https://people.iitism.ac.in/~download/images/events/A2.jpeg" alt="" role="presentation"></a>
-                  <div class="content">
-                     <p class="tag" style="    text-transform: none;">Live interaction with Akshay kumar</p>
-                     <p style="text-align: justify;text-transform: none;" class="name">
-                     The great rescue of 65 miners by brave heart alumnus  Shri J S Gill unraveled by Akshay Kumar.
-                  </p>
-                  </div>
-               </figure> -->
+             
 
                <figure itemscope itemtype="">
-                  <a href="https://people.iitism.ac.in/~download/images/events/A4.jpeg" class="img-wrapper" tabindex="-1" aria-hidden="true">
-                  <img src="https://people.iitism.ac.in/~download/images/events/A4.jpeg" alt="" role="presentation"></a>
+                  <a href="https://people.iitism.ac.in/~download/images/events/RunforUnity.jpeg" class="img-wrapper" tabindex="-1" aria-hidden="true">
+                  <img src="https://people.iitism.ac.in/~download/images/events/RunforUnity.jpeg" alt="" role="presentation"></a>
                   <div class="content">
-                     <p class="tag" style="    text-transform: none;">Swachhata hi seva</p>
+                     <p class="tag" style="    text-transform: none;"> Run for Unity</p>
                      <p style="text-align: justify;text-transform: none;" itemprop="name">
-                     Swachhta Pledge taken at @IITISM_DHANBAD  to serve Mother India by keeping the country neat and clean.
+                     Unity pledge and Run for Unity on National Unity Day.
                      </p>
                   </div>
                </figure>
 
                <figure itemscope itemtype="">
-                  <a href="https://people.iitism.ac.in/~download/images/events/Symposium on Sustainable Future  3 (1).JPG" class="img-wrapper" tabindex="-1" aria-hidden="true">
-                  <img src="https://people.iitism.ac.in/~download/images/events/Symposium on Sustainable Future  3 (1).JPG" alt="" role="presentation"></a>
+                  <a href="https://people.iitism.ac.in/~download/images/events/KhadiMahtosav.JPG" class="img-wrapper" tabindex="-1" aria-hidden="true">
+                  <img src="https://people.iitism.ac.in/~download/images/events/KhadiMahtosav.JPG" alt="" role="presentation"></a>
                   <div class="content">
-                     <p class="tag" style="    text-transform: none;">Technical Symposium</p>
+                     <p class="tag" style="    text-transform: none;">Khadi Mahotsav</p>
                      <p style="text-align: justify;text-transform: none;" itemprop="name">
-                     Young scientist discuss Science and Technology for sustainable future during a symposium.
+                     Exhibition organized on Khadi  Mahtosav
                      </p>
                   </div>
                </figure>
@@ -2020,12 +2117,12 @@
  
           
                <figure itemscope itemtype="">
-                  <a href="https://people.iitism.ac.in/~download/images/events/SIH 4.jpg" class="img-wrapper" tabindex="-1" aria-hidden="true">
-                  <img src="https://people.iitism.ac.in/~download/images/events/SIH 4.jpg" alt="" role="presentation"></a>
+                  <a href="https://people.iitism.ac.in/~download/images/events/AnnualSportsMeet.JPG" class="img-wrapper" tabindex="-1" aria-hidden="true">
+                  <img src="https://people.iitism.ac.in/~download/images/events/AnnualSportsMeet.JPG" alt="" role="presentation"></a>
                   <div class="content">
-                     <p class="tag" style="text-transform: none;">Internal Hackathon for SIH'23.</p>
+                     <p class="tag" style="text-transform: none;">Sports Meet</p>
                      <p style="text-align: justify;text-transform: none;" itemprop="name">
-                     220 students of 40 teams participate in 36 hour long Internal Hackathon at NVCTI.
+                     Two Day 93rd Annual Sports Meet held in lower ground.
                   </p>
                   </div>
                </figure>
@@ -2066,13 +2163,13 @@
                <figure>
                   <h3>  Students </h3>
                   <strong class=" blink-soft"style="color:#000;" >
-                     <h4><b>7053+</b></h4>
+                     <h4><b>7034+</b></h4>
                   </strong>
                </figure>
                <figure>
                   <h3>  Faculty </h3>
                   <strong class="blink-soft" style="color:#000;">
-                     <h4><b>362+</b></h4>
+                     <h4><b>364+</b></h4>
                   </strong>
                </figure>
             </div>
@@ -2142,6 +2239,23 @@
         font-size:20px;
         border-radius:5px;
     }
+    .container-fluid {
+      padding-left: 0px;
+   }
+   @media  only screen and (max-width: 900px) {
+   .container-fluid {
+      padding-left: 80px;
+    /* padding-right: 0px; */
+    padding-bottom: 70px;
+}
+   }
+
+    @media  only screen and (max-width: 600px) {
+   .container-fluid {
+      padding-left:60px;
+   }
+   }
+ 
    </style>
 
 
@@ -2301,7 +2415,7 @@
 
                         <li><a href="https://people.iitism.ac.in/~download/files/IIT (ISM) Foreign students Admission Guidelines from 2022 onwards.pdf">Admission Guideline and Fee Structure of Foreign Student</a></li>    
                         
-              
+                        <li><a href="https://people.iitism.ac.in/~cvo/">CVO</a></li>    
          
                      </ul>  
                  
@@ -2738,11 +2852,11 @@
    <div style="display:inline-block">Visitors:</div>
          <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">1</div>
                 <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">8</div>
-                <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">1</div>
-                <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">2</div>
-                <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">4</div>
-                <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">1</div>
                 <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">7</div>
+                <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">2</div>
+                <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">8</div>
+                <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">1</div>
+                <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">5</div>
                 <div class="visitor_counter" style="background-color: #000000;padding:0.5rem;">0</div>
          
 
