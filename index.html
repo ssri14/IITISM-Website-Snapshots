@@ -804,20 +804,7 @@
                                 </li>
                                                                     </ul>
             </li>
-                                <li class="menu-item position-relative">
-                <a href="#">Sustainability</a>
-                <ul class="sub-small-menu">
-                                                                                <li><a href="https://people.iitism.ac.in/~csm/">CSM</a>
-                                </li>
-                                                                                                                <li><a href="https://people.iitism.ac.in/~tribalwelfare/">MoTA</a>
-                                </li>
-                                                                                                                <li><a href="https://www.iitism.ac.in/rain-water-harvesting">Rain Water Harvesting</a>
-                                </li>
-                                                                                                                <li><a href="https://www.iitism.ac.in/solid-waste-management">Solid Waste Management</a>
-                                </li>
-                                                                                                                <li><a href="https://people.iitism.ac.in/~climate/">Carbon emissions</a>
-                                </li>
-                                                                    </ul>
+                                <li class="menu-item"><a href="https://people.iitism.ac.in/~climate/">Sustainability</a>
             </li>
             
 
@@ -869,7 +856,7 @@
                                                 href="https://www.iitism.ac.in/associate-deans">Associate Deans</a>
                                         </li>
                                                                             <li> <a
-                                                href="https://www.iitism.ac.in/faculty-in-charge">Faculty In-Charge</a>
+                                                href="https://www.iitism.ac.in/professor-in-charge">Professor In-Charge</a>
                                         </li>
                                                                             <li> <a
                                                 href="https://www.iitism.ac.in/hods">HoDs</a>
@@ -1031,7 +1018,7 @@
     .banner-blink-text {
         position: absolute;
         left: 52%;
-        top: 52%;
+        top: 55%;
         z-index: 61;
         background: #ffb339;
         color: #000;
@@ -1127,9 +1114,127 @@
             opacity: 0;
         }
     }
-</style>
+    /* Sticky Note Styles */
+    .sticky-note {
+      position: fixed;
+      top: 35%;
+    left: 76%;
+    height: 106px;
+      transform: translate(-50%, -50%);
+      background-color: #fff;
+      /* background-color: #fff176; */
+      width: 90%;
+      max-width: 294px;
+    padding: 11px 0px 2px;
+      box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.2);
+      font-family: Georgia, serif;
+      overflow: hidden;
+      z-index: 10000;
+      animation: zoomInSticky 0.8s ease-in-out;
+      display: none;
+    }
 
+    .sticky-lines {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 23px,
+        rgba(0, 0, 0, 0.07) 24px
+      );
+      z-index: 0;
+    }
+
+    .note-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      font-weight: bold;
+      font-size: 1.1rem;
+      color: #000;
+    }
+
+    .pin {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 2;
+      font-size: 2.2rem;
+      color: crimson;
+      transform: rotate(35deg);
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 5px;
+      right: 10px;
+      font-size: 20px;
+      cursor: pointer;
+      z-index: 3;
+    }
+
+  
+
+    @media (min-width: 576px) {
+      .note-content {
+        font-size: 1.2rem;
+      }
+    }
+
+    /* Responsive adjustments */
+@media (max-width: 768px) {
+  .sticky-note {
+    top: 10%;
+    left: 50%;
+    /* transform: translate(-50%, 0%) rotate(-1.5deg); */
+    width: 90%;
+    padding: 40px 20px 20px;
+  }
+
+  .note-content {
+    font-size: 1rem;
+  }
+
+  .pin {
+    font-size: 1.8rem;
+    top: 8px;
+    left: 8px;
+  }
+
+  .close-btn {
+    font-size: 18px;
+    top: -18px;
+    right: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sticky-note {
+    width: 80%;
+    padding: 35px 15px 15px;
+  }
+
+  .note-content {
+    font-size: 0.95rem;
+  }
+}
+</style>
+ 
 <section class="position-relative">
+     <!-- Sticky Note Popup -->
+ <div class="sticky-note" id="popup">
+    <div class="sticky-lines"></div>
+    <div class="pin"><i class="bi bi-pin-fill"></i></div>
+    <div class="note-content">
+      <!-- <span class="close-btn">&times;</span> -->
+      <p style=" font-size: 1.2em; margin-bottom: 0rem !important; "><strong>45<sup>th</sup> Convocation <br><p style=" font-size: .85em; margin-bottom: -1rem !important; ">Tentative Date : 1<sup>st</sup> August, 2025</p></strong></p>
+      <p style=" font-size: .7em; margin-bottom: -1rem !important; ">To register <a style=" color: #eb1010; " href="https://convocation.iitism.ac.in/">Click</a></p>
+    </div>
+  </div>
 
     
     <img src="https://www.iitism.ac.in/images/iitism_banner_new.gif" class="w-100 bannerr-image">
@@ -1141,9 +1246,9 @@
                 <p><b> Ranked #20 Globally and #1 in India</b> #100 in QS World University Rankings(Southern Asia)</p>
             </div>
             <div class="second-stripe d-flex justify-content-center align-items-center w-100">
-                <span class=" open-house-text float-box " style="width: 953px;background-color: #ffb339;">
-                    <p class="blink" style="color:#9d0f17;">"JEE Advanced 2025 Round 1 online reporting deadline extended to 5 PM, June 22, 2025 — submit willingness, upload documents, and pay fees now!"</p>
-                </span>
+                <!-- <span class=" open-house-text float-box " style="width: 953px;background-color: #ffb339;"> -->
+                    <!-- <p class="blink" style="color:#9d0f17;">"JEE Advanced 2025 Round 1 online reporting deadline extended to 5 PM, June 22, 2025 — submit willingness, upload documents, and pay fees now!"</p> -->
+                <!-- </span> -->
                 <span class=" open-house-text float-box">For UG Admission Query <i class="fa-solid fa-phone-volume" style="font-family: &quot;Font Awesome 6 Free&quot;, Bangla883, sans-serif;"></i> &nbsp;: 7070971015</span>
                 <a class="btn btn-sm  float-box" href="https://people.iitism.ac.in/~download/ug/UG-ADMISSIONS-2025-26.pdf" target="_blank"> UG
                     BROCHURE</a>
@@ -1152,7 +1257,7 @@
         </div>
         <div class="p-2 p-paragraph last-t d-flex justify-content-center align-items-center" style="background-color: #9d0f17;border-left: 5px solid #f5ecec;">
 
-            <a class="btn btn-sm blink-cp float-box" href="https://www.iitism.ac.in/storage/notice-documents/notice_6852bace853bd1750252238.pdf" target="_blank" style="width: auto;font-size: 22px !important;"> Information related to Ramanujan Fellowship, DST-INSPIRE Faculty and NPDF</a>
+            <a class="btn btn-sm blink-cp float-box" href="https://www.iitism.ac.in/storage/notice-documents/notice_6852bace853bd1750252238.pdf" target="_blank" style="width: auto;font-size: 19px !important;"> Information related to Ramanujan Fellowship, DST-INSPIRE Faculty and NPDF</a>
 
         </div>
     </div>
@@ -1240,7 +1345,7 @@
 <div class="information">
 <h5>Students</h5>
 
-<div class="counter fs-3" data-countto="6168" data-duration="8000">0</div>
+<div class="counter fs-3" data-countto="6164" data-duration="8000">0</div>
 </div>
 </div>
 
@@ -1249,7 +1354,7 @@
 <div class="information">
 <h5>Faculty</h5>
 
-<div class="counter fs-3" data-countto="405" data-duration="8000">0</div>
+<div class="counter fs-3" data-countto="404" data-duration="8000">0</div>
 </div>
 </div>
 </div>
@@ -1269,14 +1374,14 @@
 
 <div class="row">
 <div class="col-md-4">
-<div class="event-box-campus"><img alt="" src="http://www.iitism.ac.in/storage/files/Plantation drive.jpeg" />
-<p>Plantation drive at IIT (ISM) campus marks Environment Day, fostering biodiversity and climate resilience.</p>
+<div class="event-box-campus"><img alt="" src="http://www.iitism.ac.in/storage/files/whatsapp-image-2025-07-08-at-104025-am.jpeg" />
+<p>Chhau Dance enthralls audience at IIT (ISM) Dhanbad during cultural evening of ICDTBESDVB 2025.</p>
 <a class="btn btn-sm view-more mt-3" href="https://www.iitism.ac.in/home-dsw" target="_blank">Read More <img alt="" src="/storage/files/arrow.png" /></a></div>
 </div>
 
 <div class="col-md-4">
-<div class="event-box-campus"><img alt="" src="http://www.iitism.ac.in/storage/files/Poster Competition.jpeg" />
-<p>Sit-&amp;-Draw and Poster Competition at IIT (ISM) sparks creative expressions on plastic pollution among school and college students on World Environment Day</p>
+<div class="event-box-campus"><img alt="" src="http://www.iitism.ac.in/storage/files/dsc6349.jpg" />
+<p>IIT (ISM) Dhanbad Celebrates International Day of Yoga 2025 with Enthusiasm and Insight</p>
 <a class="btn btn-sm view-more mt-3" href="https://www.iitism.ac.in/home-dsw" target="_blank">Read More <img alt="" src="/storage/files/arrow.png" /></a></div>
 </div>
 
@@ -1352,15 +1457,7 @@
                         href="https://people.iitism.ac.in/~research/">More on research
                         <img src="https://www.iitism.ac.in/images/arrow.png"></a>
                 </div>
-                <div class="text-justify">
-                                        At present, IIT(ISM) Dhanbad has 17 departments and several centres, which are equipped with all
-                    necessary infrastructure and world-class faculties to undertake all kinds of fundamental and
-                    applied research problems. I am pleased to share that IIT(ISM) Dhanbad has been placed
-                    41<sup>st</sup> in
-                    the QS Global University Rankings in Engineering - Mineral & Mining. I am confident that, with
-                    the help of our colleagues/students, we will make this Institute a Global Leader in the field of
-                    industrial and applied research.
-                                    </div>
+                
                 <!-- <div class="panel">
 
                                                                             <div class="grid-container crf-box m-0">
@@ -1383,38 +1480,38 @@
         </div>
         <div class="row mt-3">
                                                 <div class="col-md-3">
-                <img src="https://www.iitism.ac.in/storage/files/img-20250404-wa0165.jpg" class="img-fluid border-white" />
+                <img src="https://www.iitism.ac.in/storage/files/reach4.jpg" class="img-fluid border-white" />
                 <div class="info-box">
-                    <h3 class="mb-2 mt-3">Research for Sustainability</h3>
-                    <p class="mb-0">Research on reducing carbon emissions in India’s iron and steel industry through the use of biochar as a sustainable alternative to coal.</p>
-                    <a class="btn btn-sm view-more mt-3" href="https://www.thehindubusinessline.com/news/education/iitism-dhanbad-signs-mou-with-sentraworld-to-research-on-use-of-biochar-for-steel-making/article68892465.ece" target="_blank">Read
+                    <h3 class="mb-2 mt-3">Wafer-Scale Memristors</h3>
+                    <p class="mb-0">IIT (ISM) Dhanbad team fabricates ALD-grown HfO₂/Ta₂O₅ memristors with enhanced uniformity for high-density neuromorphic crossbar arrays.</p>
+                    <a class="btn btn-sm view-more mt-3" href="" target="_blank">Read
                         More <img alt="" src="/storage/files/arrow.png"></a>
                 </div>
             </div>
                         <div class="col-md-3">
-                <img src="https://www.iitism.ac.in/storage/files/twin-wire-3-d-printing-system.jpeg" class="img-fluid border-white" />
+                <img src="https://www.iitism.ac.in/storage/files/reach2.jpg" class="img-fluid border-white" />
                 <div class="info-box">
-                    <h3 class="mb-2 mt-3">Twin-Wire 3D Printing System</h3>
-                    <p class="mb-0">Revolutionizing Additive Manufacturing: IIT (ISM) Dhanbad Develops a Twin-Wire Setup for 3D Printing with In-Situ Alloying. This innovative product stands as a testament to India&#039;s growing expertise in additive manufacturing.                                                                                                                                                    (News link:</p>
-                    <a class="btn btn-sm view-more mt-3" href="https://thejharkhandstory.co.in/iit-ism-dhanbad-develops-twin-wire-setup-for-3d-printing/" target="_blank">Read
+                    <h3 class="mb-2 mt-3">Yarn Supercapacitors</h3>
+                    <p class="mb-0">IIT (ISM) Dhanbad researchers develop flexible ZnMn₂O₄-based yarn supercapacitors for durable and sustainable wearable electronics.</p>
+                    <a class="btn btn-sm view-more mt-3" href="" target="_blank">Read
                         More <img alt="" src="/storage/files/arrow.png"></a>
                 </div>
             </div>
                         <div class="col-md-3">
-                <img src="https://www.iitism.ac.in/storage/files/minimizing-pesticide-use-through-enhanced-spread.jpeg" class="img-fluid border-white" />
+                <img src="https://www.iitism.ac.in/storage/files/reach3.jpg" class="img-fluid border-white" />
                 <div class="info-box">
-                    <h3 class="mb-2 mt-3">Minimizing Pesticide Use Through Enhanced Spread</h3>
-                    <p class="mb-0">A pioneering research initiative towards sustainable agriculture—balancing effective pest control with minimal environmental impact.</p>
-                    <a class="btn btn-sm view-more mt-3" href="https://www.jharkhandmirror.net/iit-ism-research-pioneers-method-to-minimize-pesticide-use-for-sustainable-agriculture/" target="_blank">Read
+                    <h3 class="mb-2 mt-3">Memristor Advancement</h3>
+                    <p class="mb-0">IIT (ISM) Dhanbad researchers develop TiN-engineered Y₂O₃ memristor with high endurance and 88.2% pattern recognition accuracy for edge AI systems.</p>
+                    <a class="btn btn-sm view-more mt-3" href="" target="_blank">Read
                         More <img alt="" src="/storage/files/arrow.png"></a>
                 </div>
             </div>
                         <div class="col-md-3">
-                <img src="https://www.iitism.ac.in/storage/files/whatsapp-image-2025-01-21-at-104543-am.jpeg" class="img-fluid border-white" />
+                <img src="https://www.iitism.ac.in/storage/files/reach1.jpg" class="img-fluid border-white" />
                 <div class="info-box">
-                    <h3 class="mb-2 mt-3">Integrated River Health Investigation System (IRHIS)</h3>
-                    <p class="mb-0">AI/ML/IoT-based Integrated River Health Investigation System</p>
-                    <a class="btn btn-sm view-more mt-3" href="https://www.jharkhandmirror.net/irhis-wins-top-prize-at-5g-beyond-hackathon-2023-during-india-mobile-congress/" target="_blank">Read
+                    <h3 class="mb-2 mt-3">Memristor Breakthrough</h3>
+                    <p class="mb-0">IIT (ISM) Dhanbad researchers review the potential of Yttrium Oxide-based memristors for neuromorphic computing and next-gen memory systems.</p>
+                    <a class="btn btn-sm view-more mt-3" href="https://doi.org/10.1021/acsaelm.5c01025" target="_blank">Read
                         More <img alt="" src="/storage/files/arrow.png"></a>
                 </div>
             </div>
@@ -1435,91 +1532,93 @@
                             <ul>
                                                                 <li>
                                                                         1. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_6854f6d4d314d1750398676.pdf"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_686f842503be21752138789.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">Revised Schedule of Events of JoSAA 2025 (ONLINE REPORTING)</a>
+                                        target="_blank">POSITION FOR YOUNG PROFESSIONAL, ACIC IIT (ISM) Foundation</a>
                                                                     </li>
                                                                 <li>
                                                                         2. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_6852bace853bd1750252238.pdf"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_686f5d16ca94a1752128790.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">Information related to Ramanujan Fellowship, DST-INSPIRE Faculty and NPDF</a>
+                                        target="_blank">List of eligible Ph.D. scholars for appearing in the Comprehensive Examination at the end of Winter Semester 2024-25</a>
                                                                     </li>
                                                                 <li>
                                                                         3. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_685146400504a1750156864.PDF"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_686f5c8ce22a01752128652.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">Advertisement for Engagement of part-time Legal Advisor on contractual basis against Advertisement No. 411002/1/2025-Estt.</a>
+                                        target="_blank">GATE Cutoff Round 10 for M. Tech Admission 2025</a>
                                                                     </li>
                                                                 <li>
                                                                         4. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_6850e85da05ad1750132829.pdf"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_686cb6c1c6f751751955137.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">GATE Cutoff Round 6 for M. Tech Admission 2025</a>
+                                        target="_blank">Notice regarding list of Provisionally Shortlisted and Not Shortlisted applicants for the post of Placement Officer against advertisement no. 411002/4/2025-NFR dated 08.05.2025.</a>
                                                                     </li>
                                                                 <li>
                                                                         5. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_684ffbedbc3641750072301.pdf"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_686cb5fcf1ea91751954940.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">Advertisement for  the Manager (Media)</a>
+                                        target="_blank">Advertisement for Engagement of Sports Trainer (on contract) against Advertisement No. 411002/3/2025-Estt. dated 07.07.2025.</a>
                                                                     </li>
                                                                 <li>
                                                                         6. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_684fab2ad5dce1750051626.pdf"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_686cb589063bd1751954825.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">Final Result for engagement of Counselor (on contract) against Advertisement number 411002/8/2024-Estt. dated 19.12.2024.</a>
+                                        target="_blank">Recruitment to the post of Counselor (PL-10) against Advertisement No. 411002/6/2025-NFR dated 07.07.2025.</a>
                                                                     </li>
                                                                 <li>
-                                                                        7. <a href="https://admissions.iitism.ac.in/ma/index.php/admission/add_ma/adm_ma_login"
+                                                                        7. <a
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_686bd6f9a69401751897849.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">The result for MA Admission 2025 declared. Selected candidates may download their offer letter through their login.</a>
+                                        target="_blank">Electrical Safety and Precautionary  Maintenance for Sustainable Mines</a>
                                                                     </li>
                                                                 <li>
                                                                         8. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_684fa80b02b111750050827.pdf"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_686b82e3005551751876323.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">Final Result for recruitment to the post of Assistant Systems Engineer (PL-10), IIT (ISM) Dhanbad against Advertisement number 411002/4/2024-NFR dated 26.11.2024.</a>
+                                        target="_blank">Notice for final viva-voce examination on Ph. D thesis of Ms. Shanya Baghel ( Admission No. 20DR0130)</a>
                                                                     </li>
                                                                 <li>
                                                                         9. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_684f938fbd0281750045583.pdf"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_686755a6a97d81751602598.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">GATE Cutoff Round 5 for M. Tech Admission 2025</a>
+                                        target="_blank">GATE Cutoff Round 9 for M. Tech Admission 2025</a>
                                                                     </li>
                                                                 <li>
-                                                                        10. <a href="https://international-conference-digimin-2025.vercel.app/callforpapers"
+                                                                        10. <a
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_6863bbde1cf061751366622.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">Digital Intelligence for Green Mining  and Industrial Networks (DIGMIN-2025)</a>
+                                        target="_blank">PhD Pre-submission Seminar of Mr. Tanmay Das Gupta (18DP0006)</a>
                                                                     </li>
                                                                 <li>
                                                                         11. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_68402d7965acc1749036409.pdf"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_6863711e2f9041751347486.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">GATE Cutoff Round 4 for M. Tech Admission 2025</a>
+                                        target="_blank">Notice regarding syllabus, modalities, schedule etc. for recruitment to the post of Technical Officer (Fire Safety) (PL – 10) against Advertisement No. 411002/1/2024 - NFR dated 04.07.2024.</a>
                                                                     </li>
                                                                 <li>
                                                                         12. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_684027e569ece1749034981.pdf"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_6863674e00a291751344974.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">Short Term Training program On Six Sigma Green Belts</a>
+                                        target="_blank">Ph.D. Viva-Voce Examination of Mr. Abhishek Mehra (Admission No. 19DR0003)</a>
                                                                     </li>
                                                                 <li>
                                                                         13. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_683f11e74c09b1748963815.PDF"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_6860b90f5f0601751169295.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">Notice regarding Shortlisting of candidates for Presentation &amp; Interview to the post Assistant Systems Engineer against advertisement no. 411002/4/2024-NFR dated 26.11.2024</a>
+                                        target="_blank">Addendum to Advertisement Titled POSITION FOR MANAGER (MEDIA), Corporate Communications</a>
                                                                     </li>
                                                                 <li>
                                                                         14. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_683ecadddae691748945629.pdf"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_685e85df5fbce1751025119.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">Ministry of Education Sponsored Online Refresher Course on Research Methodology and Academic Writing under the aegis of the Malaviya Mission Teacher Training Programme</a>
+                                        target="_blank">GATE Cutoff Round 8 for M. Tech Admission 2025</a>
                                                                     </li>
                                                                 <li>
                                                                         15. <a
-                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_683701d32aa531748435411.pdf"
+                                        href="https://www.iitism.ac.in/storage/notice-documents/notice_685d4295424901750942357.pdf"
                                         class="text-decoration-none"
-                                        target="_blank">GATE Cutoff Round 3 for M. Tech Admission 2025</a>
+                                        target="_blank">JRF position under ANRF Sponsored PM-ECRG Project</a>
                                                                     </li>
                                                             </ul>
                         </div>
@@ -1549,41 +1648,41 @@
 
                                                                                 <div class="item">
                         <div class="event-hold-box">
-                            <img src="https://www.iitism.ac.in/storage/NewsIcon/News_684fb027e7f53.jpeg"
+                            <img src="https://www.iitism.ac.in/storage/NewsIcon/News_686bb394a7c34.jpeg"
                                 class="w-100" />
-                            <span>Robotics Spark</span>
+                            <span>Global Training</span>
                         </div>
-                        <p class="event-hold-box-detail">NVCTI’s STEM Summer Camp at IIT (ISM) Dhanbad ignites young minds with hands-on tech innovation.<a href="#"><img
+                        <p class="event-hold-box-detail">IIT (ISM) Dhanbad sends a third student batch to Russia for advanced training under the Indo-Russian Summer/Winter School Programme.<a href="#"><img
                                     src="https://www.iitism.ac.in/images/solar_round-arrow-right-bold.png"
                                     width="25" /></a></p>
                     </div>
                                         <div class="item">
                         <div class="event-hold-box">
-                            <img src="https://www.iitism.ac.in/storage/NewsIcon/News_684faff2d383e.jpeg"
+                            <img src="https://www.iitism.ac.in/storage/NewsIcon/News_686bb36888a0d.jpeg"
                                 class="w-100" />
-                            <span>Geoscience Legacy</span>
+                            <span>Mathematical Convergence</span>
                         </div>
-                        <p class="event-hold-box-detail">IIT (ISM) Dhanbad’s Geological Museum featured in India’s official directory of science museums by NCSM.<a href="#"><img
+                        <p class="event-hold-box-detail">IIT (ISM) Dhanbad hosts NACO-2025 to explore advances in nonlinear analysis, control, and optimization.<a href="#"><img
                                     src="https://www.iitism.ac.in/images/solar_round-arrow-right-bold.png"
                                     width="25" /></a></p>
                     </div>
                                         <div class="item">
                         <div class="event-hold-box">
-                            <img src="https://www.iitism.ac.in/storage/NewsIcon/News_684fafbee75ed.jpeg"
+                            <img src="https://www.iitism.ac.in/storage/NewsIcon/News_686bb33871b21.jpeg"
                                 class="w-100" />
-                            <span>ESG Insights</span>
+                            <span>Sigma Success</span>
                         </div>
-                        <p class="event-hold-box-detail">Keynote session at IIT (ISM) Dhanbad explores ESG&#039;s role in driving sustainability, resilience, and global relevance.<a href="#"><img
+                        <p class="event-hold-box-detail">IIT (ISM) Dhanbad concludes five-day Six Sigma Green Belt training, empowering professionals with quality management skills through hands-on learning and certification.<a href="#"><img
                                     src="https://www.iitism.ac.in/images/solar_round-arrow-right-bold.png"
                                     width="25" /></a></p>
                     </div>
                                         <div class="item">
                         <div class="event-hold-box">
-                            <img src="https://www.iitism.ac.in/storage/NewsIcon/News_684faf67c5e89.jpeg"
+                            <img src="https://www.iitism.ac.in/storage/NewsIcon/News_686bb30f69d5b.jpeg"
                                 class="w-100" />
-                            <span>Eco Exposure</span>
+                            <span>Digital Horizons</span>
                         </div>
-                        <p class="event-hold-box-detail">IIT (ISM) Dhanbad hosts Jharia school students for an immersive environmental science experience under its Centenary outreach.<a href="#"><img
+                        <p class="event-hold-box-detail">Global experts converge at IIT (ISM) Dhanbad to explore digital innovation for business excellence and a Viksit Bharat@2047.<a href="#"><img
                                     src="https://www.iitism.ac.in/images/solar_round-arrow-right-bold.png"
                                     width="25" /></a></p>
                     </div>
@@ -1688,6 +1787,24 @@
                                 </div>
                             </div>
                         </section> -->
+
+<!-- Script to show and hide the popup -->
+  <script>
+    $(document).ready(function () {
+      $('#popup').fadeIn();
+
+      // Close after 5 seconds
+    //   setTimeout(function () {
+    //     $('#popup').fadeOut();
+    //   }, 5000);
+
+      // Manual close
+      $('.close-btn').click(function () {
+        $('#popup').fadeOut();
+      });
+    });
+  </script>
+
 <section class="section-padding trending-box">
 <div class="container">
 <div class="align-items-center d-flex justify-content-space-between mb-3 w-100">
@@ -1755,7 +1872,7 @@
                     <script type="text/javascript" src="https://counter.websiteout.com/js/17/8/30644270/1"></script>
                     
                     &nbsp;Last Update:&nbsp;
-                    20-06-2025 07:37:26 PM</span>
+                    10-07-2025 04:44:43 PM</span>
                 </div>
             </div>
 
